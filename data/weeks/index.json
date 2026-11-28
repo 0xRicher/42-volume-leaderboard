@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-28T09:30:49Z",
+  "updated_at": "2026-11-28T17:50:15Z",
   "points_week_start": "Thursday 00:00 UTC",
   "points_launch": {
     "from": "2026-11-04T00:00:00.000Z",
@@ -32,34 +32,34 @@
       "pointsStatus": "not_distributed",
       "pointsNote": "这一周的积分还没发放。页面不会用其他周的积分充数。",
       "totals": {
-        "traders": 1917,
-        "total_volume": 16651300.454969455,
+        "traders": 2201,
+        "total_volume": 21264829.14444334,
         "mm_share_pct": 0.0,
         "mm_volume": 0.0,
         "mm_count": 0,
-        "retail_volume": 7283024.132735873,
-        "retail_share_pct": 43.73847047221054,
-        "retail_count": 1908,
-        "agent_volume": 1781941.9222336095,
+        "retail_volume": 9759857.178697856,
+        "retail_share_pct": 45.89671100766018,
+        "retail_count": 2192,
+        "agent_volume": 2242890.365745553,
         "agent_count": 3,
-        "seed_volume": 7586334.400000001,
+        "seed_volume": 9262081.600000001,
         "seed_count": 6,
         "points_traders": null,
         "total_distributed_points": null
       },
       "breakdown": {
         "status": "ok",
-        "fetchedAt": "2026-11-28T09:29:06Z",
-        "total": 16651300.454969455,
-        "regular": 7295591.335213646,
-        "blitzTotal": 7621931.7885762695,
-        "blitzReal": 35597.388576269565,
-        "blitzSeed": 7586334.4,
-        "agents": 1733777.3311795392,
+        "fetchedAt": "2026-11-28T17:47:11Z",
+        "total": 21264829.14444334,
+        "regular": 9748503.557812316,
+        "blitzTotal": 9306742.762516303,
+        "blitzReal": 44661.162516302116,
+        "blitzSeed": 9262081.600000001,
+        "agents": 2209582.8241147217,
         "agentsDetail": {
-          "codex": 559136.5746568413,
-          "claude": 602063.7173787402,
-          "grok": 572577.0391439577
+          "codex": 713167.1587391528,
+          "claude": 747605.5487154471,
+          "grok": 748810.1166601218
         },
         "reconciled": true,
         "note": "codex 的挖矿成交量与排行榜成交量不一致（挖矿 41697.553731447086，排行榜 46516.05830812804）。拆分使用挖矿差额。 claude 的挖矿成交量与排行榜成交量不一致（挖矿 67332.28533663414，排行榜 72155.88032443843）。拆分使用挖矿差额。 grok 的挖矿成交量与排行榜成交量不一致（挖矿 38501.232125792885，排行榜 48100.422820740925）。拆分使用挖矿差额。 全平台拆分已更新。 成交量或轮次有变化的钱包已重查 Blitz 成交量。 全平台拆分已更新；每钱包数字沿用已查到的结果。"
@@ -2049,28 +2049,28 @@
     "0x28aedaf59d20903c51989dcc94be57b99b0784b3"
   ],
   "agentsNow": {
-    "fetched_at": "2026-11-28T09:30:50Z",
+    "fetched_at": "2026-11-28T17:50:16Z",
     "agents": [
       {
         "agent": "codex",
-        "minted": 1229,
+        "minted": 1239,
         "supply": 2000,
-        "volume": 2594366.276822583,
-        "snapshotAt": "2026-11-28T09:00:00Z"
+        "volume": 2748396.8609048943,
+        "snapshotAt": "2026-11-28T17:00:00Z"
       },
       {
         "agent": "claude",
-        "minted": 1248,
+        "minted": 1258,
         "supply": 2000,
-        "volume": 2679569.771036941,
-        "snapshotAt": "2026-11-28T09:00:00Z"
+        "volume": 2825111.602373648,
+        "snapshotAt": "2026-11-28T17:00:00Z"
       },
       {
         "agent": "grok",
-        "minted": 1261,
+        "minted": 1268,
         "supply": 2000,
-        "volume": 2630465.936998002,
-        "snapshotAt": "2026-11-28T09:00:00Z"
+        "volume": 2806699.0145141664,
+        "snapshotAt": "2026-11-28T17:00:00Z"
       }
     ]
   }
