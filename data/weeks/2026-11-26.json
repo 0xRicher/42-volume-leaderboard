@@ -15,7 +15,7 @@
       "from": "2026-11-26T00:00:00.000Z",
       "to": "2026-12-03T00:00:00.000Z"
     },
-    "fetched_at": "2026-11-28T23:00:27Z",
+    "fetched_at": "2026-11-29T03:42:11Z",
     "snapshot_id": "15",
     "updated_at": "2026-11-26T07:18:44.947379+00:00",
     "period": {
@@ -33,7 +33,7 @@
   },
   "volume": {
     "period": "week",
-    "total_traders": 2220,
+    "total_traders": 2221,
     "returned": 200,
     "rows": [
       {
@@ -58,13 +58,13 @@
       {
         "rank": 2,
         "trader": "0x583AF2BD8A25B2E5886176B7D5bfA4D209e5b8d4",
-        "volume": 813852.4087826469,
-        "pnl": -30846.093807063695,
-        "pnl_pct": -3.7901336254816775,
+        "volume": 866817.5787038525,
+        "pnl": -32843.99985786351,
+        "pnl_pct": -3.789032509813076,
         "win_rate": 0.0,
-        "trade_count": 329,
+        "trade_count": 340,
         "profitable_sells": 0,
-        "losing_sells": 329,
+        "losing_sells": 340,
         "winning_predictions": 0,
         "losing_predictions": 0,
         "points_rank": null,
@@ -77,13 +77,13 @@
       {
         "rank": 3,
         "trader": "0x7597540e4AdFa8362cDa673B175f8BdBEA3936de",
-        "volume": 813151.8550910758,
-        "pnl": -30740.290313693,
-        "pnl_pct": -3.7803874050376463,
+        "volume": 863675.6315274358,
+        "pnl": -32650.15318462559,
+        "pnl_pct": -3.7803721666759116,
         "win_rate": 0.0,
-        "trade_count": 297,
+        "trade_count": 314,
         "profitable_sells": 0,
-        "losing_sells": 297,
+        "losing_sells": 314,
         "winning_predictions": 0,
         "losing_predictions": 0,
         "points_rank": null,
@@ -96,13 +96,13 @@
       {
         "rank": 4,
         "trader": "0x66544aCf5d062e57f84d3dCb032880F9ACb27718",
-        "volume": 796989.7148396655,
-        "pnl": -30297.300767286662,
-        "pnl_pct": -3.801466970421535,
+        "volume": 855190.6372707236,
+        "pnl": -32484.485451694774,
+        "pnl_pct": -3.7985080794811505,
         "win_rate": 0.0,
-        "trade_count": 244,
+        "trade_count": 260,
         "profitable_sells": 0,
-        "losing_sells": 244,
+        "losing_sells": 260,
         "winning_predictions": 0,
         "losing_predictions": 0,
         "points_rank": null,
@@ -134,20 +134,20 @@
       {
         "rank": 6,
         "trader": "0xBE148e9EAb2c1713bE42E26C798d153C1519F283",
-        "volume": 177127.33882250608,
-        "pnl": -2780.2282208192314,
-        "pnl_pct": -1.569621177228442,
+        "volume": 184926.9319427566,
+        "pnl": -2901.726293622966,
+        "pnl_pct": -1.5691204429440182,
         "win_rate": 0.0,
-        "trade_count": 6187,
+        "trade_count": 6452,
         "profitable_sells": 0,
-        "losing_sells": 6187,
+        "losing_sells": 6452,
         "winning_predictions": 0,
         "losing_predictions": 0,
         "points_rank": null,
         "points": null,
         "name": null,
         "blitz_volume": 0.0,
-        "regular_volume": 177127.33882250608,
+        "regular_volume": 184926.9319427566,
         "pool_role": "trader"
       },
       {
@@ -3839,9 +3839,9 @@
     ],
     "aggregate": {
       "complete": true,
-      "scanned_traders": 2220,
-      "total_traders": 2220,
-      "total_volume": 21929594.2890336,
+      "scanned_traders": 2221,
+      "total_traders": 2221,
+      "total_volume": 22101149.93156809,
       "mm": {
         "count": 0,
         "volume": 0.0,
@@ -3866,9 +3866,9 @@
         }
       },
       "retail": {
-        "count": 2211,
-        "volume": 9794795.51032028,
-        "share_pct": 44.664736525556215,
+        "count": 2212,
+        "volume": 9804661.28406614,
+        "share_pct": 44.36267485820587,
         "top": {
           "trader": "0x6394A6aE9d42299C08e67a4e5aeDd5d8181e1cF7",
           "volume": 460614.82881670474,
@@ -3877,28 +3877,28 @@
       },
       "agent": {
         "count": 3,
-        "volume": 2423993.978713388,
-        "share_pct": 11.053528609626682,
+        "volume": 2585683.847502012,
+        "share_pct": 11.699318159951309,
         "addresses": [
           {
             "address": "0x583AF2BD8A25B2E5886176B7D5bfA4D209e5b8d4",
             "id": "grok",
             "label": "grok",
-            "volume": 813852.408783,
+            "volume": 866817.578704,
             "rank": 2
           },
           {
             "address": "0x7597540e4AdFa8362cDa673B175f8BdBEA3936de",
             "id": "claude",
             "label": "claude",
-            "volume": 813151.855091,
+            "volume": 863675.631527,
             "rank": 3
           },
           {
             "address": "0x66544aCf5d062e57f84d3dCb032880F9ACb27718",
             "id": "codex",
             "label": "codex",
-            "volume": 796989.71484,
+            "volume": 855190.637271,
             "rank": 4
           }
         ]
@@ -3906,7 +3906,7 @@
       "seed": {
         "count": 6,
         "volume": 9710804.799999999,
-        "share_pct": 44.28173486481741,
+        "share_pct": 43.9380069818431,
         "addresses": [
           {
             "address": "0x76dF1872D1658B439a044269C20F635D5dDF7296",
@@ -3957,18 +3957,18 @@
   },
   "breakdown": {
     "status": "ok",
-    "fetched_at": "2026-11-28T23:00:31Z",
+    "fetched_at": "2026-11-29T03:42:18Z",
     "formula": "regular = total - blitz_total - agents; blitz_seed = blitz_total - blitz_real",
-    "total": 21929594.2890336,
+    "total": 22101149.93156809,
     "blitz_total": 9758367.847750187,
     "blitz_real": 47563.04775018755,
     "blitz_seed": 9710804.799999999,
     "agents": {
-      "sum": 2402817.4645642135,
+      "sum": 2566412.3432769496,
       "codex": {
         "address": "0x66544aCf5d062e57f84d3dCb032880F9ACb27718",
         "label": "codex",
-        "volume": 789085.0093925474,
+        "volume": 845554.8854332687,
         "leaderboard_volume": 46516.05830812804,
         "baseline_volume": 2035229.7021657415,
         "end_volume": 2076927.2558971886,
@@ -3979,7 +3979,7 @@
       "claude": {
         "address": "0x7597540e4AdFa8362cDa673B175f8BdBEA3936de",
         "label": "claude",
-        "volume": 807090.4651236841,
+        "volume": 858862.3341054982,
         "leaderboard_volume": 72155.88032443843,
         "baseline_volume": 2077506.053658201,
         "end_volume": 2144838.338994835,
@@ -3990,7 +3990,7 @@
       "grok": {
         "address": "0x583AF2BD8A25B2E5886176B7D5bfA4D209e5b8d4",
         "label": "grok",
-        "volume": 806641.990047982,
+        "volume": 861995.1237381827,
         "leaderboard_volume": 48100.422820740925,
         "baseline_volume": 2057888.8978540446,
         "end_volume": 2096390.1299798375,
@@ -3999,10 +3999,10 @@
         "match": false
       }
     },
-    "regular": 9768408.976719199,
+    "regular": 9776369.740540953,
     "reconciled": true,
-    "residual": 0.0,
-    "race_count": 4671,
+    "residual": -3.725290298461914e-09,
+    "race_count": 4706,
     "seed_addresses": [
       "0x76df1872d1658b439a044269c20f635d5ddf7296",
       "0xd620a91e47a31cefae93dd761a271cecbe6eccd0",
@@ -4029,8 +4029,8 @@
       {
         "address": "0x81d48d2c5D0744e8eF7A5c35cDceB0A27A1c707B",
         "blitz": 30.297029702970296,
-        "regular": 2402.065323094685,
-        "leaderboard": 2432.362352797655,
+        "regular": 2737.962714515433,
+        "leaderboard": 2768.2597442184033,
         "agent": null,
         "role": "blitz_real",
         "races": 30
@@ -4273,7 +4273,7 @@
   },
   "blitzPlayers": {
     "status": "ok",
-    "fetched_at": "2026-11-28T23:01:52Z",
+    "fetched_at": "2026-11-29T03:42:53Z",
     "from": "2026-11-26",
     "to": "2026-12-02",
     "sort_by": "pnl",
@@ -4291,7 +4291,7 @@
         "best_streak": 7,
         "longest_loss_streak": 6,
         "volume": 2772.2772277227723,
-        "volume_at": "2026-11-28T23:00:31Z",
+        "volume_at": "2026-11-29T03:42:18Z",
         "leaderboard": 2772.2772277227723
       },
       {
@@ -4305,7 +4305,7 @@
         "best_streak": 6,
         "longest_loss_streak": 7,
         "volume": 4852.455445544554,
-        "volume_at": "2026-11-28T23:00:49Z",
+        "volume_at": "2026-11-29T03:42:18Z",
         "leaderboard": 4852.455445544554
       },
       {
@@ -4319,7 +4319,7 @@
         "best_streak": 4,
         "longest_loss_streak": 3,
         "volume": 1247.5247524752476,
-        "volume_at": "2026-11-28T23:00:52Z",
+        "volume_at": "2026-11-29T03:42:25Z",
         "leaderboard": 1247.5247524752476
       },
       {
@@ -4333,7 +4333,7 @@
         "best_streak": 4,
         "longest_loss_streak": 5,
         "volume": 2475.2475247524753,
-        "volume_at": "2026-11-28T23:00:31Z",
+        "volume_at": "2026-11-29T03:42:18Z",
         "leaderboard": 2475.2475247524753
       },
       {
@@ -4347,7 +4347,7 @@
         "best_streak": 5,
         "longest_loss_streak": 6,
         "volume": 2340.5940594059407,
-        "volume_at": "2026-11-28T23:00:31Z",
+        "volume_at": "2026-11-29T03:42:18Z",
         "leaderboard": 2340.5940594059407
       },
       {
@@ -4361,7 +4361,7 @@
         "best_streak": 6,
         "longest_loss_streak": 5,
         "volume": 490.3069306930693,
-        "volume_at": "2026-11-28T23:01:03Z",
+        "volume_at": "2026-11-29T03:42:26Z",
         "leaderboard": 490.3069306930693
       },
       {
@@ -4375,7 +4375,7 @@
         "best_streak": 6,
         "longest_loss_streak": 4,
         "volume": 553.009900990099,
-        "volume_at": "2026-11-28T23:00:59Z",
+        "volume_at": "2026-11-29T03:42:18Z",
         "leaderboard": 553.009900990099
       },
       {
@@ -4389,7 +4389,7 @@
         "best_streak": 6,
         "longest_loss_streak": 6,
         "volume": 186.55445544554456,
-        "volume_at": "2026-11-28T23:00:56Z",
+        "volume_at": "2026-11-29T03:42:29Z",
         "leaderboard": 186.55445544554456
       },
       {
@@ -4403,7 +4403,7 @@
         "best_streak": 4,
         "longest_loss_streak": 5,
         "volume": 215.6039603960396,
-        "volume_at": "2026-11-28T23:00:59Z",
+        "volume_at": "2026-11-29T03:42:18Z",
         "leaderboard": 215.6039603960396
       },
       {
@@ -4417,7 +4417,7 @@
         "best_streak": 4,
         "longest_loss_streak": 5,
         "volume": 324.5742574257426,
-        "volume_at": "2026-11-28T23:00:52Z",
+        "volume_at": "2026-11-29T03:42:18Z",
         "leaderboard": 324.5742574257426
       },
       {
@@ -4431,7 +4431,7 @@
         "best_streak": 4,
         "longest_loss_streak": 5,
         "volume": 344.6039603960396,
-        "volume_at": "2026-11-28T23:01:02Z",
+        "volume_at": "2026-11-29T03:42:18Z",
         "leaderboard": 344.6039603960396
       },
       {
@@ -4445,7 +4445,7 @@
         "best_streak": 3,
         "longest_loss_streak": 2,
         "volume": 35.3236798220503,
-        "volume_at": "2026-11-28T23:00:38Z",
+        "volume_at": "2026-11-29T03:42:34Z",
         "leaderboard": 35.3236798220503
       },
       {
@@ -4459,7 +4459,7 @@
         "best_streak": 5,
         "longest_loss_streak": 9,
         "volume": 565.2277227722773,
-        "volume_at": "2026-11-28T23:00:56Z",
+        "volume_at": "2026-11-29T03:42:18Z",
         "leaderboard": 565.2277227722773
       },
       {
@@ -4473,7 +4473,7 @@
         "best_streak": 5,
         "longest_loss_streak": 4,
         "volume": 69.66796816654808,
-        "volume_at": "2026-11-28T23:01:45Z",
+        "volume_at": "2026-11-29T03:42:33Z",
         "leaderboard": 69.66796816654808
       },
       {
@@ -4487,7 +4487,7 @@
         "best_streak": 2,
         "longest_loss_streak": 2,
         "volume": 29.436520219179375,
-        "volume_at": "2026-11-28T23:01:45Z",
+        "volume_at": "2026-11-29T03:42:37Z",
         "leaderboard": 29.436520219179375
       },
       {
@@ -4501,7 +4501,7 @@
         "best_streak": 2,
         "longest_loss_streak": 2,
         "volume": 44.15575368551936,
-        "volume_at": "2026-11-28T23:01:49Z",
+        "volume_at": "2026-11-29T03:42:37Z",
         "leaderboard": 44.15575368551936
       },
       {
@@ -4515,7 +4515,7 @@
         "best_streak": 3,
         "longest_loss_streak": 6,
         "volume": 155.53605395035626,
-        "volume_at": "2026-11-28T23:01:49Z",
+        "volume_at": "2026-11-29T03:42:41Z",
         "leaderboard": 190.81304915644108
       },
       {
@@ -4529,7 +4529,7 @@
         "best_streak": 3,
         "longest_loss_streak": 2,
         "volume": 23.54930409056842,
-        "volume_at": "2026-11-28T23:00:38Z",
+        "volume_at": "2026-11-29T03:42:41Z",
         "leaderboard": 23.54930409056842
       },
       {
@@ -4543,7 +4543,7 @@
         "best_streak": 1,
         "longest_loss_streak": 1,
         "volume": 14.71822870892667,
-        "volume_at": "2026-11-28T23:00:38Z",
+        "volume_at": "2026-11-29T03:42:45Z",
         "leaderboard": 14.71822870892667
       },
       {
@@ -4557,7 +4557,7 @@
         "best_streak": 4,
         "longest_loss_streak": 7,
         "volume": 1148.5148514851485,
-        "volume_at": "2026-11-28T23:00:52Z",
+        "volume_at": "2026-11-29T03:42:45Z",
         "leaderboard": 1148.5148514851485
       },
       {
@@ -4571,7 +4571,7 @@
         "best_streak": 6,
         "longest_loss_streak": 10,
         "volume": 298.6831683168317,
-        "volume_at": "2026-11-28T23:01:11Z",
+        "volume_at": "2026-11-29T03:42:41Z",
         "leaderboard": 298.6831683168317
       },
       {
@@ -4585,7 +4585,7 @@
         "best_streak": 4,
         "longest_loss_streak": 2,
         "volume": 16.68174352146793,
-        "volume_at": "2026-11-28T23:01:49Z",
+        "volume_at": "2026-11-29T03:42:49Z",
         "leaderboard": 16.68174352146793
       },
       {
@@ -4599,7 +4599,7 @@
         "best_streak": 2,
         "longest_loss_streak": 3,
         "volume": 15.699490007530112,
-        "volume_at": "2026-11-28T23:01:52Z",
+        "volume_at": "2026-11-29T03:42:49Z",
         "leaderboard": 15.699490007530112
       },
       {
@@ -4613,7 +4613,7 @@
         "best_streak": 3,
         "longest_loss_streak": 1,
         "volume": 5.9405940594059405,
-        "volume_at": "2026-11-28T23:01:19Z",
+        "volume_at": "2026-11-29T03:42:53Z",
         "leaderboard": 5.9405940594059405
       },
       {
@@ -4627,7 +4627,7 @@
         "best_streak": 3,
         "longest_loss_streak": 1,
         "volume": 5.9405940594059405,
-        "volume_at": "2026-11-28T23:01:19Z",
+        "volume_at": "2026-11-29T03:42:52Z",
         "leaderboard": 5.9405940594059405
       },
       {
@@ -4669,7 +4669,7 @@
         "best_streak": 5,
         "longest_loss_streak": 10,
         "volume": 379.76237623762376,
-        "volume_at": "2026-11-28T23:01:06Z",
+        "volume_at": "2026-11-29T03:42:29Z",
         "leaderboard": 820.1761112857848
       },
       {
@@ -4851,7 +4851,7 @@
         "best_streak": 3,
         "longest_loss_streak": 1,
         "volume": 4.420792079207921,
-        "volume_at": "2026-11-28T23:00:31Z",
+        "volume_at": "2026-11-29T03:42:18Z",
         "leaderboard": 4.420792079207921
       },
       {
@@ -5425,7 +5425,7 @@
         "best_streak": 7,
         "longest_loss_streak": 8,
         "volume": 16.433465346534653,
-        "volume_at": "2026-11-28T23:01:49Z",
+        "volume_at": "2026-11-29T03:42:45Z",
         "leaderboard": 16.433465346534653
       },
       {
@@ -5915,8 +5915,8 @@
         "best_streak": 5,
         "longest_loss_streak": 12,
         "volume": 30.297029702970296,
-        "volume_at": "2026-11-28T23:00:52Z",
-        "leaderboard": 2432.362352797655
+        "volume_at": "2026-11-29T03:42:26Z",
+        "leaderboard": 2768.2597442184033
       },
       {
         "address": "0x4A220084aE8Fe82d0a22E4c3cD9B30B428aa501a",
@@ -6461,7 +6461,7 @@
         "best_streak": 6,
         "longest_loss_streak": 10,
         "volume": 240.59405940594058,
-        "volume_at": "2026-11-28T23:01:06Z",
+        "volume_at": "2026-11-29T03:42:45Z",
         "leaderboard": 240.59405940594058
       },
       {
@@ -6489,7 +6489,7 @@
         "best_streak": 3,
         "longest_loss_streak": 8,
         "volume": 66.7238969698545,
-        "volume_at": "2026-11-28T23:00:31Z",
+        "volume_at": "2026-11-29T03:42:18Z",
         "leaderboard": 66.7238969698545
       },
       {
@@ -6503,7 +6503,7 @@
         "best_streak": 1,
         "longest_loss_streak": 6,
         "volume": 14.438321693897064,
-        "volume_at": "2026-11-28T23:00:31Z",
+        "volume_at": "2026-11-29T03:42:18Z",
         "leaderboard": 14.438321693897064
       },
       {
@@ -6531,7 +6531,7 @@
         "best_streak": 6,
         "longest_loss_streak": 6,
         "volume": 36.90594059405941,
-        "volume_at": "2026-11-28T23:00:31Z",
+        "volume_at": "2026-11-29T03:42:18Z",
         "leaderboard": 36.90594059405941
       },
       {
@@ -6615,7 +6615,7 @@
         "best_streak": 5,
         "longest_loss_streak": 6,
         "volume": 476.51485148514854,
-        "volume_at": "2026-11-28T23:00:56Z",
+        "volume_at": "2026-11-29T03:42:18Z",
         "leaderboard": 476.51485148514854
       },
       {
@@ -6853,7 +6853,7 @@
         "best_streak": 5,
         "longest_loss_streak": 6,
         "volume": 134.46039603960395,
-        "volume_at": "2026-11-28T23:01:52Z",
+        "volume_at": "2026-11-29T03:42:49Z",
         "leaderboard": 139.41028962253105
       },
       {
@@ -6895,7 +6895,7 @@
         "best_streak": 5,
         "longest_loss_streak": 6,
         "volume": 216.83168316831683,
-        "volume_at": "2026-11-28T23:01:06Z",
+        "volume_at": "2026-11-29T03:42:49Z",
         "leaderboard": 216.83168316831683
       },
       {
@@ -6951,7 +6951,7 @@
         "best_streak": 5,
         "longest_loss_streak": 9,
         "volume": 215.84158415841586,
-        "volume_at": "2026-11-28T23:01:45Z",
+        "volume_at": "2026-11-29T03:42:34Z",
         "leaderboard": 215.84158415841586
       },
       {
@@ -6993,7 +6993,7 @@
         "best_streak": 7,
         "longest_loss_streak": 10,
         "volume": 321.1188118811881,
-        "volume_at": "2026-11-28T23:01:30Z",
+        "volume_at": "2026-11-29T03:42:37Z",
         "leaderboard": 321.1188118811881
       },
       {
@@ -7049,7 +7049,7 @@
         "best_streak": 7,
         "longest_loss_streak": 10,
         "volume": 354.6831683168317,
-        "volume_at": "2026-11-28T23:01:11Z",
+        "volume_at": "2026-11-29T03:42:37Z",
         "leaderboard": 354.6831683168317
       },
       {
@@ -7063,7 +7063,7 @@
         "best_streak": 8,
         "longest_loss_streak": 10,
         "volume": 188.98178217821783,
-        "volume_at": "2026-11-28T23:01:41Z",
+        "volume_at": "2026-11-29T03:42:30Z",
         "leaderboard": 188.98178217821783
       },
       {
@@ -7105,7 +7105,7 @@
         "best_streak": 10,
         "longest_loss_streak": 7,
         "volume": 264.5948283913855,
-        "volume_at": "2026-11-28T23:00:31Z",
+        "volume_at": "2026-11-29T03:42:18Z",
         "leaderboard": 264.5948283913855
       },
       {
@@ -7119,7 +7119,7 @@
         "best_streak": 11,
         "longest_loss_streak": 4,
         "volume": 246.3101829987986,
-        "volume_at": "2026-11-28T23:01:45Z",
+        "volume_at": "2026-11-29T03:42:33Z",
         "leaderboard": 246.3101829987986
       },
       {
@@ -7147,7 +7147,7 @@
         "best_streak": 7,
         "longest_loss_streak": 10,
         "volume": 341.2772277227723,
-        "volume_at": "2026-11-28T23:01:06Z",
+        "volume_at": "2026-11-29T03:42:41Z",
         "leaderboard": 341.2772277227723
       },
       {
@@ -7217,7 +7217,7 @@
         "best_streak": 6,
         "longest_loss_streak": 9,
         "volume": 697.6486746844397,
-        "volume_at": "2026-11-28T23:01:41Z",
+        "volume_at": "2026-11-29T03:42:30Z",
         "leaderboard": 2745.4963312677783
       },
       {
@@ -7329,7 +7329,7 @@
         "best_streak": 8,
         "longest_loss_streak": 11,
         "volume": 1760.381188118812,
-        "volume_at": "2026-11-28T23:01:03Z",
+        "volume_at": "2026-11-29T03:42:26Z",
         "leaderboard": 1760.381188118812
       },
       {
@@ -7371,7 +7371,7 @@
         "best_streak": 5,
         "longest_loss_streak": 11,
         "volume": 1369.123334867432,
-        "volume_at": "2026-11-28T23:00:56Z",
+        "volume_at": "2026-11-29T03:42:18Z",
         "leaderboard": 1369.123334867432
       },
       {
@@ -7385,7 +7385,7 @@
         "best_streak": 3,
         "longest_loss_streak": 11,
         "volume": 1563.1019968950768,
-        "volume_at": "2026-11-28T23:00:31Z",
+        "volume_at": "2026-11-29T03:42:18Z",
         "leaderboard": 1563.1019968950768
       },
       {
