@@ -46080,7 +46080,7 @@
   },
   "blitzPlayers": {
     "status": "ok",
-    "fetched_at": "2026-11-27T06:35:23Z",
+    "fetched_at": "2026-11-30T09:32:12Z",
     "from": "2026-11-19",
     "to": "2026-11-25",
     "sort_by": "pnl",
@@ -50114,6 +50114,8 @@
         "volume_at": "2026-11-25T23:35:41Z"
       }
     ],
-    "note": "盈亏是已结算、含手续费的 racePnl。交易量是该周 /token-races/volume 的 userVolume（excludeSeed=true，周四 00:00 UTC 到下周四 00:00 UTC，不含结束时刻）；没查到的留空，页面显示「—」。轮次是 racesPlayed（参与轮数），不是成交笔数。种子钱包和 3 个 Agent 即使出现在榜上也会标出；种子的 userVolume 为 0。"
+    "note": "盈亏是已结算、含手续费的 racePnl。交易量是该周 /token-races/volume 的 userVolume（excludeSeed=true，周四 00:00 UTC 到下周四 00:00 UTC，不含结束时刻）；没查到的留空，页面显示「—」。轮次是 racesPlayed（参与轮数），不是成交笔数。种子钱包和 3 个 Agent 即使出现在榜上也会标出；种子的 userVolume 为 0。卡片上的真实成交量是同一接口不带 user 的 totalVolume（excludeSeed=true），不是各行相加。",
+    "real_volume": 63289.815476994016,
+    "real_volume_at": "2026-11-25T23:35:41Z"
   }
 }
