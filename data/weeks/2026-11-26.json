@@ -15,7 +15,7 @@
       "from": "2026-11-26T00:00:00.000Z",
       "to": "2026-12-03T00:00:00.000Z"
     },
-    "fetched_at": "2026-11-29T20:59:26Z",
+    "fetched_at": "2026-11-30T02:38:02Z",
     "snapshot_id": "15",
     "updated_at": "2026-11-26T07:18:44.947379+00:00",
     "period": {
@@ -33,7 +33,7 @@
   },
   "volume": {
     "period": "week",
-    "total_traders": 2547,
+    "total_traders": 2551,
     "returned": 200,
     "rows": [
       {
@@ -57,33 +57,14 @@
       },
       {
         "rank": 2,
-        "trader": "0x7597540e4AdFa8362cDa673B175f8BdBEA3936de",
-        "volume": 1067149.968816391,
-        "pnl": -40235.46363907521,
-        "pnl_pct": -3.7703663791230397,
-        "win_rate": 0.0,
-        "trade_count": 374,
-        "profitable_sells": 0,
-        "losing_sells": 374,
-        "winning_predictions": 0,
-        "losing_predictions": 0,
-        "points_rank": null,
-        "points": null,
-        "name": null,
-        "blitz_volume": 0.0,
-        "regular_volume": 4823.594987804288,
-        "pool_role": "agent"
-      },
-      {
-        "rank": 3,
         "trader": "0x583AF2BD8A25B2E5886176B7D5bfA4D209e5b8d4",
-        "volume": 1063688.151560149,
-        "pnl": -40213.298803525744,
-        "pnl_pct": -3.7805534210890177,
+        "volume": 1125879.367198242,
+        "pnl": -42516.604882154956,
+        "pnl_pct": -3.7763019841066803,
         "win_rate": 0.0,
-        "trade_count": 400,
+        "trade_count": 448,
         "profitable_sells": 0,
-        "losing_sells": 400,
+        "losing_sells": 448,
         "winning_predictions": 0,
         "losing_predictions": 0,
         "points_rank": null,
@@ -94,15 +75,34 @@
         "pool_role": "agent"
       },
       {
+        "rank": 3,
+        "trader": "0x7597540e4AdFa8362cDa673B175f8BdBEA3936de",
+        "volume": 1123946.1742959819,
+        "pnl": -42339.361939743896,
+        "pnl_pct": -3.767027541711635,
+        "win_rate": 0.0,
+        "trade_count": 413,
+        "profitable_sells": 0,
+        "losing_sells": 413,
+        "winning_predictions": 0,
+        "losing_predictions": 0,
+        "points_rank": null,
+        "points": null,
+        "name": null,
+        "blitz_volume": 0.0,
+        "regular_volume": 4823.594987804288,
+        "pool_role": "agent"
+      },
+      {
         "rank": 4,
         "trader": "0x66544aCf5d062e57f84d3dCb032880F9ACb27718",
-        "volume": 1054724.0470715023,
-        "pnl": -39975.089545157905,
-        "pnl_pct": -3.7900993777614986,
+        "volume": 1113051.2084769174,
+        "pnl": -42137.9802832872,
+        "pnl_pct": -3.785807873201825,
         "win_rate": 0.0,
-        "trade_count": 312,
+        "trade_count": 338,
         "profitable_sells": 0,
-        "losing_sells": 312,
+        "losing_sells": 338,
         "winning_predictions": 0,
         "losing_predictions": 0,
         "points_rank": null,
@@ -3839,9 +3839,9 @@
     ],
     "aggregate": {
       "complete": true,
-      "scanned_traders": 2547,
-      "total_traders": 2547,
-      "total_volume": 27970321.186238598,
+      "scanned_traders": 2551,
+      "total_traders": 2551,
+      "total_volume": 28150679.569079082,
       "mm": {
         "count": 0,
         "volume": 0.0,
@@ -3866,9 +3866,9 @@
         }
       },
       "retail": {
-        "count": 2538,
-        "volume": 10124844.008790603,
-        "share_pct": 36.19852607832057,
+        "count": 2542,
+        "volume": 10127887.809107983,
+        "share_pct": 35.97741853533273,
         "top": {
           "trader": "0x6394A6aE9d42299C08e67a4e5aeDd5d8181e1cF7",
           "volume": 461086.9080246255,
@@ -3877,28 +3877,28 @@
       },
       "agent": {
         "count": 3,
-        "volume": 3185562.167448042,
-        "share_pct": 11.389079682843754,
+        "volume": 3362876.7499711416,
+        "share_pct": 11.94598781077012,
         "addresses": [
-          {
-            "address": "0x7597540e4AdFa8362cDa673B175f8BdBEA3936de",
-            "id": "claude",
-            "label": "claude",
-            "volume": 1067149.968816,
-            "rank": 2
-          },
           {
             "address": "0x583AF2BD8A25B2E5886176B7D5bfA4D209e5b8d4",
             "id": "grok",
             "label": "grok",
-            "volume": 1063688.15156,
+            "volume": 1125879.367198,
+            "rank": 2
+          },
+          {
+            "address": "0x7597540e4AdFa8362cDa673B175f8BdBEA3936de",
+            "id": "claude",
+            "label": "claude",
+            "volume": 1123946.174296,
             "rank": 3
           },
           {
             "address": "0x66544aCf5d062e57f84d3dCb032880F9ACb27718",
             "id": "codex",
             "label": "codex",
-            "volume": 1054724.047072,
+            "volume": 1113051.208477,
             "rank": 4
           }
         ]
@@ -3906,7 +3906,7 @@
       "seed": {
         "count": 6,
         "volume": 14659915.01,
-        "share_pct": 52.412394238835844,
+        "share_pct": 52.0765936538973,
         "addresses": [
           {
             "address": "0x76dF1872D1658B439a044269C20F635D5dDF7296",
@@ -3957,18 +3957,18 @@
   },
   "breakdown": {
     "status": "ok",
-    "fetched_at": "2026-11-29T20:59:33Z",
+    "fetched_at": "2026-11-30T02:38:09Z",
     "formula": "regular = total - blitz_total - agents; blitz_seed = blitz_total - blitz_real",
-    "total": 27970321.186238598,
+    "total": 28150679.569079082,
     "blitz_total": 14747326.249392089,
     "blitz_real": 87411.23939208795,
     "blitz_seed": 14659915.01,
     "agents": {
-      "sum": 3149974.9571099696,
+      "sum": 3338813.6179347835,
       "codex": {
         "address": "0x66544aCf5d062e57f84d3dCb032880F9ACb27718",
         "label": "codex",
-        "volume": 1044059.9333548527,
+        "volume": 1103423.8185202675,
         "leaderboard_volume": 46516.05830812804,
         "baseline_volume": 2035229.7021657415,
         "end_volume": 2076927.2558971886,
@@ -3979,7 +3979,7 @@
       "claude": {
         "address": "0x7597540e4AdFa8362cDa673B175f8BdBEA3936de",
         "label": "claude",
-        "volume": 1054233.1991984681,
+        "volume": 1119137.3500952232,
         "leaderboard_volume": 72155.88032443843,
         "baseline_volume": 2077506.053658201,
         "end_volume": 2144838.338994835,
@@ -3990,7 +3990,7 @@
       "grok": {
         "address": "0x583AF2BD8A25B2E5886176B7D5bfA4D209e5b8d4",
         "label": "grok",
-        "volume": 1051681.8245566487,
+        "volume": 1116252.4493192928,
         "leaderboard_volume": 48100.422820740925,
         "baseline_volume": 2057888.8978540446,
         "end_volume": 2096390.1299798375,
@@ -3999,7 +3999,7 @@
         "match": false
       }
     },
-    "regular": 10073019.97973654,
+    "regular": 10064539.70175221,
     "reconciled": true,
     "residual": 0.0,
     "race_count": 6227,
@@ -4029,8 +4029,8 @@
       {
         "address": "0x81d48d2c5D0744e8eF7A5c35cDceB0A27A1c707B",
         "blitz": 30.297029702970296,
-        "regular": 2737.962714515433,
-        "leaderboard": 2768.2597442184033,
+        "regular": 3834.837973902669,
+        "leaderboard": 3865.135003605639,
         "agent": null,
         "role": "blitz_real",
         "races": 30
@@ -4055,12 +4055,12 @@
       },
       {
         "address": "0xa3f27FAdadD454221B431198Fc70dE0c4B3822Ba",
-        "blitz": 1369.123334867432,
+        "blitz": 2004.0629784317885,
         "regular": 0.0,
-        "leaderboard": 1369.123334867432,
+        "leaderboard": 2004.0629784317885,
         "agent": null,
         "role": "blitz_real",
-        "races": 402
+        "races": 619
       },
       {
         "address": "0x98e0aDe91D8aaBA571B5262BA78731a3E67A4152",
@@ -4082,12 +4082,12 @@
       },
       {
         "address": "0xb449F0A5541c8eFF7126Aa5FD6BD5d280E305243",
-        "blitz": 4852.455445544554,
+        "blitz": 7366.623762376237,
         "regular": 0.0,
-        "leaderboard": 4852.455445544554,
+        "leaderboard": 7366.623762376237,
         "agent": null,
         "role": "blitz_real",
-        "races": 351
+        "races": 511
       },
       {
         "address": "0xB0D58FEa43Dc2e0Ca703a4F84cd50E475Fe1410D",
@@ -4109,21 +4109,21 @@
       },
       {
         "address": "0xD8cA5869a172481B8C01D017DD93b68E274e7421",
-        "blitz": 565.2277227722773,
+        "blitz": 756.8118811881188,
         "regular": 0.0,
-        "leaderboard": 565.2277227722773,
+        "leaderboard": 756.8118811881188,
         "agent": null,
         "role": "blitz_real",
-        "races": 129
+        "races": 175
       },
       {
         "address": "0x3e15aeCD5DC386F4d2d71d5Bfa9e9Cf2623BFD96",
-        "blitz": 553.009900990099,
+        "blitz": 784.3465346534654,
         "regular": 0.0,
-        "leaderboard": 553.009900990099,
+        "leaderboard": 784.3465346534654,
         "agent": null,
         "role": "blitz_real",
-        "races": 119
+        "races": 162
       },
       {
         "address": "0x5416C471Cbc00e97aEE47177B9594C19d7E6C9b7",
@@ -4136,21 +4136,21 @@
       },
       {
         "address": "0x896B8f788a30a74bFf61620dCAF784E5aD701151",
-        "blitz": 14.438321693897064,
+        "blitz": 36.427794900147106,
         "regular": 0.0,
-        "leaderboard": 14.438321693897064,
+        "leaderboard": 36.427794900147106,
         "agent": null,
         "role": "blitz_real",
-        "races": 11
+        "races": 25
       },
       {
         "address": "0x9deD080D857928f99781E77f663038D7696b2c11",
-        "blitz": 476.51485148514854,
+        "blitz": 644.5940594059406,
         "regular": 0.0,
-        "leaderboard": 476.51485148514854,
+        "leaderboard": 644.5940594059406,
         "agent": null,
         "role": "blitz_real",
-        "races": 108
+        "races": 144
       },
       {
         "address": "0xA626297a17b8B77770B2FDFc20849e2E8A95338b",
@@ -4163,30 +4163,30 @@
       },
       {
         "address": "0x19543dd795789c28Fc5e68081ba8e1880bD6dC78",
-        "blitz": 324.5742574257426,
+        "blitz": 593.7227722772277,
         "regular": 0.0,
-        "leaderboard": 324.5742574257426,
+        "leaderboard": 593.7227722772277,
         "agent": null,
         "role": "blitz_real",
-        "races": 80
+        "races": 143
       },
       {
         "address": "0xbd4320116D97e21A6BCaD7789530a7511235F252",
-        "blitz": 215.6039603960396,
+        "blitz": 408.6732673267327,
         "regular": 0.0,
-        "leaderboard": 215.6039603960396,
+        "leaderboard": 408.6732673267327,
         "agent": null,
         "role": "blitz_real",
-        "races": 58
+        "races": 103
       },
       {
         "address": "0x41c44237c88548B66Bc5c3e07134F7e0a3B367f5",
-        "blitz": 344.6039603960396,
+        "blitz": 584.7425742574258,
         "regular": 0.0,
-        "leaderboard": 344.6039603960396,
+        "leaderboard": 584.7425742574258,
         "agent": null,
         "role": "blitz_real",
-        "races": 69
+        "races": 118
       },
       {
         "address": "0x76df1872d1658b439a044269c20f635d5ddf7296",
@@ -4272,13 +4272,13 @@
     ]
   },
   "blitzPlayers": {
-    "status": "partial",
-    "fetched_at": "2026-11-29T21:02:34Z",
+    "status": "ok",
+    "fetched_at": "2026-11-30T02:40:48Z",
     "from": "2026-11-26",
     "to": "2026-12-02",
     "sort_by": "pnl",
     "total": 533,
-    "volume_missing": 1,
+    "volume_missing": 0,
     "players": [
       {
         "address": "0xb449F0A5541c8eFF7126Aa5FD6BD5d280E305243",
@@ -4290,9 +4290,9 @@
         "win_rate": 0.4931506849315068,
         "best_streak": 8,
         "longest_loss_streak": 7,
-        "volume": 4852.455445544554,
-        "volume_at": "2026-11-29T20:59:33Z",
-        "leaderboard": 4852.455445544554
+        "volume": 7366.623762376237,
+        "volume_at": "2026-11-30T02:38:20Z",
+        "leaderboard": 7366.623762376237
       },
       {
         "address": "0xA626297a17b8B77770B2FDFc20849e2E8A95338b",
@@ -4305,7 +4305,7 @@
         "best_streak": 7,
         "longest_loss_streak": 6,
         "volume": 2772.2772277227723,
-        "volume_at": "2026-11-29T20:59:33Z",
+        "volume_at": "2026-11-30T02:38:09Z",
         "leaderboard": 2772.2772277227723
       },
       {
@@ -4318,9 +4318,9 @@
         "win_rate": 0.49710982658959535,
         "best_streak": 9,
         "longest_loss_streak": 8,
-        "volume": 1504.950495049505,
-        "volume_at": "2026-11-28T23:00:49Z",
-        "leaderboard": 1504.950495049505
+        "volume": 4980.19801980198,
+        "volume_at": "2026-11-30T02:38:17Z",
+        "leaderboard": 4980.19801980198
       },
       {
         "address": "0x793dd8231145Be9ac9b1b17aa0386A548dE63f46",
@@ -4333,7 +4333,7 @@
         "best_streak": 4,
         "longest_loss_streak": 5,
         "volume": 2475.2475247524753,
-        "volume_at": "2026-11-29T20:59:33Z",
+        "volume_at": "2026-11-30T02:38:09Z",
         "leaderboard": 2475.2475247524753
       },
       {
@@ -4346,9 +4346,9 @@
         "win_rate": 0.47096774193548385,
         "best_streak": 4,
         "longest_loss_streak": 12,
-        "volume": 1247.5247524752476,
-        "volume_at": "2026-11-29T03:42:25Z",
-        "leaderboard": 1247.5247524752476
+        "volume": 4712.8712871287125,
+        "volume_at": "2026-11-30T02:38:17Z",
+        "leaderboard": 4712.8712871287125
       },
       {
         "address": "0x20fF275Ee89cbf0eCe757D1691325b653dD4E756",
@@ -4361,7 +4361,7 @@
         "best_streak": 1,
         "longest_loss_streak": 1,
         "volume": 294.3665523142994,
-        "volume_at": "2026-11-29T12:41:47Z",
+        "volume_at": "2026-11-30T02:40:37Z",
         "leaderboard": 294.3665523142994
       },
       {
@@ -4374,9 +4374,9 @@
         "win_rate": 0.5555555555555556,
         "best_streak": 3,
         "longest_loss_streak": 2,
-        "volume": 215.8696831660562,
-        "volume_at": "2026-11-29T12:41:47Z",
-        "leaderboard": 215.8696831660562
+        "volume": 313.99141720989195,
+        "volume_at": "2026-11-30T02:38:51Z",
+        "leaderboard": 313.99141720989195
       },
       {
         "address": "0xe1Dc7d4E4E6eb64BfD8D52E1D762F1F1d8FF4239",
@@ -4388,9 +4388,9 @@
         "win_rate": 0.5238095238095238,
         "best_streak": 8,
         "longest_loss_streak": 10,
-        "volume": 186.55445544554456,
-        "volume_at": "2026-11-29T03:42:29Z",
-        "leaderboard": 186.55445544554456
+        "volume": 435.2970297029703,
+        "volume_at": "2026-11-30T02:38:28Z",
+        "leaderboard": 435.2970297029703
       },
       {
         "address": "0x5c5654f8E1DefE8bfc7B4F8473a20E764cB38A18",
@@ -4403,7 +4403,7 @@
         "best_streak": 1,
         "longest_loss_streak": 2,
         "volume": 112.84057504534428,
-        "volume_at": "2026-11-29T12:41:47Z",
+        "volume_at": "2026-11-30T02:40:41Z",
         "leaderboard": 112.84057504534428
       },
       {
@@ -4416,9 +4416,9 @@
         "win_rate": 0.4246575342465753,
         "best_streak": 5,
         "longest_loss_streak": 7,
-        "volume": 1148.5148514851485,
-        "volume_at": "2026-11-29T03:42:45Z",
-        "leaderboard": 1148.5148514851485
+        "volume": 4386.138613861386,
+        "volume_at": "2026-11-30T02:38:17Z",
+        "leaderboard": 4386.138613861386
       },
       {
         "address": "0x3eE0E293f1Fa1eb8C41fa60888D7F7bf2D6D81F5",
@@ -4430,9 +4430,9 @@
         "win_rate": 0.46405228758169936,
         "best_streak": 6,
         "longest_loss_streak": 5,
-        "volume": 490.3069306930693,
-        "volume_at": "2026-11-29T03:42:26Z",
-        "leaderboard": 490.3069306930693
+        "volume": 644.950495049505,
+        "volume_at": "2026-11-30T02:38:39Z",
+        "leaderboard": 644.950495049505
       },
       {
         "address": "0xB0D58FEa43Dc2e0Ca703a4F84cd50E475Fe1410D",
@@ -4445,7 +4445,7 @@
         "best_streak": 5,
         "longest_loss_streak": 6,
         "volume": 2340.5940594059407,
-        "volume_at": "2026-11-29T20:59:33Z",
+        "volume_at": "2026-11-30T02:38:09Z",
         "leaderboard": 2340.5940594059407
       },
       {
@@ -4458,9 +4458,9 @@
         "win_rate": 0.5339805825242718,
         "best_streak": 4,
         "longest_loss_streak": 5,
-        "volume": 215.6039603960396,
-        "volume_at": "2026-11-29T20:59:33Z",
-        "leaderboard": 215.6039603960396
+        "volume": 408.6732673267327,
+        "volume_at": "2026-11-30T02:38:35Z",
+        "leaderboard": 408.6732673267327
       },
       {
         "address": "0x3e15aeCD5DC386F4d2d71d5Bfa9e9Cf2623BFD96",
@@ -4472,9 +4472,9 @@
         "win_rate": 0.4567901234567901,
         "best_streak": 6,
         "longest_loss_streak": 5,
-        "volume": 553.009900990099,
-        "volume_at": "2026-11-29T20:59:33Z",
-        "leaderboard": 553.009900990099
+        "volume": 784.3465346534654,
+        "volume_at": "2026-11-30T02:38:31Z",
+        "leaderboard": 784.3465346534654
       },
       {
         "address": "0x19543dd795789c28Fc5e68081ba8e1880bD6dC78",
@@ -4486,9 +4486,9 @@
         "win_rate": 0.45454545454545453,
         "best_streak": 4,
         "longest_loss_streak": 7,
-        "volume": 324.5742574257426,
-        "volume_at": "2026-11-29T20:59:33Z",
-        "leaderboard": 324.5742574257426
+        "volume": 593.7227722772277,
+        "volume_at": "2026-11-30T02:38:25Z",
+        "leaderboard": 593.7227722772277
       },
       {
         "address": "0x41c44237c88548B66Bc5c3e07134F7e0a3B367f5",
@@ -4500,9 +4500,9 @@
         "win_rate": 0.4745762711864407,
         "best_streak": 5,
         "longest_loss_streak": 5,
-        "volume": 344.6039603960396,
-        "volume_at": "2026-11-29T20:59:33Z",
-        "leaderboard": 344.6039603960396
+        "volume": 584.7425742574258,
+        "volume_at": "2026-11-30T02:38:28Z",
+        "leaderboard": 584.7425742574258
       },
       {
         "address": "0xD8cA5869a172481B8C01D017DD93b68E274e7421",
@@ -4514,9 +4514,9 @@
         "win_rate": 0.44571428571428573,
         "best_streak": 5,
         "longest_loss_streak": 9,
-        "volume": 565.2277227722773,
-        "volume_at": "2026-11-29T20:59:33Z",
-        "leaderboard": 565.2277227722773
+        "volume": 756.8118811881188,
+        "volume_at": "2026-11-30T02:38:35Z",
+        "leaderboard": 756.8118811881188
       },
       {
         "address": "0x4471Dc71FC2DEeF62b2C258Ceebd4c01E7A0BEEa",
@@ -4528,9 +4528,9 @@
         "win_rate": 0.4409937888198758,
         "best_streak": 8,
         "longest_loss_streak": 10,
-        "volume": 298.6831683168317,
-        "volume_at": "2026-11-29T03:42:41Z",
-        "leaderboard": 298.6831683168317
+        "volume": 537.2970297029703,
+        "volume_at": "2026-11-30T02:38:28Z",
+        "leaderboard": 537.2970297029703
       },
       {
         "address": "0xbe12DAeD8dd7b25a7F531f910D9473c7976E8D73",
@@ -4543,7 +4543,7 @@
         "best_streak": 1,
         "longest_loss_streak": 3,
         "volume": 78.49712035028205,
-        "volume_at": "2026-11-29T20:59:42Z",
+        "volume_at": "2026-11-30T02:40:40Z",
         "leaderboard": 78.49712035028205
       },
       {
@@ -4557,7 +4557,7 @@
         "best_streak": 1,
         "longest_loss_streak": 1,
         "volume": 44.15481172239863,
-        "volume_at": "2026-11-29T20:59:42Z",
+        "volume_at": "2026-11-30T02:40:41Z",
         "leaderboard": 44.15481172239863
       },
       {
@@ -4571,7 +4571,7 @@
         "best_streak": 3,
         "longest_loss_streak": 2,
         "volume": 35.3236798220503,
-        "volume_at": "2026-11-29T03:42:34Z",
+        "volume_at": "2026-11-30T02:40:45Z",
         "leaderboard": 35.3236798220503
       },
       {
@@ -4585,7 +4585,7 @@
         "best_streak": 2,
         "longest_loss_streak": 2,
         "volume": 117.74529588551285,
-        "volume_at": "2026-11-29T12:41:50Z",
+        "volume_at": "2026-11-30T02:40:44Z",
         "leaderboard": 117.74529588551285
       },
       {
@@ -4598,9 +4598,9 @@
         "win_rate": 0.5454545454545454,
         "best_streak": 3,
         "longest_loss_streak": 2,
-        "volume": 23.54930409056842,
-        "volume_at": "2026-11-29T03:42:41Z",
-        "leaderboard": 23.54930409056842
+        "volume": 35.324207331360185,
+        "volume_at": "2026-11-30T02:39:39Z",
+        "leaderboard": 35.324207331360185
       },
       {
         "address": "0x41b3db0B5Aa53056bf36773357142dF8A6e93C66",
@@ -4612,9 +4612,9 @@
         "win_rate": 0.5043478260869565,
         "best_streak": 6,
         "longest_loss_streak": 4,
-        "volume": 31.683168316831683,
-        "volume_at": "2026-11-29T12:41:58Z",
-        "leaderboard": 31.683168316831683
+        "volume": 196.03960396039605,
+        "volume_at": "2026-11-30T02:38:39Z",
+        "leaderboard": 196.03960396039605
       },
       {
         "address": "0xCF664C3A88c81A9a290e1f492741EDE6234Ef585",
@@ -4627,7 +4627,7 @@
         "best_streak": 1,
         "longest_loss_streak": 1,
         "volume": 24.53029222128856,
-        "volume_at": "2026-11-29T20:59:42Z",
+        "volume_at": "2026-11-30T02:40:48Z",
         "leaderboard": 24.53029222128856
       },
       {
@@ -4640,9 +4640,9 @@
         "win_rate": 0.4838709677419355,
         "best_streak": 3,
         "longest_loss_streak": 3,
-        "volume": 35.64356435643565,
-        "volume_at": "2026-11-29T12:41:54Z",
-        "leaderboard": 35.64356435643565
+        "volume": 69.3069306930693,
+        "volume_at": "2026-11-30T02:39:25Z",
+        "leaderboard": 69.3069306930693
       },
       {
         "address": "0x2fB25FD8aF8b6AA679847Ae8B9EF36944f0064BD",
@@ -4696,9 +4696,9 @@
         "win_rate": 0.47540983606557374,
         "best_streak": 5,
         "longest_loss_streak": 6,
-        "volume": 71.43564356435644,
-        "volume_at": "2026-11-29T12:42:02Z",
-        "leaderboard": 71.43564356435644
+        "volume": 120.94059405940594,
+        "volume_at": "2026-11-30T02:39:17Z",
+        "leaderboard": 120.94059405940594
       },
       {
         "address": "0xF775a5ecb2B17A2fCc0c32C00Ffd4900bfEE128b",
@@ -4724,9 +4724,9 @@
         "win_rate": 0.43478260869565216,
         "best_streak": 3,
         "longest_loss_streak": 4,
-        "volume": 14.71822870892667,
-        "volume_at": "2026-11-29T03:42:45Z",
-        "leaderboard": 14.71822870892667
+        "volume": 186.43139674825355,
+        "volume_at": "2026-11-30T02:38:35Z",
+        "leaderboard": 186.43139674825355
       },
       {
         "address": "0x4DD2DdD3370ceA64Ef76327109Afeb7c45bd2768",
@@ -4766,9 +4766,9 @@
         "win_rate": 0.3,
         "best_streak": 2,
         "longest_loss_streak": 4,
-        "volume": 15.699490007530112,
-        "volume_at": "2026-11-29T03:42:49Z",
-        "leaderboard": 15.699490007530112
+        "volume": 46.11717104424634,
+        "volume_at": "2026-11-30T02:39:25Z",
+        "leaderboard": 46.11717104424634
       },
       {
         "address": "0x8AdD1622200baA80B44B9160a78Fd714D99BDAE9",
@@ -4780,9 +4780,9 @@
         "win_rate": 0.5172413793103449,
         "best_streak": 6,
         "longest_loss_streak": 5,
-        "volume": 5.9405940594059405,
-        "volume_at": "2026-11-28T23:01:19Z",
-        "leaderboard": 5.9405940594059405
+        "volume": 86.13861386138613,
+        "volume_at": "2026-11-30T02:39:06Z",
+        "leaderboard": 86.13861386138613
       },
       {
         "address": "0x92a40Cf5aF69bf8c9d448B695578d6C4379792f2",
@@ -4794,9 +4794,9 @@
         "win_rate": 0.5,
         "best_streak": 3,
         "longest_loss_streak": 3,
-        "volume": 39.45544554455446,
-        "volume_at": "2026-11-29T12:41:50Z",
-        "leaderboard": 39.45544554455446
+        "volume": 51.336633663366335,
+        "volume_at": "2026-11-30T02:39:40Z",
+        "leaderboard": 51.336633663366335
       },
       {
         "address": "0x1FFCe3E1084ED044c8c4Fa974808dD1E39eaFa73",
@@ -4836,9 +4836,9 @@
         "win_rate": 0.5052631578947369,
         "best_streak": 6,
         "longest_loss_streak": 4,
-        "volume": 6.930693069306931,
-        "volume_at": "2026-11-28T23:01:22Z",
-        "leaderboard": 6.930693069306931
+        "volume": 94.05940594059406,
+        "volume_at": "2026-11-30T02:38:55Z",
+        "leaderboard": 94.05940594059406
       },
       {
         "address": "0x5b00c4A656a89eE968d521fbD195ffdfBDcDDB82",
@@ -4850,9 +4850,9 @@
         "win_rate": 0.5056179775280899,
         "best_streak": 5,
         "longest_loss_streak": 5,
-        "volume": 5.9405940594059405,
-        "volume_at": "2026-11-29T03:42:52Z",
-        "leaderboard": 5.9405940594059405
+        "volume": 88.11881188118812,
+        "volume_at": "2026-11-30T02:39:02Z",
+        "leaderboard": 88.11881188118812
       },
       {
         "address": "0xd813Bc31657E064a99546383c8181daca3Ca93FF",
@@ -4864,9 +4864,9 @@
         "win_rate": 0.46511627906976744,
         "best_streak": 5,
         "longest_loss_streak": 4,
-        "volume": 49.504950495049506,
-        "volume_at": "2026-11-29T12:41:58Z",
-        "leaderboard": 47.524752475247524
+        "volume": 84.21782178217822,
+        "volume_at": "2026-11-30T02:39:24Z",
+        "leaderboard": 84.21782178217822
       },
       {
         "address": "0x012C2Fdd2113C10ECe9198c823c138F5e3310497",
@@ -4892,9 +4892,9 @@
         "win_rate": 0.5,
         "best_streak": 7,
         "longest_loss_streak": 4,
-        "volume": 6.930693069306931,
-        "volume_at": "2026-11-28T23:01:22Z",
-        "leaderboard": 6.930693069306931
+        "volume": 93.06930693069307,
+        "volume_at": "2026-11-30T02:38:58Z",
+        "leaderboard": 93.06930693069307
       },
       {
         "address": "0xc00932bE256c8D85C12A1Db18b8cc86D697FA9f4",
@@ -4906,9 +4906,9 @@
         "win_rate": 0.4948453608247423,
         "best_streak": 6,
         "longest_loss_streak": 4,
-        "volume": 7.920792079207921,
-        "volume_at": "2026-11-28T23:01:25Z",
-        "leaderboard": 7.920792079207921
+        "volume": 96.03960396039604,
+        "volume_at": "2026-11-30T02:38:54Z",
+        "leaderboard": 96.03960396039604
       },
       {
         "address": "0xB91C94F7098Dd3d6CB8F81Fd99E5aF277437136c",
@@ -4920,9 +4920,9 @@
         "win_rate": 0.49473684210526314,
         "best_streak": 5,
         "longest_loss_streak": 5,
-        "volume": 6.930693069306931,
-        "volume_at": "2026-11-28T23:01:22Z",
-        "leaderboard": 6.930693069306931
+        "volume": 94.05940594059406,
+        "volume_at": "2026-11-30T02:38:58Z",
+        "leaderboard": 94.05940594059406
       },
       {
         "address": "0x1CBF9936D1FD7C343c855284F310D60625e84bFf",
@@ -4948,9 +4948,9 @@
         "win_rate": 0.42857142857142855,
         "best_streak": 2,
         "longest_loss_streak": 3,
-        "volume": 1.9651251028661407,
-        "volume_at": "2026-11-28T17:48:04Z",
-        "leaderboard": 1.9651251028661407
+        "volume": 27.477418060067667,
+        "volume_at": "2026-11-30T02:39:28Z",
+        "leaderboard": 27.477418060067667
       },
       {
         "address": "0xA1A0A7634323375BA0db4731417a8A4158FF754E",
@@ -4962,9 +4962,9 @@
         "win_rate": 0.4895833333333333,
         "best_streak": 7,
         "longest_loss_streak": 5,
-        "volume": 7.920792079207921,
-        "volume_at": "2026-11-28T23:01:22Z",
-        "leaderboard": 7.920792079207921
+        "volume": 95.04950495049505,
+        "volume_at": "2026-11-30T02:38:58Z",
+        "leaderboard": 95.04950495049505
       },
       {
         "address": "0x1F43c2989Dc50F3Cc08300Ac9c3bBC11E8b1a7d8",
@@ -4976,9 +4976,9 @@
         "win_rate": 0.48936170212765956,
         "best_streak": 6,
         "longest_loss_streak": 6,
-        "volume": 6.930693069306931,
-        "volume_at": "2026-11-28T23:01:18Z",
-        "leaderboard": 6.930693069306931
+        "volume": 93.06930693069307,
+        "volume_at": "2026-11-30T02:38:58Z",
+        "leaderboard": 93.06930693069307
       },
       {
         "address": "0x131E0255527249A61e20E9c32c1e03DD00c1212C",
@@ -4990,9 +4990,9 @@
         "win_rate": 0.4838709677419355,
         "best_streak": 4,
         "longest_loss_streak": 5,
-        "volume": 39.603960396039604,
-        "volume_at": "2026-11-29T12:42:01Z",
-        "leaderboard": 39.603960396039604
+        "volume": 61.386138613861384,
+        "volume_at": "2026-11-30T02:39:32Z",
+        "leaderboard": 61.386138613861384
       },
       {
         "address": "0x12079663D02243586d0c303Ba9cF572e6dd50378",
@@ -5004,9 +5004,9 @@
         "win_rate": 0.48863636363636365,
         "best_streak": 6,
         "longest_loss_streak": 5,
-        "volume": 5.9405940594059405,
-        "volume_at": "2026-11-29T03:42:53Z",
-        "leaderboard": 5.9405940594059405
+        "volume": 87.12871287128714,
+        "volume_at": "2026-11-30T02:39:02Z",
+        "leaderboard": 87.12871287128714
       },
       {
         "address": "0xFb8Aeee38968Eaf3Cb7B9bC42159618E42b486Cf",
@@ -5060,9 +5060,9 @@
         "win_rate": 0.4835164835164835,
         "best_streak": 7,
         "longest_loss_streak": 7,
-        "volume": 5.9405940594059405,
-        "volume_at": "2026-11-28T23:01:33Z",
-        "leaderboard": 5.9405940594059405
+        "volume": 90.0990099009901,
+        "volume_at": "2026-11-30T02:39:02Z",
+        "leaderboard": 90.0990099009901
       },
       {
         "address": "0xdf927D8F323A6ac9dBfE9d2AC253d7Af604906e1",
@@ -5116,9 +5116,9 @@
         "win_rate": 0.4696969696969697,
         "best_streak": 9,
         "longest_loss_streak": 7,
-        "volume": 69.66796816654808,
-        "volume_at": "2026-11-29T03:42:33Z",
-        "leaderboard": 69.66796816654808
+        "volume": 196.24802882471857,
+        "volume_at": "2026-11-30T02:38:43Z",
+        "leaderboard": 196.24802882471857
       },
       {
         "address": "0x4FeC829f2A48da084284B562dBDA29C094201432",
@@ -5158,9 +5158,9 @@
         "win_rate": 0.46226415094339623,
         "best_streak": 7,
         "longest_loss_streak": 9,
-        "volume": 25.742574257425744,
-        "volume_at": "2026-11-28T23:01:15Z",
-        "leaderboard": 25.742574257425744
+        "volume": 104.95049504950495,
+        "volume_at": "2026-11-30T02:39:06Z",
+        "leaderboard": 104.95049504950495
       },
       {
         "address": "0xe5641D29C91a3Fdbc6D54fcC00Cfac481B18Ca46",
@@ -5550,9 +5550,9 @@
         "win_rate": 0.4666666666666667,
         "best_streak": 2,
         "longest_loss_streak": 3,
-        "volume": 29.544554455445546,
-        "volume_at": "2026-11-29T12:41:58Z",
-        "leaderboard": 29.544554455445546
+        "volume": 31.871287128712872,
+        "volume_at": "2026-11-30T02:40:33Z",
+        "leaderboard": 31.871287128712872
       },
       {
         "address": "0x8E2C21c55a3B206067e06929DDf688512cD7D3DD",
@@ -5565,7 +5565,7 @@
         "best_streak": 3,
         "longest_loss_streak": 1,
         "volume": 4.420792079207921,
-        "volume_at": "2026-11-29T20:59:33Z",
+        "volume_at": "2026-11-30T02:38:09Z",
         "leaderboard": 4.420792079207921
       },
       {
@@ -5620,9 +5620,9 @@
         "win_rate": 0.4563106796116505,
         "best_streak": 7,
         "longest_loss_streak": 9,
-        "volume": 24.752475247524753,
-        "volume_at": "2026-11-28T23:01:15Z",
-        "leaderboard": 24.752475247524753
+        "volume": 101.98019801980197,
+        "volume_at": "2026-11-30T02:39:09Z",
+        "leaderboard": 101.98019801980197
       },
       {
         "address": "0x46Dd7f0b4bD5a6Fdbd82356EB20d4264e66dF8c7",
@@ -5648,9 +5648,9 @@
         "win_rate": 0.46,
         "best_streak": 7,
         "longest_loss_streak": 9,
-        "volume": 21.782178217821784,
-        "volume_at": "2026-11-28T23:01:15Z",
-        "leaderboard": 21.782178217821784
+        "volume": 99.00990099009901,
+        "volume_at": "2026-11-30T02:39:05Z",
+        "leaderboard": 99.00990099009901
       },
       {
         "address": "0x8E07088F79B73a6c85b7d86F5420ED0235322F66",
@@ -5704,9 +5704,9 @@
         "win_rate": 0.5,
         "best_streak": 2,
         "longest_loss_streak": 1,
-        "volume": 1.9624472407400102,
-        "volume_at": "2026-11-28T17:47:55Z",
-        "leaderboard": 1.9624472407400102
+        "volume": 5.887341722220031,
+        "volume_at": "2026-11-30T02:40:13Z",
+        "leaderboard": 5.887341722220031
       },
       {
         "address": "0x4EF6D79354ff3b4E72790218fd42E5a7F2681F3b",
@@ -5760,9 +5760,9 @@
         "win_rate": 0.4608695652173913,
         "best_streak": 5,
         "longest_loss_streak": 7,
-        "volume": 1.9801980198019802,
-        "volume_at": "2026-11-28T23:01:33Z",
-        "leaderboard": 1.9801980198019802
+        "volume": 113.86138613861387,
+        "volume_at": "2026-11-30T02:38:47Z",
+        "leaderboard": 113.86138613861387
       },
       {
         "address": "0xD3b4cF3B4203fcf8A4F0e507B45D6a8a95902FaB",
@@ -5830,9 +5830,9 @@
         "win_rate": 0.46017699115044247,
         "best_streak": 5,
         "longest_loss_streak": 6,
-        "volume": 1.9801980198019802,
-        "volume_at": "2026-11-28T23:01:38Z",
-        "leaderboard": 1.9801980198019802
+        "volume": 111.88118811881188,
+        "volume_at": "2026-11-30T02:38:47Z",
+        "leaderboard": 111.88118811881188
       },
       {
         "address": "0x695d307fa7e5744D830c30dd16690b07E580CFBe",
@@ -5956,9 +5956,9 @@
         "win_rate": 0.4,
         "best_streak": 3,
         "longest_loss_streak": 4,
-        "volume": 6.8685967417458915,
-        "volume_at": "2026-11-28T09:29:17Z",
-        "leaderboard": 6.8685967417458915
+        "volume": 10.793491226993751,
+        "volume_at": "2026-11-30T02:40:09Z",
+        "leaderboard": 10.793491226993751
       },
       {
         "address": "0xa87B4FC59a6431b723a0F820BDD59f1510B1726c",
@@ -5984,9 +5984,9 @@
         "win_rate": 0.4519230769230769,
         "best_streak": 7,
         "longest_loss_streak": 9,
-        "volume": 23.762376237623762,
-        "volume_at": "2026-11-28T23:01:25Z",
-        "leaderboard": 23.762376237623762
+        "volume": 102.97029702970298,
+        "volume_at": "2026-11-30T02:39:05Z",
+        "leaderboard": 102.97029702970298
       },
       {
         "address": "0xC0403A78A6d07dbeBd208D82FeA70055489C6623",
@@ -5998,9 +5998,9 @@
         "win_rate": 0.45161290322580644,
         "best_streak": 7,
         "longest_loss_streak": 9,
-        "volume": 19.801980198019802,
-        "volume_at": "2026-11-28T23:01:30Z",
-        "leaderboard": 19.801980198019802
+        "volume": 92.07920792079207,
+        "volume_at": "2026-11-30T02:39:13Z",
+        "leaderboard": 92.07920792079207
       },
       {
         "address": "0xD467674B94AaD6B2Ae3358dCa79024Ede00181Ae",
@@ -6012,9 +6012,9 @@
         "win_rate": 0.45263157894736844,
         "best_streak": 7,
         "longest_loss_streak": 9,
-        "volume": 19.801980198019802,
-        "volume_at": "2026-11-28T23:01:30Z",
-        "leaderboard": 19.801980198019802
+        "volume": 94.05940594059406,
+        "volume_at": "2026-11-30T02:39:09Z",
+        "leaderboard": 94.05940594059406
       },
       {
         "address": "0x0D9bbd770947a22A23D4DB234d382Ef34361865F",
@@ -6054,9 +6054,9 @@
         "win_rate": 0.45871559633027525,
         "best_streak": 5,
         "longest_loss_streak": 6,
-        "volume": 0.9900990099009901,
-        "volume_at": "2026-11-28T23:00:42Z",
-        "leaderboard": 0.9900990099009901
+        "volume": 107.92079207920793,
+        "volume_at": "2026-11-30T02:38:51Z",
+        "leaderboard": 107.92079207920793
       },
       {
         "address": "0x2a8b0536A09fE7F7e36Ec60B295F1430000C1cE6",
@@ -6110,9 +6110,9 @@
         "win_rate": 0.45263157894736844,
         "best_streak": 7,
         "longest_loss_streak": 9,
-        "volume": 19.801980198019802,
-        "volume_at": "2026-11-28T23:01:26Z",
-        "leaderboard": 19.801980198019802
+        "volume": 94.05940594059406,
+        "volume_at": "2026-11-30T02:39:13Z",
+        "leaderboard": 94.05940594059406
       },
       {
         "address": "0xe37CB914bBA1A3ff3FF3D4A5A1C1b20Bc15C5A8a",
@@ -6152,9 +6152,9 @@
         "win_rate": 0.45454545454545453,
         "best_streak": 2,
         "longest_loss_streak": 4,
-        "volume": 8.316831683168317,
-        "volume_at": "2026-11-29T12:43:00Z",
-        "leaderboard": 8.316831683168317
+        "volume": 11.435643564356436,
+        "volume_at": "2026-11-30T02:40:13Z",
+        "leaderboard": 11.435643564356436
       },
       {
         "address": "0x1545207E4bb56eB0Ec5384089429415A9C2E812E",
@@ -6166,9 +6166,9 @@
         "win_rate": 0.45454545454545453,
         "best_streak": 2,
         "longest_loss_streak": 4,
-        "volume": 8.316831683168317,
-        "volume_at": "2026-11-29T12:43:08Z",
-        "leaderboard": 8.316831683168317
+        "volume": 11.435643564356436,
+        "volume_at": "2026-11-30T02:40:17Z",
+        "leaderboard": 11.435643564356436
       },
       {
         "address": "0x160847C93f9C1e5cEBb0144c78E83B11A2D554f4",
@@ -6180,9 +6180,9 @@
         "win_rate": 0.45454545454545453,
         "best_streak": 2,
         "longest_loss_streak": 4,
-        "volume": 8.316831683168317,
-        "volume_at": "2026-11-29T12:43:08Z",
-        "leaderboard": 8.316831683168317
+        "volume": 11.435643564356436,
+        "volume_at": "2026-11-30T02:40:17Z",
+        "leaderboard": 11.435643564356436
       },
       {
         "address": "0x56d053496271EF5181664a9e68FaB2EDa9c5Be6A",
@@ -6194,9 +6194,9 @@
         "win_rate": 0.45454545454545453,
         "best_streak": 2,
         "longest_loss_streak": 4,
-        "volume": 8.316831683168317,
-        "volume_at": "2026-11-29T12:43:15Z",
-        "leaderboard": 8.316831683168317
+        "volume": 11.435643564356436,
+        "volume_at": "2026-11-30T02:40:17Z",
+        "leaderboard": 11.435643564356436
       },
       {
         "address": "0x5BA134C0cEd590446B128c4BeF51BBD79A30Ef98",
@@ -6208,9 +6208,9 @@
         "win_rate": 0.45454545454545453,
         "best_streak": 2,
         "longest_loss_streak": 4,
-        "volume": 8.316831683168317,
-        "volume_at": "2026-11-29T12:43:15Z",
-        "leaderboard": 8.316831683168317
+        "volume": 11.435643564356436,
+        "volume_at": "2026-11-30T02:40:17Z",
+        "leaderboard": 11.435643564356436
       },
       {
         "address": "0x5b13721Fd4567f99C666fBDfbFC8662e1eCBd0E1",
@@ -6222,9 +6222,9 @@
         "win_rate": 0.45454545454545453,
         "best_streak": 2,
         "longest_loss_streak": 4,
-        "volume": 8.316831683168317,
-        "volume_at": "2026-11-29T12:43:15Z",
-        "leaderboard": 8.316831683168317
+        "volume": 11.435643564356436,
+        "volume_at": "2026-11-30T02:40:21Z",
+        "leaderboard": 11.435643564356436
       },
       {
         "address": "0x6001F39c85FaE105b25bF7F3DE9A1449AD572A6f",
@@ -6236,9 +6236,9 @@
         "win_rate": 0.45454545454545453,
         "best_streak": 2,
         "longest_loss_streak": 4,
-        "volume": 8.316831683168317,
-        "volume_at": "2026-11-29T12:43:22Z",
-        "leaderboard": 8.316831683168317
+        "volume": 11.435643564356436,
+        "volume_at": "2026-11-30T02:40:20Z",
+        "leaderboard": 11.435643564356436
       },
       {
         "address": "0x6013b01893da72167054C99d45560B528a92DAC5",
@@ -6250,9 +6250,9 @@
         "win_rate": 0.45454545454545453,
         "best_streak": 2,
         "longest_loss_streak": 4,
-        "volume": 8.316831683168317,
-        "volume_at": "2026-11-29T12:43:22Z",
-        "leaderboard": 8.316831683168317
+        "volume": 11.435643564356436,
+        "volume_at": "2026-11-30T02:40:21Z",
+        "leaderboard": 11.435643564356436
       },
       {
         "address": "0x6fD3311a0dE85540c08B392c5BBde55937e7f054",
@@ -6264,9 +6264,9 @@
         "win_rate": 0.45454545454545453,
         "best_streak": 2,
         "longest_loss_streak": 4,
-        "volume": 8.316831683168317,
-        "volume_at": "2026-11-29T12:43:22Z",
-        "leaderboard": 8.316831683168317
+        "volume": 11.435643564356436,
+        "volume_at": "2026-11-30T02:40:20Z",
+        "leaderboard": 11.435643564356436
       },
       {
         "address": "0x73854f9e72d5467EEE39afa293626835Be51396F",
@@ -6278,9 +6278,9 @@
         "win_rate": 0.45454545454545453,
         "best_streak": 2,
         "longest_loss_streak": 4,
-        "volume": 8.316831683168317,
-        "volume_at": "2026-11-29T12:43:22Z",
-        "leaderboard": 8.316831683168317
+        "volume": 11.435643564356436,
+        "volume_at": "2026-11-30T02:40:25Z",
+        "leaderboard": 11.435643564356436
       },
       {
         "address": "0x9329FD2D46A02c1062Fd80bA6D9656a21d4DC400",
@@ -6292,9 +6292,9 @@
         "win_rate": 0.45454545454545453,
         "best_streak": 2,
         "longest_loss_streak": 4,
-        "volume": 8.316831683168317,
-        "volume_at": "2026-11-29T12:43:29Z",
-        "leaderboard": 8.316831683168317
+        "volume": 11.435643564356436,
+        "volume_at": "2026-11-30T02:40:25Z",
+        "leaderboard": 11.435643564356436
       },
       {
         "address": "0xA6Ae6Fd1f075229fa9A666520E2C7eBf414243C2",
@@ -6306,9 +6306,9 @@
         "win_rate": 0.45454545454545453,
         "best_streak": 2,
         "longest_loss_streak": 4,
-        "volume": 8.316831683168317,
-        "volume_at": "2026-11-29T12:43:29Z",
-        "leaderboard": 8.316831683168317
+        "volume": 11.435643564356436,
+        "volume_at": "2026-11-30T02:40:25Z",
+        "leaderboard": 11.435643564356436
       },
       {
         "address": "0xDA5432D88512a07f5dCD982F75325B61aF88d348",
@@ -6320,9 +6320,9 @@
         "win_rate": 0.45454545454545453,
         "best_streak": 2,
         "longest_loss_streak": 4,
-        "volume": 8.316831683168317,
-        "volume_at": "2026-11-29T12:43:29Z",
-        "leaderboard": 8.316831683168317
+        "volume": 11.435643564356436,
+        "volume_at": "2026-11-30T02:40:25Z",
+        "leaderboard": 11.435643564356436
       },
       {
         "address": "0xFD8B7db2a2a10fdD6371E1067030656BF9e104f7",
@@ -6334,9 +6334,9 @@
         "win_rate": 0.45454545454545453,
         "best_streak": 2,
         "longest_loss_streak": 4,
-        "volume": 8.316831683168317,
-        "volume_at": "2026-11-29T12:43:29Z",
-        "leaderboard": 8.316831683168317
+        "volume": 11.435643564356436,
+        "volume_at": "2026-11-30T02:40:29Z",
+        "leaderboard": 11.435643564356436
       },
       {
         "address": "0xbF348C07B87fb3d42F0F0Af6A0bB360db381b343",
@@ -6348,9 +6348,9 @@
         "win_rate": 0.45454545454545453,
         "best_streak": 2,
         "longest_loss_streak": 4,
-        "volume": 8.316831683168317,
-        "volume_at": "2026-11-29T12:43:34Z",
-        "leaderboard": 8.316831683168317
+        "volume": 11.435643564356436,
+        "volume_at": "2026-11-30T02:40:29Z",
+        "leaderboard": 11.435643564356436
       },
       {
         "address": "0xcA56d26Efbc51611BAf8dB64745921E3700e28F8",
@@ -6362,9 +6362,9 @@
         "win_rate": 0.45454545454545453,
         "best_streak": 2,
         "longest_loss_streak": 4,
-        "volume": 8.316831683168317,
-        "volume_at": "2026-11-29T12:43:34Z",
-        "leaderboard": 8.316831683168317
+        "volume": 11.435643564356436,
+        "volume_at": "2026-11-30T02:40:29Z",
+        "leaderboard": 11.435643564356436
       },
       {
         "address": "0xca6aa231ddCE05e2aB8Eda20cA3C9Dc8a32C3A7f",
@@ -6376,9 +6376,9 @@
         "win_rate": 0.45454545454545453,
         "best_streak": 2,
         "longest_loss_streak": 4,
-        "volume": 8.316831683168317,
-        "volume_at": "2026-11-29T12:43:35Z",
-        "leaderboard": 8.316831683168317
+        "volume": 11.435643564356436,
+        "volume_at": "2026-11-30T02:40:29Z",
+        "leaderboard": 11.435643564356436
       },
       {
         "address": "0xd15E18a4Dca8DC9200a32F2159Aa126f079A1Bc4",
@@ -6390,9 +6390,9 @@
         "win_rate": 0.45454545454545453,
         "best_streak": 2,
         "longest_loss_streak": 4,
-        "volume": 8.316831683168317,
-        "volume_at": "2026-11-29T12:43:34Z",
-        "leaderboard": 8.316831683168317
+        "volume": 11.435643564356436,
+        "volume_at": "2026-11-30T02:40:33Z",
+        "leaderboard": 11.435643564356436
       },
       {
         "address": "0xd516CB95d5ac8B12b44aDe11287FF04Dc9CDAb1D",
@@ -6404,9 +6404,9 @@
         "win_rate": 0.45454545454545453,
         "best_streak": 2,
         "longest_loss_streak": 4,
-        "volume": 8.316831683168317,
-        "volume_at": "2026-11-29T12:43:40Z",
-        "leaderboard": 8.316831683168317
+        "volume": 11.435643564356436,
+        "volume_at": "2026-11-30T02:40:33Z",
+        "leaderboard": 11.435643564356436
       },
       {
         "address": "0xd77508751c54060B4A802deC7d50aF6B32CF2a83",
@@ -6418,9 +6418,9 @@
         "win_rate": 0.45454545454545453,
         "best_streak": 2,
         "longest_loss_streak": 4,
-        "volume": 8.316831683168317,
-        "volume_at": "2026-11-29T12:43:40Z",
-        "leaderboard": 8.316831683168317
+        "volume": 11.435643564356436,
+        "volume_at": "2026-11-30T02:40:33Z",
+        "leaderboard": 11.435643564356436
       },
       {
         "address": "0x850bB7598d7bEb5b9Ed344A692E816d5c012f999",
@@ -6460,9 +6460,9 @@
         "win_rate": 0.2,
         "best_streak": 1,
         "longest_loss_streak": 4,
-        "volume": 4.906385003717558,
-        "volume_at": "2026-11-28T17:47:33Z",
-        "leaderboard": 6.868920455718706
+        "volume": 6.868832244457568,
+        "volume_at": "2026-11-30T02:40:37Z",
+        "leaderboard": 8.831367696458715
       },
       {
         "address": "0x9e6b9Cc64ec96E68fB50A27d48A5B94E42947B30",
@@ -6600,9 +6600,9 @@
         "win_rate": 0.4375,
         "best_streak": 5,
         "longest_loss_streak": 8,
-        "volume": 9.812503095520018,
-        "volume_at": "2026-11-29T12:41:58Z",
-        "leaderboard": 9.812503095520018
+        "volume": 48.080538283518266,
+        "volume_at": "2026-11-30T02:39:21Z",
+        "leaderboard": 48.080538283518266
       },
       {
         "address": "0xDd1d64bD2a30813D46BFd39E39c906072E07E355",
@@ -6642,9 +6642,9 @@
         "win_rate": 0.4,
         "best_streak": 3,
         "longest_loss_streak": 6,
-        "volume": 19.603960396039604,
-        "volume_at": "2026-11-27T06:34:51Z",
-        "leaderboard": 20.58372849152967
+        "volume": 29.405940594059405,
+        "volume_at": "2026-11-30T02:40:01Z",
+        "leaderboard": 30.38570868954947
       },
       {
         "address": "0xdBbAb4571A9Cf11Ef5d669723eB902ee0e335D1b",
@@ -6656,9 +6656,9 @@
         "win_rate": 0.4489795918367347,
         "best_streak": 7,
         "longest_loss_streak": 9,
-        "volume": 19.801980198019802,
-        "volume_at": "2026-11-28T23:01:30Z",
-        "leaderboard": 19.801980198019802
+        "volume": 97.02970297029702,
+        "volume_at": "2026-11-30T02:39:09Z",
+        "leaderboard": 97.02970297029702
       },
       {
         "address": "0x709e4e4b9a2cfeA5CDdE80F690B7F710BDa347Bc",
@@ -6670,9 +6670,9 @@
         "win_rate": 0.45614035087719296,
         "best_streak": 4,
         "longest_loss_streak": 6,
-        "volume": 2.9702970297029703,
-        "volume_at": "2026-11-28T23:01:33Z",
-        "leaderboard": 2.9702970297029703
+        "volume": 112.87128712871286,
+        "volume_at": "2026-11-30T02:38:51Z",
+        "leaderboard": 112.87128712871286
       },
       {
         "address": "0xbDc9121B44b865762736e1EC0c52f867e15563ec",
@@ -6684,9 +6684,9 @@
         "win_rate": 0.4444444444444444,
         "best_streak": 4,
         "longest_loss_streak": 4,
-        "volume": 16.633663366336634,
-        "volume_at": "2026-11-28T09:30:21Z",
-        "leaderboard": 16.633663366336634
+        "volume": 28.06930693069307,
+        "volume_at": "2026-11-30T02:39:43Z",
+        "leaderboard": 28.06930693069307
       },
       {
         "address": "0x416cD7f81542534Ff9B079C4Ee5e4a524De1b096",
@@ -6698,9 +6698,9 @@
         "win_rate": 0.14285714285714285,
         "best_streak": 1,
         "longest_loss_streak": 6,
-        "volume": 20.605884432752948,
-        "volume_at": "2026-11-28T17:47:24Z",
-        "leaderboard": 20.605884432752948
+        "volume": 26.494121018606286,
+        "volume_at": "2026-11-30T02:40:09Z",
+        "leaderboard": 26.494121018606286
       },
       {
         "address": "0x1C6683A4e01Cf0F8B06F1b5d7237f0af453f76e4",
@@ -6712,9 +6712,9 @@
         "win_rate": 0.4444444444444444,
         "best_streak": 4,
         "longest_loss_streak": 3,
-        "volume": 16.633663366336634,
-        "volume_at": "2026-11-28T09:30:21Z",
-        "leaderboard": 16.633663366336634
+        "volume": 28.06930693069307,
+        "volume_at": "2026-11-30T02:39:43Z",
+        "leaderboard": 28.06930693069307
       },
       {
         "address": "0x4eAB2a9D4e80e068b28387D81D41a9780FE3f4fb",
@@ -6726,9 +6726,9 @@
         "win_rate": 0.4,
         "best_streak": 3,
         "longest_loss_streak": 6,
-        "volume": 19.603960396039604,
-        "volume_at": "2026-11-27T08:24:23Z",
-        "leaderboard": 19.603960396039604
+        "volume": 29.405940594059405,
+        "volume_at": "2026-11-30T02:40:06Z",
+        "leaderboard": 29.405940594059405
       },
       {
         "address": "0xFF423cE574d20Dd9A30947a21215ca0d0A5eD109",
@@ -6754,9 +6754,9 @@
         "win_rate": 0.4444444444444444,
         "best_streak": 4,
         "longest_loss_streak": 6,
-        "volume": 16.633663366336634,
-        "volume_at": "2026-11-28T09:30:25Z",
-        "leaderboard": 16.633663366336634
+        "volume": 28.06930693069307,
+        "volume_at": "2026-11-30T02:39:43Z",
+        "leaderboard": 28.06930693069307
       },
       {
         "address": "0x3B29E316Bc5F461b99c1003806430730eB17274f",
@@ -6782,9 +6782,9 @@
         "win_rate": 0.44565217391304346,
         "best_streak": 6,
         "longest_loss_streak": 9,
-        "volume": 19.801980198019802,
-        "volume_at": "2026-11-28T23:01:25Z",
-        "leaderboard": 19.801980198019802
+        "volume": 91.08910891089108,
+        "volume_at": "2026-11-30T02:39:13Z",
+        "leaderboard": 91.08910891089108
       },
       {
         "address": "0x421CfD649E32F39390B8b2fE659292f3daF4bf99",
@@ -6824,9 +6824,9 @@
         "win_rate": 0.453781512605042,
         "best_streak": 6,
         "longest_loss_streak": 6,
-        "volume": 1.9801980198019802,
-        "volume_at": "2026-11-28T23:01:41Z",
-        "leaderboard": 1.9801980198019802
+        "volume": 117.82178217821782,
+        "volume_at": "2026-11-30T02:38:43Z",
+        "leaderboard": 117.82178217821782
       },
       {
         "address": "0x80E265Fd2D75602A5c5d71fabD60448b73E6AC37",
@@ -6866,9 +6866,9 @@
         "win_rate": 0.4230769230769231,
         "best_streak": 4,
         "longest_loss_streak": 7,
-        "volume": 27.47442621693319,
-        "volume_at": "2026-11-28T09:30:33Z",
-        "leaderboard": 27.47442621693319
+        "volume": 31.39932070067393,
+        "volume_at": "2026-11-30T02:40:13Z",
+        "leaderboard": 31.39932070067393
       },
       {
         "address": "0x2B4b706a2E76f5e4FBf2dbDB9bdF0c3b8a7F28a0",
@@ -7048,9 +7048,9 @@
         "win_rate": 0.4444444444444444,
         "best_streak": 6,
         "longest_loss_streak": 9,
-        "volume": 21.782178217821784,
-        "volume_at": "2026-11-28T23:01:15Z",
-        "leaderboard": 21.782178217821784
+        "volume": 98.01980198019803,
+        "volume_at": "2026-11-30T02:39:09Z",
+        "leaderboard": 98.01980198019803
       },
       {
         "address": "0x208acC5B867ABAbF0F68f28bECeebA67789C131A",
@@ -7076,9 +7076,9 @@
         "win_rate": 0.4090909090909091,
         "best_streak": 4,
         "longest_loss_streak": 4,
-        "volume": 11.435643564356436,
-        "volume_at": "2026-11-28T09:29:21Z",
-        "leaderboard": 11.435643564356436
+        "volume": 22.871287128712872,
+        "volume_at": "2026-11-30T02:39:51Z",
+        "leaderboard": 22.871287128712872
       },
       {
         "address": "0x1d3C123D0faF5F0F0Cc53169206932b22Ad32986",
@@ -7090,9 +7090,9 @@
         "win_rate": 0.4090909090909091,
         "best_streak": 4,
         "longest_loss_streak": 4,
-        "volume": 11.435643564356436,
-        "volume_at": "2026-11-28T09:29:21Z",
-        "leaderboard": 11.435643564356436
+        "volume": 22.871287128712872,
+        "volume_at": "2026-11-30T02:39:51Z",
+        "leaderboard": 22.871287128712872
       },
       {
         "address": "0x28feFa3E114E17620FFA4886254a5403560C7F46",
@@ -7104,9 +7104,9 @@
         "win_rate": 0.4090909090909091,
         "best_streak": 4,
         "longest_loss_streak": 4,
-        "volume": 11.435643564356436,
-        "volume_at": "2026-11-28T09:29:21Z",
-        "leaderboard": 11.435643564356436
+        "volume": 22.871287128712872,
+        "volume_at": "2026-11-30T02:39:55Z",
+        "leaderboard": 22.871287128712872
       },
       {
         "address": "0x43D498Cde2fB4434097E216C6416A22fD67f4893",
@@ -7118,9 +7118,9 @@
         "win_rate": 0.4090909090909091,
         "best_streak": 4,
         "longest_loss_streak": 4,
-        "volume": 11.435643564356436,
-        "volume_at": "2026-11-28T09:29:20Z",
-        "leaderboard": 11.435643564356436
+        "volume": 22.871287128712872,
+        "volume_at": "2026-11-30T02:39:55Z",
+        "leaderboard": 22.871287128712872
       },
       {
         "address": "0x526705d270618fb553B08A9D3A457cB0Bd1cD8d2",
@@ -7132,9 +7132,9 @@
         "win_rate": 0.4090909090909091,
         "best_streak": 4,
         "longest_loss_streak": 4,
-        "volume": 11.435643564356436,
-        "volume_at": "2026-11-28T09:29:24Z",
-        "leaderboard": 11.435643564356436
+        "volume": 22.871287128712872,
+        "volume_at": "2026-11-30T02:39:54Z",
+        "leaderboard": 22.871287128712872
       },
       {
         "address": "0x8Cb7dd1849B2F2A5D93B6C88C38C9806593274Aa",
@@ -7146,9 +7146,9 @@
         "win_rate": 0.4090909090909091,
         "best_streak": 4,
         "longest_loss_streak": 4,
-        "volume": 11.435643564356436,
-        "volume_at": "2026-11-28T09:29:25Z",
-        "leaderboard": 11.435643564356436
+        "volume": 22.871287128712872,
+        "volume_at": "2026-11-30T02:39:54Z",
+        "leaderboard": 22.871287128712872
       },
       {
         "address": "0xE7F49C3571a5D759CfC34750C89DFC4d1cfe5E4b",
@@ -7160,9 +7160,9 @@
         "win_rate": 0.4090909090909091,
         "best_streak": 4,
         "longest_loss_streak": 4,
-        "volume": 11.435643564356436,
-        "volume_at": "2026-11-28T09:29:24Z",
-        "leaderboard": 11.435643564356436
+        "volume": 22.871287128712872,
+        "volume_at": "2026-11-30T02:39:58Z",
+        "leaderboard": 22.871287128712872
       },
       {
         "address": "0xEeFA29C7d4f635186c5f2A30eF5EeBF0d71B666a",
@@ -7174,9 +7174,9 @@
         "win_rate": 0.4090909090909091,
         "best_streak": 4,
         "longest_loss_streak": 4,
-        "volume": 11.435643564356436,
-        "volume_at": "2026-11-28T09:29:25Z",
-        "leaderboard": 11.435643564356436
+        "volume": 22.871287128712872,
+        "volume_at": "2026-11-30T02:39:58Z",
+        "leaderboard": 22.871287128712872
       },
       {
         "address": "0xEfbc704751ca9Be9b669be50b9404e5F235f27ef",
@@ -7188,9 +7188,9 @@
         "win_rate": 0.4090909090909091,
         "best_streak": 4,
         "longest_loss_streak": 4,
-        "volume": 11.435643564356436,
-        "volume_at": "2026-11-28T09:29:28Z",
-        "leaderboard": 11.435643564356436
+        "volume": 22.871287128712872,
+        "volume_at": "2026-11-30T02:39:58Z",
+        "leaderboard": 22.871287128712872
       },
       {
         "address": "0xdd40FCBCdA933d3713F1c5F56259ce6b76Ffd6b7",
@@ -7202,9 +7202,9 @@
         "win_rate": 0.4090909090909091,
         "best_streak": 4,
         "longest_loss_streak": 4,
-        "volume": 11.435643564356436,
-        "volume_at": "2026-11-28T09:29:28Z",
-        "leaderboard": 11.435643564356436
+        "volume": 22.871287128712872,
+        "volume_at": "2026-11-30T02:39:58Z",
+        "leaderboard": 22.871287128712872
       },
       {
         "address": "0x87b5660623A787A4f347Fe945b3bCD9003Cef487",
@@ -7258,9 +7258,9 @@
         "win_rate": 0.3793103448275862,
         "best_streak": 2,
         "longest_loss_streak": 4,
-        "volume": 34.31683168316832,
-        "volume_at": "2026-11-29T12:42:27Z",
-        "leaderboard": 34.31683168316832
+        "volume": 56.0990099009901,
+        "volume_at": "2026-11-30T02:39:32Z",
+        "leaderboard": 56.0990099009901
       },
       {
         "address": "0xBa6Fe95DdefFdf934A399b75f173Ee1080bF82a8",
@@ -7286,9 +7286,9 @@
         "win_rate": 0.3,
         "best_streak": 2,
         "longest_loss_streak": 7,
-        "volume": 5.8874045195269975,
-        "volume_at": "2026-11-29T12:42:34Z",
-        "leaderboard": 5.8874045195269975
+        "volume": 10.79358541968871,
+        "volume_at": "2026-11-30T02:40:09Z",
+        "leaderboard": 10.79358541968871
       },
       {
         "address": "0x01B2801911073e7BAAb663FA0Ae66A5eBC0f97F8",
@@ -7342,9 +7342,9 @@
         "win_rate": 0.4117647058823529,
         "best_streak": 6,
         "longest_loss_streak": 10,
-        "volume": 379.76237623762376,
-        "volume_at": "2026-11-29T03:42:29Z",
-        "leaderboard": 820.1761112857848
+        "volume": 570.5148514851485,
+        "volume_at": "2026-11-30T02:38:24Z",
+        "leaderboard": 1169.340901000883
       },
       {
         "address": "0x82AD6c6f8670746b22Abce5A1823B5373fDC5f0d",
@@ -7370,9 +7370,9 @@
         "win_rate": 0.44086021505376344,
         "best_streak": 5,
         "longest_loss_streak": 6,
-        "volume": 1.9801980198019802,
-        "volume_at": "2026-11-28T23:01:41Z",
-        "leaderboard": 1.9801980198019802
+        "volume": 92.07920792079207,
+        "volume_at": "2026-11-30T02:38:55Z",
+        "leaderboard": 92.07920792079207
       },
       {
         "address": "0x3A53F04e68F13d3e9E0Ec8dfDF10364b14c183bc",
@@ -7594,9 +7594,9 @@
         "win_rate": 0.4074074074074074,
         "best_streak": 4,
         "longest_loss_streak": 6,
-        "volume": 16.633663366336634,
-        "volume_at": "2026-11-28T09:30:25Z",
-        "leaderboard": 16.633663366336634
+        "volume": 28.06930693069307,
+        "volume_at": "2026-11-30T02:39:43Z",
+        "leaderboard": 28.06930693069307
       },
       {
         "address": "0xeE5D969EbA5E4141A3e387b94190F58808c6AD96",
@@ -7622,9 +7622,9 @@
         "win_rate": 0.44642857142857145,
         "best_streak": 5,
         "longest_loss_streak": 6,
-        "volume": 0.9900990099009901,
-        "volume_at": "2026-11-28T23:00:42Z",
-        "leaderboard": 0.9900990099009901
+        "volume": 110.89108910891089,
+        "volume_at": "2026-11-30T02:38:47Z",
+        "leaderboard": 110.89108910891089
       },
       {
         "address": "0x645f015BF720dF97797cBCe3e58Bc6A8B11eC7b0",
@@ -7650,9 +7650,9 @@
         "win_rate": 0.44537815126050423,
         "best_streak": 5,
         "longest_loss_streak": 7,
-        "volume": 2.9702970297029703,
-        "volume_at": "2026-11-28T23:01:33Z",
-        "leaderboard": 2.9702970297029703
+        "volume": 117.82178217821782,
+        "volume_at": "2026-11-30T02:38:43Z",
+        "leaderboard": 117.82178217821782
       },
       {
         "address": "0x6A307d7aCbC8c9fcEdba6dCf5a3FA43EF8Fc44eE",
@@ -7678,9 +7678,9 @@
         "win_rate": 0.4444444444444444,
         "best_streak": 5,
         "longest_loss_streak": 6,
-        "volume": 2.9702970297029703,
-        "volume_at": "2026-11-28T23:01:38Z",
-        "leaderboard": 2.9702970297029703
+        "volume": 115.84158415841584,
+        "volume_at": "2026-11-30T02:38:47Z",
+        "leaderboard": 115.84158415841584
       },
       {
         "address": "0xf50faDc09bAbBd96610cc7D3d17484eE7De42eF2",
@@ -7706,9 +7706,9 @@
         "win_rate": 0.36,
         "best_streak": 2,
         "longest_loss_streak": 6,
-        "volume": 12.298019801980198,
-        "volume_at": "2026-11-28T17:47:41Z",
-        "leaderboard": 12.298019801980198
+        "volume": 24.10792079207921,
+        "volume_at": "2026-11-30T02:39:40Z",
+        "leaderboard": 24.10792079207921
       },
       {
         "address": "0x6a27E02F920Dea8B9fcd00D2d7c0c7E59BCcfb87",
@@ -7776,9 +7776,9 @@
         "win_rate": 0.4375,
         "best_streak": 5,
         "longest_loss_streak": 7,
-        "volume": 1.9801980198019802,
-        "volume_at": "2026-11-28T23:01:38Z",
-        "leaderboard": 1.9801980198019802
+        "volume": 95.04950495049505,
+        "volume_at": "2026-11-30T02:38:55Z",
+        "leaderboard": 95.04950495049505
       },
       {
         "address": "0x507DF617c2A8f72880EcDaBf4BFf1c58c0CA95c4",
@@ -7804,9 +7804,9 @@
         "win_rate": 0.2857142857142857,
         "best_streak": 2,
         "longest_loss_streak": 5,
-        "volume": 3.9249549930172276,
-        "volume_at": "2026-11-28T17:47:55Z",
-        "leaderboard": 3.9249549930172276
+        "volume": 7.84984947776274,
+        "volume_at": "2026-11-30T02:40:13Z",
+        "leaderboard": 7.84984947776274
       },
       {
         "address": "0xA3C7E815dc33C17dC65a31712a39AfBc26838EBd",
@@ -7888,9 +7888,9 @@
         "win_rate": 0.38461538461538464,
         "best_streak": 2,
         "longest_loss_streak": 7,
-        "volume": 21.157425742574258,
-        "volume_at": "2026-11-28T09:29:28Z",
-        "leaderboard": 21.157425742574258
+        "volume": 35.91980198019802,
+        "volume_at": "2026-11-30T02:39:32Z",
+        "leaderboard": 35.91980198019802
       },
       {
         "address": "0xF70cF9965017Ef480A56d76A2EE51089D7fa8F49",
@@ -8000,9 +8000,9 @@
         "win_rate": 0.4,
         "best_streak": 1,
         "longest_loss_streak": 1,
-        "volume": 4.560495300991692,
-        "volume_at": "2026-11-27T08:23:33Z",
-        "leaderboard": 4.560495300991692
+        "volume": 8.796256257065304,
+        "volume_at": "2026-11-30T02:40:09Z",
+        "leaderboard": 8.796256257065304
       },
       {
         "address": "0xb597F06ea2db5641700FCF0A74bA818862E2D716",
@@ -8126,9 +8126,9 @@
         "win_rate": 0.38461538461538464,
         "best_streak": 7,
         "longest_loss_streak": 8,
-        "volume": 35.921782178217825,
-        "volume_at": "2026-11-28T09:30:21Z",
-        "leaderboard": 35.921782178217825
+        "volume": 36.90594059405941,
+        "volume_at": "2026-11-30T02:40:37Z",
+        "leaderboard": 36.90594059405941
       },
       {
         "address": "0x730FcD6b8024dcace5450481ee1abd0169892773",
@@ -8336,9 +8336,9 @@
         "win_rate": 0.37037037037037035,
         "best_streak": 4,
         "longest_loss_streak": 4,
-        "volume": 16.633663366336634,
-        "volume_at": "2026-11-28T09:30:25Z",
-        "leaderboard": 16.633663366336634
+        "volume": 28.06930693069307,
+        "volume_at": "2026-11-30T02:39:47Z",
+        "leaderboard": 28.06930693069307
       },
       {
         "address": "0x81d48d2c5D0744e8eF7A5c35cDceB0A27A1c707B",
@@ -8351,8 +8351,8 @@
         "best_streak": 5,
         "longest_loss_streak": 12,
         "volume": 30.297029702970296,
-        "volume_at": "2026-11-29T20:59:33Z",
-        "leaderboard": 2768.2597442184033
+        "volume_at": "2026-11-30T02:38:20Z",
+        "leaderboard": 3865.135003605639
       },
       {
         "address": "0x343Dc2f1F07B050AaEc81d0FEF46EFA95e0402BB",
@@ -8364,9 +8364,9 @@
         "win_rate": 0.37037037037037035,
         "best_streak": 4,
         "longest_loss_streak": 3,
-        "volume": 16.633663366336634,
-        "volume_at": "2026-11-28T09:30:25Z",
-        "leaderboard": 16.633663366336634
+        "volume": 28.06930693069307,
+        "volume_at": "2026-11-30T02:39:47Z",
+        "leaderboard": 28.06930693069307
       },
       {
         "address": "0x4A220084aE8Fe82d0a22E4c3cD9B30B428aa501a",
@@ -8392,9 +8392,9 @@
         "win_rate": 0.37037037037037035,
         "best_streak": 4,
         "longest_loss_streak": 4,
-        "volume": 16.633663366336634,
-        "volume_at": "2026-11-28T09:30:29Z",
-        "leaderboard": 16.633663366336634
+        "volume": 28.06930693069307,
+        "volume_at": "2026-11-30T02:39:47Z",
+        "leaderboard": 28.06930693069307
       },
       {
         "address": "0x10aC29c6c1CB8E4Fb9f748F3BA94680c0622cAef",
@@ -8462,9 +8462,9 @@
         "win_rate": 0.25,
         "best_streak": 2,
         "longest_loss_streak": 4,
-        "volume": 0.9812393196967378,
-        "volume_at": "2026-11-28T17:48:29Z",
-        "leaderboard": 0.9812393196967378
+        "volume": 13.246966313970708,
+        "volume_at": "2026-11-30T02:39:35Z",
+        "leaderboard": 13.246966313970708
       },
       {
         "address": "0x8603BE29975838405c56DF5ddd2fBF4D572a91b1",
@@ -8700,9 +8700,9 @@
         "win_rate": 0.3157894736842105,
         "best_streak": 3,
         "longest_loss_streak": 7,
-        "volume": 15.699703524553051,
-        "volume_at": "2026-11-29T12:43:58Z",
-        "leaderboard": 15.699703524553051
+        "volume": 23.549476787683968,
+        "volume_at": "2026-11-30T02:40:06Z",
+        "leaderboard": 23.549476787683968
       },
       {
         "address": "0x408FCC4f33c7a628b7afa034ddD531281161F29d",
@@ -9092,9 +9092,9 @@
         "win_rate": 0.3333333333333333,
         "best_streak": 4,
         "longest_loss_streak": 5,
-        "volume": 16.633663366336634,
-        "volume_at": "2026-11-28T09:30:29Z",
-        "leaderboard": 16.633663366336634
+        "volume": 28.06930693069307,
+        "volume_at": "2026-11-30T02:39:47Z",
+        "leaderboard": 28.06930693069307
       },
       {
         "address": "0x48DA848Db3d4F31b625bdE784E918Cc24018e60f",
@@ -9218,9 +9218,9 @@
         "win_rate": 0.3333333333333333,
         "best_streak": 4,
         "longest_loss_streak": 8,
-        "volume": 16.633663366336634,
-        "volume_at": "2026-11-28T09:30:29Z",
-        "leaderboard": 16.633663366336634
+        "volume": 28.06930693069307,
+        "volume_at": "2026-11-30T02:39:50Z",
+        "leaderboard": 28.06930693069307
       },
       {
         "address": "0xFc57C2338C57Ac73cc01D059749Ffd53b2d060Fe",
@@ -9232,9 +9232,9 @@
         "win_rate": 0.3333333333333333,
         "best_streak": 4,
         "longest_loss_streak": 9,
-        "volume": 16.633663366336634,
-        "volume_at": "2026-11-28T09:30:29Z",
-        "leaderboard": 16.633663366336634
+        "volume": 28.06930693069307,
+        "volume_at": "2026-11-30T02:39:50Z",
+        "leaderboard": 28.06930693069307
       },
       {
         "address": "0x3E8E9D4C80f78Ced43eCfeEB074dEA53Ee5e4614",
@@ -9288,9 +9288,9 @@
         "win_rate": 0.375,
         "best_streak": 3,
         "longest_loss_streak": 6,
-        "volume": 155.53605395035626,
-        "volume_at": "2026-11-29T03:42:41Z",
-        "leaderboard": 190.81304915644108
+        "volume": 209.10415468138658,
+        "volume_at": "2026-11-30T02:39:02Z",
+        "leaderboard": 275.4910261051808
       },
       {
         "address": "0x4F08f8F19E866a5E2FdEe035dc052C6888A09D2A",
@@ -9414,9 +9414,9 @@
         "win_rate": 0.24,
         "best_streak": 3,
         "longest_loss_streak": 6,
-        "volume": 14.438321693897064,
-        "volume_at": "2026-11-29T20:59:33Z",
-        "leaderboard": 14.438321693897064
+        "volume": 36.427794900147106,
+        "volume_at": "2026-11-30T02:39:32Z",
+        "leaderboard": 36.427794900147106
       },
       {
         "address": "0x000A755c485d04E750de455D4E7f4978EDf186f7",
@@ -9792,9 +9792,9 @@
         "win_rate": 0.36666666666666664,
         "best_streak": 3,
         "longest_loss_streak": 8,
-        "volume": 25.859842950882285,
-        "volume_at": "2026-11-28T09:30:17Z",
-        "leaderboard": 25.859842950882285
+        "volume": 36.31519781799815,
+        "volume_at": "2026-11-30T02:40:01Z",
+        "leaderboard": 36.31519781799815
       },
       {
         "address": "0xd9C33EaB949435D53842D6da20a00840Fb6f9Be5",
@@ -9806,9 +9806,9 @@
         "win_rate": 0.3333333333333333,
         "best_streak": 3,
         "longest_loss_streak": 8,
-        "volume": 2.9702970297029703,
-        "volume_at": "2026-11-28T23:01:38Z",
-        "leaderboard": 2.9702970297029703
+        "volume": 32.67326732673267,
+        "volume_at": "2026-11-30T02:39:28Z",
+        "leaderboard": 32.67326732673267
       },
       {
         "address": "0x61Fc7A9D151FcCaA472E04a9cb85346DDA84362d",
@@ -9821,7 +9821,7 @@
         "best_streak": 3,
         "longest_loss_streak": 8,
         "volume": 66.7238969698545,
-        "volume_at": "2026-11-29T20:59:33Z",
+        "volume_at": "2026-11-30T02:38:09Z",
         "leaderboard": 66.7238969698545
       },
       {
@@ -9877,7 +9877,7 @@
         "best_streak": 6,
         "longest_loss_streak": 6,
         "volume": 36.90594059405941,
-        "volume_at": "2026-11-29T20:59:33Z",
+        "volume_at": "2026-11-30T02:38:09Z",
         "leaderboard": 36.90594059405941
       },
       {
@@ -9946,9 +9946,9 @@
         "win_rate": 0.3,
         "best_streak": 3,
         "longest_loss_streak": 7,
-        "volume": 13.532343880377454,
-        "volume_at": "2026-11-28T09:30:33Z",
-        "leaderboard": 13.532343880377454
+        "volume": 27.31056170215963,
+        "volume_at": "2026-11-30T02:39:36Z",
+        "leaderboard": 27.31056170215963
       },
       {
         "address": "0xEf32738186a1CE4bD179AF3B1306bb5e6051c2e1",
@@ -9960,9 +9960,9 @@
         "win_rate": 0.32075471698113206,
         "best_streak": 2,
         "longest_loss_streak": 8,
-        "volume": 40.59405940594059,
-        "volume_at": "2026-11-28T09:30:21Z",
-        "leaderboard": 139.04572851225996
+        "volume": 52.475247524752476,
+        "volume_at": "2026-11-30T02:39:39Z",
+        "leaderboard": 150.92691663107183
       },
       {
         "address": "0xeaEeE5def170d2EF4C8F85c0D5B1eF4ca2352979",
@@ -9974,9 +9974,9 @@
         "win_rate": 0.43558282208588955,
         "best_streak": 7,
         "longest_loss_streak": 10,
-        "volume": 354.6831683168317,
-        "volume_at": "2026-11-29T03:42:37Z",
-        "leaderboard": 354.6831683168317
+        "volume": 583.3960396039604,
+        "volume_at": "2026-11-30T02:38:31Z",
+        "leaderboard": 583.3960396039604
       },
       {
         "address": "0xE065cDf299cC53BeB0BbCa1121f94089ca260A65",
@@ -10030,9 +10030,9 @@
         "win_rate": 0.3939393939393939,
         "best_streak": 5,
         "longest_loss_streak": 10,
-        "volume": 54.45544554455446,
-        "volume_at": "2026-11-28T23:01:11Z",
-        "leaderboard": 54.45544554455446
+        "volume": 179.20792079207922,
+        "volume_at": "2026-11-30T02:38:43Z",
+        "leaderboard": 179.20792079207922
       },
       {
         "address": "0xE09CB178365bF2369A1Ee41B421a24be0eA51d8c",
@@ -10086,9 +10086,9 @@
         "win_rate": 0.325,
         "best_streak": 3,
         "longest_loss_streak": 7,
-        "volume": 37.361429291282406,
-        "volume_at": "2026-11-27T06:34:51Z",
-        "leaderboard": 37.361429291282406
+        "volume": 49.27958770712399,
+        "volume_at": "2026-11-30T02:39:36Z",
+        "leaderboard": 49.27958770712399
       },
       {
         "address": "0x27EE242e21ca214E1aBB8df861fA6036c262239C",
@@ -10115,8 +10115,8 @@
         "best_streak": 4,
         "longest_loss_streak": 6,
         "volume": 58.087128712871284,
-        "volume_at": "2026-11-28T09:29:58Z",
-        "leaderboard": 1344.8805436619705
+        "volume_at": "2026-11-30T02:40:37Z",
+        "leaderboard": 1345.861647892538
       },
       {
         "address": "0x8980066bc4B003EF57B74A96e04004E0353157bC",
@@ -10128,9 +10128,9 @@
         "win_rate": 0.32142857142857145,
         "best_streak": 4,
         "longest_loss_streak": 7,
-        "volume": 19.801980198019802,
-        "volume_at": "2026-11-28T09:29:31Z",
-        "leaderboard": 19.801980198019802
+        "volume": 55.445544554455445,
+        "volume_at": "2026-11-30T02:39:24Z",
+        "leaderboard": 55.445544554455445
       },
       {
         "address": "0xdDB84b9b850DDbc1AbB6cFd3503f52eF108E1403",
@@ -10184,9 +10184,9 @@
         "win_rate": 0.09523809523809523,
         "best_streak": 1,
         "longest_loss_streak": 9,
-        "volume": 10.32970297029703,
-        "volume_at": "2026-11-28T17:48:44Z",
-        "leaderboard": 10.32970297029703
+        "volume": 20.171287128712873,
+        "volume_at": "2026-11-30T02:40:01Z",
+        "leaderboard": 20.171287128712873
       },
       {
         "address": "0x903a9f236ea13d77a9644fe697F39D307A284060",
@@ -10254,9 +10254,9 @@
         "win_rate": 0.375,
         "best_streak": 3,
         "longest_loss_streak": 5,
-        "volume": 53.46534653465346,
-        "volume_at": "2026-11-29T12:43:08Z",
-        "leaderboard": 53.46534653465346
+        "volume": 59.40594059405941,
+        "volume_at": "2026-11-30T02:40:05Z",
+        "leaderboard": 59.40594059405941
       },
       {
         "address": "0x6CF354a20A1f37460203F57122A8AB9868b365c4",
@@ -10296,9 +10296,9 @@
         "win_rate": 0.4095238095238095,
         "best_streak": 4,
         "longest_loss_streak": 7,
-        "volume": 127.56030510167092,
-        "volume_at": "2026-11-28T17:49:44Z",
-        "leaderboard": 127.56030510167092
+        "volume": 187.41766196670096,
+        "volume_at": "2026-11-30T02:39:17Z",
+        "leaderboard": 187.41766196670096
       },
       {
         "address": "0x0071bd4219828Feb5d9A697386e0d7B58f84f9b0",
@@ -10604,9 +10604,9 @@
         "win_rate": 0.41452991452991456,
         "best_streak": 7,
         "longest_loss_streak": 10,
-        "volume": 321.1188118811881,
-        "volume_at": "2026-11-29T03:42:37Z",
-        "leaderboard": 321.1188118811881
+        "volume": 360.46534653465346,
+        "volume_at": "2026-11-30T02:39:21Z",
+        "leaderboard": 360.46534653465346
       },
       {
         "address": "0x0D299a7FA09e096f25A0bf25C042BD3c3BdE0AA4",
@@ -10619,8 +10619,8 @@
         "best_streak": 3,
         "longest_loss_streak": 8,
         "volume": 99.00990099009901,
-        "volume_at": "2026-11-29T12:42:05Z",
-        "leaderboard": 99.00990099009901
+        "volume_at": "2026-11-30T02:38:39Z",
+        "leaderboard": 266.213336589099
       },
       {
         "address": "0xC83fe9441B583C11e6dB2B8A337fD313b3CBD84B",
@@ -10632,9 +10632,9 @@
         "win_rate": 0.6086956521739131,
         "best_streak": 7,
         "longest_loss_streak": 3,
-        "volume": 58.55742574257426,
-        "volume_at": "2026-11-28T23:00:59Z",
-        "leaderboard": 58.55742574257426
+        "volume": 87.0980198019802,
+        "volume_at": "2026-11-30T02:39:28Z",
+        "leaderboard": 87.0980198019802
       },
       {
         "address": "0x9deD080D857928f99781E77f663038D7696b2c11",
@@ -10646,9 +10646,9 @@
         "win_rate": 0.4375,
         "best_streak": 5,
         "longest_loss_streak": 6,
-        "volume": 476.51485148514854,
-        "volume_at": "2026-11-29T20:59:33Z",
-        "leaderboard": 476.51485148514854
+        "volume": 644.5940594059406,
+        "volume_at": "2026-11-30T02:38:35Z",
+        "leaderboard": 644.5940594059406
       },
       {
         "address": "0x446E1F4f842df6CC71C4DCCDBefe0c033801694A",
@@ -10703,7 +10703,7 @@
         "best_streak": 5,
         "longest_loss_streak": 9,
         "volume": 215.84158415841586,
-        "volume_at": "2026-11-29T03:42:34Z",
+        "volume_at": "2026-11-30T02:40:45Z",
         "leaderboard": 215.84158415841586
       },
       {
@@ -10758,9 +10758,9 @@
         "win_rate": 0.3598326359832636,
         "best_streak": 6,
         "longest_loss_streak": 10,
-        "volume": 240.59405940594058,
-        "volume_at": "2026-11-29T03:42:45Z",
-        "leaderboard": 240.59405940594058
+        "volume": 337.6237623762376,
+        "volume_at": "2026-11-30T02:38:50Z",
+        "leaderboard": 337.6237623762376
       },
       {
         "address": "0x79fe97E86eA61cAEaEC5caa232646475Ca0e4a7D",
@@ -10772,9 +10772,9 @@
         "win_rate": 0.24675324675324675,
         "best_streak": 3,
         "longest_loss_streak": 7,
-        "volume": 65.24752475247524,
-        "volume_at": "2026-11-28T09:30:18Z",
-        "leaderboard": 65.24752475247524
+        "volume": 77.12871287128714,
+        "volume_at": "2026-11-30T02:39:36Z",
+        "leaderboard": 77.12871287128714
       },
       {
         "address": "0x008B9880A72c85DB94750D8bA5298e04312F19e4",
@@ -10800,9 +10800,9 @@
         "win_rate": 0.39303482587064675,
         "best_streak": 5,
         "longest_loss_streak": 6,
-        "volume": 216.83168316831683,
-        "volume_at": "2026-11-29T03:42:49Z",
-        "leaderboard": 216.83168316831683
+        "volume": 276.23762376237624,
+        "volume_at": "2026-11-30T02:39:17Z",
+        "leaderboard": 276.23762376237624
       },
       {
         "address": "0x5d08425cEDFb30A476765C1A884E279DBe21E92a",
@@ -10856,9 +10856,9 @@
         "win_rate": 0.3641304347826087,
         "best_streak": 5,
         "longest_loss_streak": 7,
-        "volume": 134.46039603960395,
-        "volume_at": "2026-11-29T03:42:49Z",
-        "leaderboard": 139.41028962253105
+        "volume": 184.509900990099,
+        "volume_at": "2026-11-30T02:39:17Z",
+        "leaderboard": 189.4597945730261
       },
       {
         "address": "0x81d4862eAbeeaa9378DDCAafDC558B65cb675a9d",
@@ -10926,9 +10926,9 @@
         "win_rate": 0.34177215189873417,
         "best_streak": 4,
         "longest_loss_streak": 7,
-        "volume": 55.14239603960396,
-        "volume_at": "2026-11-28T23:00:59Z",
-        "leaderboard": 55.14239603960396
+        "volume": 192.4128118811881,
+        "volume_at": "2026-11-30T02:38:39Z",
+        "leaderboard": 192.4128118811881
       },
       {
         "address": "0xD75beC354A848e9AaB3c83b15B73ee7e6dd039BB",
@@ -10940,9 +10940,9 @@
         "win_rate": 0.36466165413533835,
         "best_streak": 8,
         "longest_loss_streak": 10,
-        "volume": 188.98178217821783,
-        "volume_at": "2026-11-29T03:42:30Z",
-        "leaderboard": 188.98178217821783
+        "volume": 249.33821782178217,
+        "volume_at": "2026-11-30T02:39:13Z",
+        "leaderboard": 249.33821782178217
       },
       {
         "address": "0xfA2e350290BB857935fe5a871b60a725cc9A450E",
@@ -11010,9 +11010,9 @@
         "win_rate": 0.38271604938271603,
         "best_streak": 6,
         "longest_loss_streak": 7,
-        "volume": 262.9689415150369,
-        "volume_at": "2026-11-29T12:42:09Z",
-        "leaderboard": 257.0815997928168
+        "volume": 654.4794458976075,
+        "volume_at": "2026-11-30T02:38:25Z",
+        "leaderboard": 654.4794458976075
       },
       {
         "address": "0xD41f2a0724992F7CE5A6f634856ed904C62848a9",
@@ -11025,7 +11025,7 @@
         "best_streak": 10,
         "longest_loss_streak": 7,
         "volume": 264.5948283913855,
-        "volume_at": "2026-11-29T20:59:33Z",
+        "volume_at": "2026-11-30T02:38:09Z",
         "leaderboard": 264.5948283913855
       },
       {
@@ -11038,9 +11038,9 @@
         "win_rate": 0.4161290322580645,
         "best_streak": 7,
         "longest_loss_streak": 10,
-        "volume": 341.2772277227723,
-        "volume_at": "2026-11-29T03:42:41Z",
-        "leaderboard": 341.2772277227723
+        "volume": 556.1287128712871,
+        "volume_at": "2026-11-30T02:38:31Z",
+        "leaderboard": 556.1287128712871
       },
       {
         "address": "0x0e8cec3011b770Ab6dFdD8e2CeB9Eb3A710c83c0",
@@ -11067,7 +11067,7 @@
         "best_streak": 4,
         "longest_loss_streak": 11,
         "volume": 191.72277227722773,
-        "volume_at": "2026-11-29T20:59:42Z",
+        "volume_at": "2026-11-30T02:40:44Z",
         "leaderboard": 191.72277227722773
       },
       {
@@ -11080,9 +11080,9 @@
         "win_rate": 0.3142857142857143,
         "best_streak": 5,
         "longest_loss_streak": 16,
-        "volume": 90.46973936622746,
-        "volume_at": "2026-11-28T23:01:03Z",
-        "leaderboard": 90.46973936622746
+        "volume": 135.60630849615274,
+        "volume_at": "2026-11-30T02:39:21Z",
+        "leaderboard": 135.60630849615274
       },
       {
         "address": "0x86ad771C568195E9aaEFa56a8f0E6eB665AB6799",
@@ -11109,7 +11109,7 @@
         "best_streak": 11,
         "longest_loss_streak": 4,
         "volume": 246.3101829987986,
-        "volume_at": "2026-11-29T03:42:33Z",
+        "volume_at": "2026-11-30T02:40:40Z",
         "leaderboard": 246.3101829987986
       },
       {
@@ -11164,9 +11164,9 @@
         "win_rate": 0.3486238532110092,
         "best_streak": 3,
         "longest_loss_streak": 9,
-        "volume": 195.26332775802265,
-        "volume_at": "2026-11-28T17:49:29Z",
-        "leaderboard": 195.26332775802265
+        "volume": 232.55145140054051,
+        "volume_at": "2026-11-30T02:39:21Z",
+        "leaderboard": 232.55145140054051
       },
       {
         "address": "0xd2cbFA7E2c2720bB13c64e1C32E9411c398c5a12",
@@ -11178,9 +11178,9 @@
         "win_rate": 0.2631578947368421,
         "best_streak": 2,
         "longest_loss_streak": 10,
-        "volume": 105.97211960180948,
-        "volume_at": "2026-11-28T09:30:02Z",
-        "leaderboard": 105.97211960180948
+        "volume": 113.8221911536555,
+        "volume_at": "2026-11-30T02:40:06Z",
+        "leaderboard": 113.8221911536555
       },
       {
         "address": "0x8320a3fA6a4094d45BB6228808229E2AeaCA4c31",
@@ -11206,9 +11206,9 @@
         "win_rate": 0.6787709497206704,
         "best_streak": 16,
         "longest_loss_streak": 10,
-        "volume": 338.1568316831683,
-        "volume_at": "2026-11-29T12:41:47Z",
-        "leaderboard": 338.1568316831683
+        "volume": 367.55364356435643,
+        "volume_at": "2026-11-30T02:39:28Z",
+        "leaderboard": 367.55364356435643
       },
       {
         "address": "0xaDa115D93B8212413B844ab150d4D175cb89cfE0",
@@ -11262,9 +11262,9 @@
         "win_rate": 0.335243553008596,
         "best_streak": 5,
         "longest_loss_streak": 10,
-        "volume": 36.35643564356435,
-        "volume_at": "2026-11-29T12:42:47Z",
-        "leaderboard": 35.34653465346535
+        "volume": 352.45544554455444,
+        "volume_at": "2026-11-30T02:38:25Z",
+        "leaderboard": 352.45544554455444
       },
       {
         "address": "0x35f58ec17FdA8B8094ab9c9cb51AF83FE1317d99",
@@ -11304,9 +11304,9 @@
         "win_rate": 0.33547008547008544,
         "best_streak": 4,
         "longest_loss_streak": 11,
-        "volume": 267.1287128712871,
-        "volume_at": "2026-11-29T12:41:51Z",
-        "leaderboard": 460881.95752957603
+        "volume": 472.0792079207921,
+        "volume_at": "2026-11-30T02:38:32Z",
+        "leaderboard": 461086.9080246255
       },
       {
         "address": "0xAfE475bA64C69F2ef42E0Bd8d3de0343Ad4aea3a",
@@ -11318,7 +11318,9 @@
         "win_rate": 0.0,
         "best_streak": 0,
         "longest_loss_streak": 1,
-        "volume": null
+        "volume": 98.12165554393655,
+        "volume_at": "2026-11-30T02:38:17Z",
+        "leaderboard": 98.12165554393655
       },
       {
         "address": "0xfe14Bf0047E82d419C5250db9888785d1A9d803B",
@@ -11470,9 +11472,9 @@
         "win_rate": 0.3300970873786408,
         "best_streak": 6,
         "longest_loss_streak": 8,
-        "volume": 657.909900990099,
-        "volume_at": "2026-11-28T01:39:04Z",
-        "leaderboard": 657.909900990099
+        "volume": 668.2435643564356,
+        "volume_at": "2026-11-30T02:40:02Z",
+        "leaderboard": 668.2435643564356
       },
       {
         "address": "0x0feC7C50938ACE9B6d093718B7696F851ACCC4E9",
@@ -11484,9 +11486,9 @@
         "win_rate": 0.3669250645994832,
         "best_streak": 6,
         "longest_loss_streak": 14,
-        "volume": 697.6486746844397,
-        "volume_at": "2026-11-29T03:42:30Z",
-        "leaderboard": 2745.4963312677783
+        "volume": 964.975407357707,
+        "volume_at": "2026-11-30T02:38:28Z",
+        "leaderboard": 3012.8230639410453
       },
       {
         "address": "0x9Db675242Ee4C1D8FfD96db7d5768bA0D3C3822f",
@@ -11582,9 +11584,9 @@
         "win_rate": 0.3793548387096774,
         "best_streak": 8,
         "longest_loss_streak": 11,
-        "volume": 1760.381188118812,
-        "volume_at": "2026-11-29T03:42:26Z",
-        "leaderboard": 1760.381188118812
+        "volume": 2398.686138613861,
+        "volume_at": "2026-11-30T02:38:20Z",
+        "leaderboard": 2398.686138613861
       },
       {
         "address": "0x39F1a9E3C12a3065d603Fee4A4f806E2FFB30c4C",
@@ -11610,9 +11612,9 @@
         "win_rate": 0.40387722132471726,
         "best_streak": 5,
         "longest_loss_streak": 11,
-        "volume": 1369.123334867432,
-        "volume_at": "2026-11-29T20:59:33Z",
-        "leaderboard": 1369.123334867432
+        "volume": 2004.0629784317885,
+        "volume_at": "2026-11-30T02:38:21Z",
+        "leaderboard": 2004.0629784317885
       },
       {
         "address": "0x5416C471Cbc00e97aEE47177B9594C19d7E6C9b7",
@@ -11625,7 +11627,7 @@
         "best_streak": 3,
         "longest_loss_streak": 11,
         "volume": 1563.1019968950768,
-        "volume_at": "2026-11-29T20:59:33Z",
+        "volume_at": "2026-11-30T02:38:09Z",
         "leaderboard": 1563.1019968950768
       },
       {
@@ -11741,6 +11743,6 @@
         "volume_at": "2026-11-26T07:44:42Z"
       }
     ],
-    "note": "盈亏是已结算、含手续费的 racePnl。交易量是该周 /token-races/volume 的 userVolume（excludeSeed=true，周四 00:00 UTC 到下周四 00:00 UTC，不含结束时刻）；没查到的留空，页面显示「—」。轮次是 racesPlayed（参与轮数），不是成交笔数。种子钱包和 3 个 Agent 即使出现在榜上也会标出；种子的 userVolume 为 0。 本轮交易量查询已到约 3 分钟上限，没查到的下次继续。已结束的周会沿用已经写入的交易量。"
+    "note": "盈亏是已结算、含手续费的 racePnl。交易量是该周 /token-races/volume 的 userVolume（excludeSeed=true，周四 00:00 UTC 到下周四 00:00 UTC，不含结束时刻）；没查到的留空，页面显示「—」。轮次是 racesPlayed（参与轮数），不是成交笔数。种子钱包和 3 个 Agent 即使出现在榜上也会标出；种子的 userVolume 为 0。"
   }
 }
