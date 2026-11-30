@@ -2987,12 +2987,58 @@ def _apply_refreshed_blitz_volumes(doc: dict, players: list[dict]) -> bool:
     return dirty
 
 
+def _volume_close(left, right) -> bool:
+    a = _as_float(left)
+    b = _as_float(right)
+    if a is None or b is None:
+        return a is None and b is None
+    return abs(a - b) <= VOLUME_CHANGE_EPS
+
+
+def blitz_real_volume(doc: dict, *, current: bool) -> tuple[float | None, str | None]:
+    """Aggregate non-seed Blitz volume for the week card.
+
+    The split already stores this as breakdown.blitz_real from
+    /token-races/volume without a user. Fetch that call only when the split
+    did not record one. Closed weeks may use the on-disk cache.
+    """
+    breakdown = doc.get("breakdown") if isinstance(doc.get("breakdown"), dict) else {}
+    value = _as_float(breakdown.get("blitz_real"))
+    stamped = breakdown.get("fetched_at")
+    if value is not None:
+        return value, str(stamped) if stamped else None
+    try:
+        start = parse_iso(doc["start_at"])
+        end = parse_iso(doc["end_exclusive"])
+    except (KeyError, TypeError, ValueError):
+        return None, None
+    _total, real, _races = fetch_blitz_totals(
+        int(start.timestamp()),
+        int(end.timestamp()),
+        use_cache=not current,
+    )
+    if real is None:
+        return None, None
+    return real, iso_now()
+
+
+def _attach_real_volume(doc: dict, payload: dict, *, current: bool) -> None:
+    value, stamped = blitz_real_volume(doc, current=current)
+    if value is None:
+        return
+    payload["real_volume"] = value
+    if stamped:
+        payload["real_volume_at"] = stamped
+
+
 def _blitz_players_same(left: dict | None, right: dict | None) -> bool:
     if not isinstance(left, dict) or not isinstance(right, dict):
         return False
     for key in ("from", "to", "total", "status", "volume_missing"):
         if left.get(key) != right.get(key):
             return False
+    if not _volume_close(left.get("real_volume"), right.get("real_volume")):
+        return False
     old_rows = left.get("players") or []
     new_rows = right.get("players") or []
     if len(old_rows) != len(new_rows):
@@ -3044,6 +3090,9 @@ def attach_blitz_players(
     BLITZ_PLAYER_BUDGET_S. Refreshed figures are copied onto breakdown
     wallets so the volume table's Blitz column matches. Seeds are flagged
     and stored as 0 because excludeSeed strips them. Missing volumes stay null.
+
+    real_volume is the excludeSeed aggregate (totalVolume with no user), copied
+    from breakdown.blitz_real. The Blitz card reads that instead of summing rows.
     """
     started = time.monotonic()
     budget = WalletBudget(BLITZ_PLAYER_BUDGET_S)
@@ -3281,6 +3330,7 @@ def attach_blitz_players(
         "没查到的留空，页面显示「—」。"
         "轮次是 racesPlayed（参与轮数），不是成交笔数。"
         "种子钱包和 3 个 Agent 即使出现在榜上也会标出；种子的 userVolume 为 0。"
+        "卡片上的真实成交量是同一接口不带 user 的 totalVolume（excludeSeed=true），不是各行相加。"
     )
     for item in prepared:
         doc = item["doc"]
@@ -3304,6 +3354,11 @@ def attach_blitz_players(
                 "players": players,
                 "note": " ".join(notes),
             }
+        _attach_real_volume(
+            doc,
+            payload,
+            current=bool(item.get("current")) or bool(doc.get("current")) or doc.get("start") == current_key,
+        )
         path = WEEKS_DIR / f"{doc['start']}.json"
         on_disk = load_week_file(path)
         if not on_disk:
@@ -3325,7 +3380,8 @@ def attach_blitz_players(
         written += 1
         print(
             f"  blitz players {doc.get('start')} status={payload.get('status')} "
-            f"rows={len(payload.get('players') or [])} missing={payload.get('volume_missing')}",
+            f"rows={len(payload.get('players') or [])} missing={payload.get('volume_missing')} "
+            f"real_volume={payload.get('real_volume')}",
             flush=True,
         )
     print(
