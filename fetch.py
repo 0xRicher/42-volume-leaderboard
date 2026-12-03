@@ -2717,6 +2717,27 @@ def _refresh_platform(
     return updated
 
 
+def _split_predates_week_end(previous: dict | None, doc: dict) -> bool:
+    """True when this finished week's split was taken before the week ended.
+
+    Only the just-closed week is fetched again. Stamping fetched_at on that
+    refresh is what lets the next run freeze the file.
+    """
+    if not isinstance(previous, dict):
+        return False
+    try:
+        end = parse_iso(doc["end_exclusive"])
+    except (KeyError, TypeError, ValueError):
+        return False
+    raw = previous.get("fetched_at")
+    if not raw:
+        return True
+    try:
+        return parse_iso(str(raw)) < end
+    except ValueError:
+        return True
+
+
 def enrich_week_breakdown(
     doc: dict,
     compiled: dict,
@@ -2738,9 +2759,21 @@ def enrich_week_breakdown(
     # Points weeks start at the launch date in wallet-labels.json.
     points_week = str(doc.get("start") or "") >= compiled["points_launch_from"][:10]
     kind = "pre" if not points_week else str(doc.get("kind") or "thursday")
-    if not current and platform_split_cached(previous):
+    closing_gap = (not current) and _split_predates_week_end(previous, doc)
+    if not current and platform_split_cached(previous) and not closing_gap:
         breakdown = retarget_breakdown(previous, doc)
         print("  finished week split cached; skipping per-wallet", flush=True)
+    elif (
+        closing_gap
+        and previous
+        and previous.get("wallets")
+        and platform_split_cached(previous)
+    ):
+        breakdown = _refresh_platform(previous, doc, compiled, histories, now)
+        print(
+            f"  closing week platform split refreshed fetched_at={breakdown.get('fetched_at')}",
+            flush=True,
+        )
     elif breakdown_fresh(previous, now, current=current, kind=kind):
         breakdown = retarget_breakdown(previous, doc)
         print(f"  blitz cached fetched_at={breakdown.get('fetched_at')}", flush=True)
@@ -3073,6 +3106,164 @@ def _attach_real_volume(doc: dict, payload: dict, *, current: bool) -> None:
         payload["real_volume_at"] = stamped
 
 
+def _points_index(points: dict) -> dict[str, dict]:
+    found: dict[str, dict] = {}
+    for item in points.get("rows") or []:
+        if not isinstance(item, dict):
+            continue
+        key = str(item.get("address") or "").lower()
+        if key:
+            found[key] = item
+    return found
+
+
+def _points_board_complete(points: dict, index: dict[str, dict]) -> bool:
+    total = points.get("total_traders")
+    if total is None:
+        return False
+    try:
+        expected = int(total)
+    except (TypeError, ValueError):
+        return False
+    return expected >= 0 and len(index) >= expected
+
+
+def fetch_points_by_search(
+    start: datetime,
+    end_exclusive: datetime,
+    addresses: list[str],
+) -> dict[str, dict]:
+    """Look up wallets missing from a short points page set.
+
+    `search` is a prefix filter, so only an exact address match is kept.
+    Paging the whole board with nextCursor is cheaper when it already
+    returned every recipient. This path is the gap fill, paced under 10
+    requests/second.
+    """
+    found: dict[str, dict] = {}
+    wanted: list[str] = []
+    seen: set[str] = set()
+    for address in addresses:
+        raw = str(address or "").strip()
+        key = raw.lower()
+        if not key or key in seen:
+            continue
+        seen.add(key)
+        wanted.append(raw)
+    for index, address in enumerate(wanted, start=1):
+        query = {
+            "limit": "20",
+            "from": points_iso(start),
+            "to": points_iso(end_exclusive),
+            "search": address,
+        }
+        url = "https://www.42.space/api/points/leaderboard?" + urllib.parse.urlencode(query)
+        status, payload = fetch_json(url, tolerate=(400,))
+        if status == 200:
+            bounds = points_period_bounds(payload)
+            period_ok = bool(
+                bounds
+                and same_instant(bounds[0], start)
+                and same_instant(bounds[1], end_exclusive)
+            )
+            if period_ok:
+                target = address.lower()
+                for item in payload.get("data") or []:
+                    if not isinstance(item, dict):
+                        continue
+                    if str(item.get("address") or "").lower() == target:
+                        found[target] = item
+                        break
+        if index == 1 or index % 25 == 0 or index == len(wanted):
+            print(
+                f"    points search {index}/{len(wanted)} hit={len(found)}",
+                flush=True,
+            )
+        if index < len(wanted):
+            time.sleep(REQUEST_PAUSE_S)
+    return found
+
+
+def _shape_points_item(item: dict, volume_by_addr: dict[str, dict]) -> dict:
+    address = str(item.get("address") or "")
+    rank = item.get("rank")
+    shaped = {
+        "address": address,
+        "name": item.get("name"),
+        "rank": int(rank) if rank is not None else None,
+        "points": float(item.get("points") or 0),
+        "rank_change": item.get("rankChange", item.get("rank_change")),
+        "points_change": item.get("pointsChange", item.get("points_change")),
+    }
+    shaped.update(volume_snapshot_fields(volume_by_addr.get(address.lower())))
+    return shaped
+
+
+def stamp_blitz_points(
+    doc: dict,
+    players: list[dict],
+    start: datetime,
+    end_exclusive: datetime,
+) -> bool:
+    """Copy this week's points onto every Blitz wallet.
+
+    The paged points board is every recipient, not the volume top 200, so a
+    Blitz wallet outside that top list is already in points.rows when it was
+    paid. `search` runs only when the stored pages are shorter than
+    totalTraders. Unpublished weeks stay null; the page shows 「未发放」 or
+    「—」 itself.
+
+    Returns True when points.rows gained wallets.
+    """
+    points = doc.get("points") if isinstance(doc.get("points"), dict) else {}
+    published = str(points.get("status") or "") == "weekly"
+    index = _points_index(points) if published else {}
+    extended = False
+    if published and players and not _points_board_complete(points, index):
+        missing = [player["address"] for player in players if player["address"].lower() not in index]
+        if missing:
+            print(
+                f"  blitz points incomplete rows={len(index)} "
+                f"total={points.get('total_traders')} search={len(missing)}",
+                flush=True,
+            )
+            raw = fetch_points_by_search(start, end_exclusive, missing)
+            volume_by: dict[str, dict] = {}
+            for row in doc.get("_scanned_rows") or []:
+                if isinstance(row, dict):
+                    volume_by[str(row.get("trader") or "").lower()] = row
+            for row in (doc.get("volume") or {}).get("rows") or []:
+                if isinstance(row, dict):
+                    volume_by.setdefault(str(row.get("trader") or "").lower(), row)
+            rows = list(points.get("rows") or [])
+            for key, item in raw.items():
+                if key in index:
+                    continue
+                shaped = _shape_points_item(item, volume_by)
+                rows.append(shaped)
+                index[key] = shaped
+                extended = True
+            if extended:
+                points["rows"] = rows
+                points["returned"] = len(rows)
+                doc["points"] = points
+                doc["hasPoints"] = True
+    for player in players:
+        if not published:
+            player["points"] = None
+            player["points_rank"] = None
+            continue
+        match = index.get(str(player.get("address") or "").lower())
+        if not match:
+            player["points"] = None
+            player["points_rank"] = None
+            continue
+        player["points"] = float(match.get("points") or 0)
+        rank = match.get("rank")
+        player["points_rank"] = int(rank) if rank is not None else None
+    return extended
+
+
 def _blitz_players_same(left: dict | None, right: dict | None) -> bool:
     if not isinstance(left, dict) or not isinstance(right, dict):
         return False
@@ -3099,6 +3290,8 @@ def _blitz_players_same(left: dict | None, right: dict | None) -> bool:
         "volume_at",
         "leaderboard",
         "flag",
+        "points",
+        "points_rank",
     )
     for old, new in zip(old_rows, new_rows):
         for field in fields:
@@ -3132,6 +3325,11 @@ def attach_blitz_players(
     BLITZ_PLAYER_BUDGET_S. Refreshed figures are copied onto breakdown
     wallets so the volume table's Blitz column matches. Seeds are flagged
     and stored as 0 because excludeSeed strips them. Missing volumes stay null.
+
+    Each player's points and points_rank come from that week's full points
+    board (every recipient, including wallets outside the volume top 200).
+    A short page set is filled with per-address search, under 10 requests
+    per second. Weeks that are not yet distributed keep both fields null.
 
     real_volume is the excludeSeed aggregate (totalVolume with no user), copied
     from breakdown.blitz_real. The Blitz card reads that instead of summing rows.
@@ -3373,6 +3571,8 @@ def attach_blitz_players(
         "轮次是 racesPlayed（参与轮数），不是成交笔数。"
         "种子钱包和 3 个 Agent 即使出现在榜上也会标出；种子的 userVolume 为 0。"
         "卡片上的真实成交量是同一接口不带 user 的 totalVolume（excludeSeed=true），不是各行相加。"
+        "积分是这一周积分榜上的 points，按钱包地址对齐，包含不在成交量前 200 的玩家。"
+        "还没发放时为 null，页面显示「未发放」；进行中的一周，或这个钱包没有积分，页面显示「—」。"
     )
     for item in prepared:
         doc = item["doc"]
@@ -3380,6 +3580,14 @@ def attach_blitz_players(
             payload = item["payload"]
         else:
             players = item["players"]
+            try:
+                points_start = parse_iso(doc["start_at"])
+                points_end = parse_iso(doc["end_exclusive"])
+            except (KeyError, TypeError, ValueError):
+                points_start = None
+                points_end = None
+            if points_start is not None and points_end is not None:
+                item["points_extended"] = stamp_blitz_points(doc, players, points_start, points_end)
             missing = sum(1 for player in players if player.get("volume") is None)
             missing_total += missing
             notes = [base_note]
@@ -3413,9 +3621,16 @@ def attach_blitz_players(
             if breakdown_changed:
                 on_disk["breakdown"] = doc.get("breakdown")
                 stamp_pool_fields(on_disk, on_disk["breakdown"])
-        if _blitz_players_same(previous, payload) and not breakdown_changed:
+        if (
+            _blitz_players_same(previous, payload)
+            and not breakdown_changed
+            and not item.get("points_extended")
+        ):
             print(f"  blitz players {doc.get('start')} unchanged", flush=True)
             continue
+        if item.get("points_extended"):
+            on_disk["points"] = doc.get("points")
+            on_disk["hasPoints"] = bool(doc.get("hasPoints"))
         on_disk["blitzPlayers"] = payload
         write_json(path, on_disk)
         doc["blitzPlayers"] = payload
