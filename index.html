@@ -630,11 +630,18 @@
     details.tier-c { margin-top: 8px; }
     details.tier-c summary { cursor: pointer; color: var(--cyan); }
 
+    #blitz-card table { min-width: 880px; }
+    #blitz-card td.points-cell,
+    #blitz-card th[data-key="points"] { white-space: nowrap; }
+
     @media (max-width: 640px) {
       .wrap { padding: 18px 12px 48px; }
       th.hide-sm, td.hide-sm { display: none; }
       .search-box { margin-left: 0; max-width: none; }
       .tabs button { padding: 8px 12px; }
+      #blitz-card th, #blitz-card td { padding: 10px 8px; }
+      #blitz-card table { font-size: 12.5px; }
+      #blitz-card .trader { gap: 4px; font-size: 12px; }
     }
   </style>
   <script>
@@ -795,7 +802,7 @@
           <h2>Blitz 玩家</h2>
           <span id="blitz-updated"></span>
         </div>
-        <p class="pool-note" id="blitz-note">盈亏为已结算·含手续费。交易量没有取到时显示「—」。轮次是参与轮数，不是成交笔数。</p>
+        <p class="pool-note" id="blitz-note">盈亏为已结算·含手续费。交易量没有取到时显示「—」。积分是这一周已发放的 42 积分：还没发放显示「未发放」，本周进行中或这个钱包没有积分显示「—」。轮次是参与轮数，不是成交笔数。</p>
       </div>
       <div class="table-scroll">
         <table>
@@ -803,6 +810,7 @@
             <tr>
               <th class="blitz-sortable num" data-key="rank">排名<span class="arrow"></span></th>
               <th class="blitz-sortable" data-key="address">钱包<span class="arrow"></span></th>
+              <th class="blitz-sortable num" data-key="points" data-tip="这一周已发放的 42 积分。还没发放显示「未发放」。进行中的一周，或这个钱包没有积分，显示「—」。">积分<span class="arrow"></span></th>
               <th class="blitz-sortable num" data-key="pnl" data-tip="已结算·含手续费">盈亏<span class="arrow"></span></th>
               <th class="blitz-sortable num" data-key="volume" data-tip="excludeSeed 之后的 userVolume。没有取到显示「—」。">交易量<span class="arrow"></span></th>
               <th class="blitz-sortable num" data-key="races" data-tip="参与轮数，不是成交笔数">轮次<span class="arrow"></span></th>
@@ -812,7 +820,7 @@
             </tr>
           </thead>
           <tbody id="blitz-body">
-            <tr><td colspan="8" class="loading">正在读取 Blitz 玩家…</td></tr>
+            <tr><td colspan="9" class="loading">正在读取 Blitz 玩家…</td></tr>
           </tbody>
         </table>
       </div>
@@ -859,7 +867,7 @@
       页面优先直连 <code>https://rest.ft.42.space</code>（该接口允许跨域）。24 小时、7 日、30 日和进行中的积分周会把交易者分页拉完再合计。
       页面上方可以在「成交量」和「Blitz」之间切换，一次只显示一种，选择会记在地址栏和本地。成交量视图里，进行中的一周大约每 60 秒重拉成交量拆分（普通交易、Blitz 真实玩家、Blitz 42 种子、Agent）。Blitz 视图里，进行中的一周大约每 60 秒只重拉 Blitz 玩家榜。标签页切到后台时暂停。进行中的一周，屏幕上的钱包和搜索框里的地址会另拉 Blitz 成交量，大约每 60 秒更新；还没回到的格子先显示快照，旁边有一个小点。
       「全部」窗口交易者约 6 万，全量合计由 GitHub Actions 写入 <code>data/leaderboard.json</code>，页面读这份快照，表格前 200 名仍走实时接口。
-      已经结束、并且快照不早于周末的积分周读 <code>data/weeks/</code>。刚结束、快照仍早于周末的一周会再向接口要一次最终数字。没有本周文件时，排行榜、成交量拆分和 Blitz 玩家也直接向接口要，不退回上一周。积分接口没有跨域，积分榜来自快照。
+      已经结束、并且快照不早于周末的积分周读 <code>data/weeks/</code>。刚结束、快照仍早于周末的一周会再向接口要一次最终数字。没有本周文件时，排行榜、成交量拆分和 Blitz 玩家也直接向接口要，不退回上一周。积分接口没有跨域，成交量榜和 Blitz 玩家的积分都来自快照。
       GitHub 会拖延定时任务，快照往往几小时才更新一次。
       实时接口失败时，整页回退到快照。
       官方积分页 <a href="https://www.42.space/points" target="_blank" rel="noopener">42.space/points</a> 按积分排名。
@@ -881,6 +889,7 @@
     const OPEN_WEEK_REFRESH_MS = 60_000;
     const REQUEST_GAP_MS = 150;
     const BLITZ_PAGE = 40;
+    const BLITZ_COLS = 9;
     const LIVE_VOL_LIMIT = 30;
     const LIVE_VOL_CONCURRENCY = 3;
     const LIVE_VOL_RATE_PER_SEC = 10;
@@ -2020,7 +2029,7 @@
       const realPromise = openBounds ? refreshLiveBlitzReal(openBounds) : null;
       if (!silent && els.blitzBody) {
         els.blitzCard.hidden = false;
-        els.blitzBody.innerHTML = `<tr><td colspan="8" class="loading">正在读取 Blitz 玩家…</td></tr>`;
+        els.blitzBody.innerHTML = `<tr><td colspan="${BLITZ_COLS}" class="loading">正在读取 Blitz 玩家…</td></tr>`;
       }
       try {
         state.weekIndex = await fetchWeekIndex();
@@ -2506,13 +2515,26 @@
           }
         }
       }
-      const flag = state.weekHasPoints
-        ? "有积分"
-        : (state.weekDoc?.points?.status || selectedWeekMeta()?.pointsStatus || "");
-      const rangeKey = `${viewing.from}|${viewing.to}|${viewing.kind}|${align}|${show}|${flag}|${state.weekPointsNote}|${state.view}`;
+      const meta = selectedWeekMeta();
+      const selectedStart = state.selectedWeekStart || viewing.from;
+      const docForWeek = state.weekDoc && state.weekDoc.start === selectedStart ? state.weekDoc : null;
+      const hasPoints = docForWeek ? Boolean(docForWeek.hasPoints) : Boolean(meta?.hasPoints);
+      const pointsNote = docForWeek
+        ? (docForWeek.points?.note || "")
+        : (meta?.pointsNote || state.weekPointsNote || "");
+      const pointsStatus = docForWeek
+        ? (docForWeek.points?.status || "")
+        : (meta?.pointsStatus || "");
+      const traders = hasPoints
+        ? (docForWeek?.points?.total_traders ?? meta?.totals?.points_traders)
+        : null;
+      const distributed = hasPoints
+        ? (docForWeek?.points?.total_distributed_points ?? meta?.totals?.total_distributed_points)
+        : null;
+      const flag = hasPoints ? "有积分" : pointsStatus;
+      const rangeKey = `${viewing.from}|${viewing.to}|${viewing.kind}|${align}|${show}|${flag}|${pointsNote}|${state.view}|${traders}|${distributed}`;
       if (rangeKey !== weekRangeKey) {
         weekRangeKey = rangeKey;
-        const meta = selectedWeekMeta();
         const numbered = meta?.weekNumber ? `第${meta.weekNumber}周` : "";
         els.weekKicker.textContent = meta?.group === "pre"
           ? "积分前"
@@ -2525,22 +2547,20 @@
           <div><span>查询 <code>from=${escapeHtml(viewing.from)}&amp;to=${escapeHtml(viewing.to)}</code>（UTC 日历日，含首尾）。${escapeHtml(align)}</span></div>
         `;
         els.weekFlag.classList.remove("ok", "wait", "no");
-        if (state.weekHasPoints) {
-          const traders = state.weekDoc?.points?.total_traders;
-          const distributed = state.weekDoc?.points?.total_distributed_points;
+        if (hasPoints) {
           const extra = traders != null
             ? ` ${formatInt(traders)} 人，发放 ${formatPoints(distributed)}。`
             : "";
           els.weekFlag.classList.add("ok");
-          els.weekFlag.textContent = (state.weekPointsNote || "这一周有积分榜。") + extra;
+          els.weekFlag.textContent = (pointsNote || "这一周有积分榜。") + extra;
         } else if (flag === "not_distributed" || flag === "pending") {
           els.weekFlag.classList.add("wait");
-          els.weekFlag.textContent = state.weekPointsNote || (isBlitzView()
+          els.weekFlag.textContent = pointsNote || (isBlitzView()
             ? "积分尚未发放。"
             : "积分尚未发放。下面先展示成交量。");
         } else {
           els.weekFlag.classList.add("no");
-          els.weekFlag.textContent = state.weekPointsNote || "这一周只有成交量，积分接口没有对应的发放榜。";
+          els.weekFlag.textContent = pointsNote || "这一周只有成交量，积分接口没有对应的发放榜。";
         }
       }
       if (viewing.current) {
@@ -3071,10 +3091,24 @@
         const item = normalizeBlitzPlayer(row);
         if (item && item.volume != null) storedVolume.set(item.address.toLowerCase(), item.volume);
       }
+      const publishedPoints = blitzPointsMode() === "published";
+      const pointsByWallet = publishedPoints ? pointsMap(state.weekDoc?.points?.rows) : null;
       const players = [];
       for (const row of source) {
         const item = normalizeBlitzPlayer(row);
         if (!item) continue;
+        if (!publishedPoints) {
+          item.points = null;
+          item.points_rank = null;
+        } else {
+          const match = pointsByWallet.get(item.address.toLowerCase());
+          const rawPoints = match && match.points != null ? match.points : row.points;
+          const rawRank = match && match.rank != null ? match.rank : row.points_rank;
+          const points = rawPoints == null ? null : Number(rawPoints);
+          item.points = points != null && Number.isFinite(points) ? points : null;
+          const rank = rawRank == null ? null : Number(rawRank);
+          item.points_rank = rank != null && Number.isFinite(rank) ? rank : null;
+        }
         const flag = item.flag || flagBlitz(item.address);
         const stored = item.volume != null ? item.volume : storedVolume.get(item.address.toLowerCase());
         item.flag = flag;
@@ -3210,8 +3244,32 @@
       if (seq === loadSeq && isBlitzView()) renderBlitz();
     }
 
+    function blitzPointsMode() {
+      if (state.cumulative || selectedWeekIsOpen()) return "open";
+      const status = state.weekDoc?.points?.status || selectedWeekMeta()?.pointsStatus || "";
+      if (status === "weekly" || state.weekHasPoints) return "published";
+      return "unpublished";
+    }
+
+    function blitzPointsLabel(row) {
+      const mode = blitzPointsMode();
+      if (mode === "open") {
+        return { text: "—", tip: "这一周还在进行，积分到下一次发放才会出现。" };
+      }
+      if (mode !== "published") {
+        return { text: "未发放", tip: "这一周的积分还没发放。快照会在发放后再写一次。" };
+      }
+      if (row.points == null) return { text: "—", tip: "这个钱包这一周没有积分。" };
+      const rank = row.points_rank == null ? "" : `积分排名 ${formatInt(row.points_rank)}。`;
+      return { text: formatPoints(row.points), tip: `${rank}这一周发放的 42 积分。`.trim() };
+    }
+
     function blitzSortValue(row, key) {
       if (key === "address") return row.address.toLowerCase();
+      if (key === "points") {
+        if (blitzPointsMode() !== "published" || row.points == null) return null;
+        return Number(row.points);
+      }
       if (key === "wins") return row.wins;
       const value = row[key];
       if (value == null || Number.isNaN(Number(value))) return null;
@@ -3398,7 +3456,7 @@
         els.blitzUpdated.textContent = "";
         els.blitzCount.textContent = "";
         if (els.blitzMore) els.blitzMore.hidden = true;
-        els.blitzBody.innerHTML = `<tr><td colspan="8" class="empty">${escapeHtml(message)}</td></tr>`;
+        els.blitzBody.innerHTML = `<tr><td colspan="${BLITZ_COLS}" class="empty">${escapeHtml(message)}</td></tr>`;
         paintBlitzHeader(null);
         return;
       }
@@ -3475,7 +3533,7 @@
       if (els.blitzMore) els.blitzMore.hidden = shown.length >= rows.length || !rows.length;
       if (!rows.length) {
         const empty = q ? "没有匹配的钱包" : (view.missing ? "这一周的 Blitz 玩家表还没写进快照。" : "这一周没有 Blitz 玩家。");
-        els.blitzBody.innerHTML = `<tr><td colspan="8" class="empty">${escapeHtml(empty)}</td></tr>`;
+        els.blitzBody.innerHTML = `<tr><td colspan="${BLITZ_COLS}" class="empty">${escapeHtml(empty)}</td></tr>`;
         finishLiveVolumePaint(els.blitzBody, [], "blitz");
         return;
       }
@@ -3496,6 +3554,7 @@
           && focusSet.has(row.address.toLowerCase())
         );
         const volumeText = (row.volume == null ? "—" : formatUsd(row.volume)) + cachedVolumeMark(pending, row.volume != null);
+        const points = blitzPointsLabel(row);
         return `<tr class="${rowClass}" data-wallet="${escapeHtml(row.address)}">
           <td class="num rank ${rankClass}">${rank == null ? "—" : medal + rank}</td>
           <td>
@@ -3505,6 +3564,7 @@
               <button type="button" class="copy" data-addr="${escapeHtml(row.address)}" title="复制地址">复制</button>
             </div>
           </td>
+          <td class="num points-cell" title="${escapeHtml(points.tip)}">${points.text}</td>
           <td class="num ${pnlClass(row.pnl)}" title="已结算·含手续费">${row.pnl == null ? "—" : formatUsd(row.pnl)}</td>
           <td class="num">${volumeText}</td>
           <td class="num" title="参与轮数">${formatInt(row.races)}</td>

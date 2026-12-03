@@ -19538,7 +19538,7 @@
   },
   "blitzPlayers": {
     "status": "ok",
-    "fetched_at": "2026-11-30T09:32:12Z",
+    "fetched_at": "2026-12-03T07:40:52Z",
     "from": "2026-11-04",
     "to": "2026-11-11",
     "sort_by": "pnl",
@@ -19557,7 +19557,9 @@
         "longest_loss_streak": 6,
         "volume": 992.0090420173111,
         "volume_at": "2026-11-23T02:58:58Z",
-        "leaderboard": 992.0090420173111
+        "leaderboard": 992.0090420173111,
+        "points": 1619.8127187128737,
+        "points_rank": 84
       },
       {
         "address": "0xbd4320116D97e21A6BCaD7789530a7511235F252",
@@ -19571,7 +19573,9 @@
         "longest_loss_streak": 12,
         "volume": 3174.2772277227723,
         "volume_at": "2026-11-23T02:58:58Z",
-        "leaderboard": 3174.2772277227723
+        "leaderboard": 3174.2772277227723,
+        "points": 8250.938076325097,
+        "points_rank": 30
       },
       {
         "address": "0xe395E72c5A070DF21a0f8348778ad4ab72A04F0c",
@@ -19585,7 +19589,9 @@
         "longest_loss_streak": 4,
         "volume": 627.9785484574915,
         "volume_at": "2026-11-23T02:58:58Z",
-        "leaderboard": 627.9785484574915
+        "leaderboard": 627.9785484574915,
+        "points": 1013.6889963943264,
+        "points_rank": 108
       },
       {
         "address": "0x3eE0E293f1Fa1eb8C41fa60888D7F7bf2D6D81F5",
@@ -19599,7 +19605,9 @@
         "longest_loss_streak": 10,
         "volume": 2927.8118811881186,
         "volume_at": "2026-11-23T02:58:58Z",
-        "leaderboard": 2927.8118811881186
+        "leaderboard": 2927.8118811881186,
+        "points": 7590.773223185283,
+        "points_rank": 34
       },
       {
         "address": "0x242D987A1aFeb0665702D09d0939d4ba8D5b6Fca",
@@ -19613,7 +19621,9 @@
         "longest_loss_streak": 8,
         "volume": 520.0466819563179,
         "volume_at": "2026-11-23T02:58:58Z",
-        "leaderboard": 520.0466819563179
+        "leaderboard": 520.0466819563179,
+        "points": 837.3862333659293,
+        "points_rank": 125
       },
       {
         "address": "0x9deD080D857928f99781E77f663038D7696b2c11",
@@ -19627,7 +19637,9 @@
         "longest_loss_streak": 13,
         "volume": 1866.2574257425742,
         "volume_at": "2026-11-23T02:58:58Z",
-        "leaderboard": 1866.2574257425742
+        "leaderboard": 1866.2574257425742,
+        "points": 4831.468740408128,
+        "points_rank": 46
       },
       {
         "address": "0x25DA24070245c33c11f75cc84539Bcb8Cc4E8342",
@@ -19641,7 +19653,9 @@
         "longest_loss_streak": 4,
         "volume": 627.9782187725093,
         "volume_at": "2026-11-23T02:58:58Z",
-        "leaderboard": 627.9782187725093
+        "leaderboard": 627.9782187725093,
+        "points": 1024.7780565509777,
+        "points_rank": 105
       },
       {
         "address": "0x19543dd795789c28Fc5e68081ba8e1880bD6dC78",
@@ -19655,7 +19669,9 @@
         "longest_loss_streak": 10,
         "volume": 2849.4257425742576,
         "volume_at": "2026-11-23T02:58:58Z",
-        "leaderboard": 2849.4257425742576
+        "leaderboard": 2849.4257425742576,
+        "points": 7433.261664447728,
+        "points_rank": 36
       },
       {
         "address": "0x430B9DF51182A91334aEfc1C5d60854E92d177C8",
@@ -19669,7 +19685,9 @@
         "longest_loss_streak": 15,
         "volume": 624.7524752475248,
         "volume_at": "2026-11-23T02:58:58Z",
-        "leaderboard": 624.7524752475248
+        "leaderboard": 624.7524752475248,
+        "points": 1569.959998397745,
+        "points_rank": 87
       },
       {
         "address": "0x7D9375FB8948269AE80fD2Aa45B750745D9EaaCB",
@@ -19683,7 +19701,9 @@
         "longest_loss_streak": 4,
         "volume": 353.24353333591654,
         "volume_at": "2026-11-23T02:58:58Z",
-        "leaderboard": 353.24353333591654
+        "leaderboard": 353.24353333591654,
+        "points": 584.0713084712469,
+        "points_rank": 159
       },
       {
         "address": "0x9283F2ca80af8d7aDC4d816A4738EcDB4AD07d29",
@@ -19697,7 +19717,9 @@
         "longest_loss_streak": 5,
         "volume": 427.80925644974,
         "volume_at": "2026-11-23T02:58:58Z",
-        "leaderboard": 427.80925644974
+        "leaderboard": 427.80925644974,
+        "points": 723.0073732494157,
+        "points_rank": 137
       },
       {
         "address": "0xF7E2F78Ac1b2E93020307fd5C126fB2Ed84Fe083",
@@ -19711,7 +19733,9 @@
         "longest_loss_streak": 4,
         "volume": 500.4286934353836,
         "volume_at": "2026-11-23T02:58:58Z",
-        "leaderboard": 500.4286934353836
+        "leaderboard": 500.4286934353836,
+        "points": 870.8612574646733,
+        "points_rank": 119
       },
       {
         "address": "0xb449F0A5541c8eFF7126Aa5FD6BD5d280E305243",
@@ -19725,7 +19749,9 @@
         "longest_loss_streak": 6,
         "volume": 402.74257425742576,
         "volume_at": "2026-11-23T02:58:58Z",
-        "leaderboard": 402.74257425742576
+        "leaderboard": 402.74257425742576,
+        "points": 1039.2176823436148,
+        "points_rank": 103
       },
       {
         "address": "0x541830A5D652004C684FC58f6a676AB4f63be92C",
@@ -19739,7 +19765,9 @@
         "longest_loss_streak": 9,
         "volume": 589.9702970297029,
         "volume_at": "2026-11-23T02:58:58Z",
-        "leaderboard": 589.9702970297029
+        "leaderboard": 589.9702970297029,
+        "points": 1019.4539684511005,
+        "points_rank": 107
       },
       {
         "address": "0x9Bd449b8664368986c0728de65742180e40a9157",
@@ -19753,7 +19781,9 @@
         "longest_loss_streak": 5,
         "volume": 490.6085132771548,
         "volume_at": "2026-11-23T02:58:58Z",
-        "leaderboard": 490.6085132771548
+        "leaderboard": 490.6085132771548,
+        "points": 837.6848085789198,
+        "points_rank": 124
       },
       {
         "address": "0x6729225c4b7712b2e3C43C92315CfB2038B80DFC",
@@ -19767,7 +19797,9 @@
         "longest_loss_streak": 6,
         "volume": 544.5745328505051,
         "volume_at": "2026-11-23T02:58:58Z",
-        "leaderboard": 544.5745328505051
+        "leaderboard": 544.5745328505051,
+        "points": 935.8166672454811,
+        "points_rank": 112
       },
       {
         "address": "0x0181ed6832952050646d0DA131A0D5211C295cba",
@@ -19781,7 +19813,9 @@
         "longest_loss_streak": 5,
         "volume": 384.6352758779565,
         "volume_at": "2026-11-23T02:58:58Z",
-        "leaderboard": 384.6352758779565
+        "leaderboard": 384.6352758779565,
+        "points": 654.701875409422,
+        "points_rank": 147
       },
       {
         "address": "0x770F1d70E0529F7072daEa0Dba6774B81012cE85",
@@ -19795,7 +19829,9 @@
         "longest_loss_streak": 3,
         "volume": 333.6126743590553,
         "volume_at": "2026-11-23T02:58:58Z",
-        "leaderboard": 333.6126743590553
+        "leaderboard": 333.6126743590553,
+        "points": 562.0831351760219,
+        "points_rank": 162
       },
       {
         "address": "0xe95630842F87C6a3Ee7B68E0dB7a3C355EFF763C",
@@ -19809,7 +19845,9 @@
         "longest_loss_streak": 7,
         "volume": 631.9048230002691,
         "volume_at": "2026-11-23T02:58:58Z",
-        "leaderboard": 631.9048230002691
+        "leaderboard": 631.9048230002691,
+        "points": 1100.1425173029181,
+        "points_rank": 99
       },
       {
         "address": "0x0d212A808a04CE611d88d60CD1b406b241F5ACfe",
@@ -19823,7 +19861,9 @@
         "longest_loss_streak": 9,
         "volume": 639.6534653465346,
         "volume_at": "2026-11-23T02:58:58Z",
-        "leaderboard": 639.6534653465346
+        "leaderboard": 639.6534653465346,
+        "points": 1111.999562424448,
+        "points_rank": 98
       },
       {
         "address": "0xbE9A2768FAF4c3bA8915079b94a5Fc8e657339aC",
@@ -19837,7 +19877,9 @@
         "longest_loss_streak": 3,
         "volume": 412.1090144409425,
         "volume_at": "2026-11-23T02:58:58Z",
-        "leaderboard": 412.1090144409425
+        "leaderboard": 412.1090144409425,
+        "points": 694.3374338601734,
+        "points_rank": 139
       },
       {
         "address": "0x8DAddB6353023057928F0Ccf4B4031207104B24d",
@@ -19851,7 +19893,9 @@
         "longest_loss_streak": 0,
         "volume": 29.436630111200977,
         "volume_at": "2026-11-23T02:58:58Z",
-        "leaderboard": 0.0
+        "leaderboard": 0.0,
+        "points": 32.963612344518545,
+        "points_rank": 413
       },
       {
         "address": "0x04969a07a3c2eC003a01d5e49207e05Ac9aa73eb",
@@ -19865,7 +19909,9 @@
         "longest_loss_streak": 7,
         "volume": 467.06322827677826,
         "volume_at": "2026-11-23T02:58:58Z",
-        "leaderboard": 467.06322827677826
+        "leaderboard": 467.06322827677826,
+        "points": 794.6893501639206,
+        "points_rank": 130
       },
       {
         "address": "0x8BB57db19b10c1562629d08a717367c6ee8e7EC3",
@@ -19879,7 +19925,9 @@
         "longest_loss_streak": 2,
         "volume": 63.7791428333462,
         "volume_at": "2026-11-23T02:58:58Z",
-        "leaderboard": 0.0
+        "leaderboard": 0.0,
+        "points": 93.59747503356564,
+        "points_rank": 297
       },
       {
         "address": "0xefAc6D451768239fD8fc2D3F1559cd8908D746bf",
@@ -19893,7 +19941,9 @@
         "longest_loss_streak": 7,
         "volume": 679.7524752475248,
         "volume_at": "2026-11-23T02:58:58Z",
-        "leaderboard": 679.7524752475248
+        "leaderboard": 679.7524752475248,
+        "points": 1199.3784801318816,
+        "points_rank": 96
       },
       {
         "address": "0x59851a7CfdeE2c9478C13488bF8Fe9Fdee1cBdA4",
@@ -19907,7 +19957,9 @@
         "longest_loss_streak": 5,
         "volume": 304.1772656797899,
         "volume_at": "2026-11-23T02:58:58Z",
-        "leaderboard": 304.1772656797899
+        "leaderboard": 304.1772656797899,
+        "points": 529.1222462467314,
+        "points_rank": 167
       },
       {
         "address": "0x3e15aeCD5DC386F4d2d71d5Bfa9e9Cf2623BFD96",
@@ -19921,7 +19973,9 @@
         "longest_loss_streak": 10,
         "volume": 2276.772277227723,
         "volume_at": "2026-11-23T02:58:58Z",
-        "leaderboard": 2276.772277227723
+        "leaderboard": 2276.772277227723,
+        "points": 6012.184858895242,
+        "points_rank": 40
       },
       {
         "address": "0x2fe540ea6A986c3BfD317a47866E62FB6DF8c3a0",
@@ -19935,7 +19989,9 @@
         "longest_loss_streak": 2,
         "volume": 41.211235057500176,
         "volume_at": "2026-11-23T02:58:58Z",
-        "leaderboard": 0.0
+        "leaderboard": 0.0,
+        "points": 59.45480173332189,
+        "points_rank": 346
       },
       {
         "address": "0x54734b16110b813aee211c8BE1DB89D28286a7Bb",
@@ -19949,7 +20005,9 @@
         "longest_loss_streak": 19,
         "volume": 1404.079207920792,
         "volume_at": "2026-11-23T02:58:58Z",
-        "leaderboard": 1404.079207920792
+        "leaderboard": 1404.079207920792,
+        "points": 3704.7064538462037,
+        "points_rank": 53
       },
       {
         "address": "0xF5FFc2d2aF889B585680b2780eEf3103c0d73A19",
@@ -19963,7 +20021,9 @@
         "longest_loss_streak": 2,
         "volume": 80.46027407202874,
         "volume_at": "2026-11-23T02:58:58Z",
-        "leaderboard": 0.0
+        "leaderboard": 0.0,
+        "points": 120.03907177475767,
+        "points_rank": 271
       },
       {
         "address": "0x88e5E119e9916B32e68A18fd9AB96274d71749C9",
@@ -19977,7 +20037,9 @@
         "longest_loss_streak": 8,
         "volume": 301.48514851485146,
         "volume_at": "2026-11-23T02:58:58Z",
-        "leaderboard": 301.48514851485146
+        "leaderboard": 301.48514851485146,
+        "points": 519.4394486224177,
+        "points_rank": 170
       },
       {
         "address": "0x8fFc52F13639772D92E572E87BB74EcFc32C5aa3",
@@ -19991,7 +20053,9 @@
         "longest_loss_streak": 11,
         "volume": 557.4554455445544,
         "volume_at": "2026-11-23T02:58:58Z",
-        "leaderboard": 557.4554455445544
+        "leaderboard": 557.4554455445544,
+        "points": 1496.102028557868,
+        "points_rank": 88
       },
       {
         "address": "0x30e05CE90164ba90268ACAa2898405035d14575c",
@@ -20005,7 +20069,9 @@
         "longest_loss_streak": 5,
         "volume": 394.05940594059405,
         "volume_at": "2026-11-23T02:58:58Z",
-        "leaderboard": 394.05940594059405
+        "leaderboard": 394.05940594059405,
+        "points": 1022.8023294646324,
+        "points_rank": 106
       },
       {
         "address": "0x81197e51B29b8A1489B78a6d5E8Be069B71F19B9",
@@ -20019,7 +20085,9 @@
         "longest_loss_streak": 2,
         "volume": 56.91101707504461,
         "volume_at": "2026-11-23T02:58:58Z",
-        "leaderboard": 0.0
+        "leaderboard": 0.0,
+        "points": 95.88608519654571,
+        "points_rank": 292
       },
       {
         "address": "0x67Df1BAF39C2DE61019C60d8E1952a039152DFea",
@@ -20033,7 +20101,9 @@
         "longest_loss_streak": 3,
         "volume": 181.52373226297127,
         "volume_at": "2026-11-23T02:58:58Z",
-        "leaderboard": 181.52373226297127
+        "leaderboard": 181.52373226297127,
+        "points": 308.61041197607153,
+        "points_rank": 193
       },
       {
         "address": "0x4971B2C0aBA5c6145cd7A1EcD9ae9DA601A330ae",
@@ -20047,7 +20117,9 @@
         "longest_loss_streak": 4,
         "volume": 303.1984283822026,
         "volume_at": "2026-11-23T02:58:58Z",
-        "leaderboard": 303.1984283822026
+        "leaderboard": 303.1984283822026,
+        "points": 524.701038363533,
+        "points_rank": 168
       },
       {
         "address": "0x7d702DDD720DA22262Ab4bBeB57a94ff2a32d1aC",
@@ -20061,7 +20133,9 @@
         "longest_loss_streak": 6,
         "volume": 63.77905963656033,
         "volume_at": "2026-11-23T02:58:58Z",
-        "leaderboard": 0.0
+        "leaderboard": 0.0,
+        "points": 110.22933181090634,
+        "points_rank": 277
       },
       {
         "address": "0xDE344858245098789B88647F99f4247925dA463D",
@@ -20075,7 +20149,9 @@
         "longest_loss_streak": 3,
         "volume": 111.86013641617917,
         "volume_at": "2026-11-23T02:58:58Z",
-        "leaderboard": 0.0
+        "leaderboard": 0.0,
+        "points": 170.31474119024,
+        "points_rank": 241
       },
       {
         "address": "0x0b39Af3eEb2649b38DfCE206645966d73FD596eD",
@@ -20089,7 +20165,9 @@
         "longest_loss_streak": 2,
         "volume": 27.476996194384853,
         "volume_at": "2026-11-23T02:58:58Z",
-        "leaderboard": 0.0
+        "leaderboard": 0.0,
+        "points": 41.85792367365698,
+        "points_rank": 384
       },
       {
         "address": "0x7D803B482b8f5007493deC92f36E4895a7bC9aDA",
@@ -20103,7 +20181,9 @@
         "longest_loss_streak": 2,
         "volume": 26.49332034239281,
         "volume_at": "2026-11-23T02:58:58Z",
-        "leaderboard": 0.0
+        "leaderboard": 0.0,
+        "points": 41.86507460909584,
+        "points_rank": 383
       },
       {
         "address": "0xC094B8b64B47d9Aa37aEFA971Bdf7D3f36DC181C",
@@ -20117,7 +20197,9 @@
         "longest_loss_streak": 2,
         "volume": 10.793679613639577,
         "volume_at": "2026-11-23T02:58:58Z",
-        "leaderboard": 0.0
+        "leaderboard": 0.0,
+        "points": 15.413579679411834,
+        "points_rank": 478
       },
       {
         "address": "0x1a955f36bcAD04145ED219324DB304501262F4a0",
@@ -20131,7 +20213,9 @@
         "longest_loss_streak": 4,
         "volume": 176.62011665043173,
         "volume_at": "2026-11-23T02:58:58Z",
-        "leaderboard": 176.62011665043173
+        "leaderboard": 176.62011665043173,
+        "points": 308.6646126353608,
+        "points_rank": 192
       },
       {
         "address": "0x01057e7c2d178763DF7c146c329E3f90562DA442",
@@ -20145,7 +20229,9 @@
         "longest_loss_streak": 10,
         "volume": 464.1233095992174,
         "volume_at": "2026-11-23T02:58:58Z",
-        "leaderboard": 464.1233095992174
+        "leaderboard": 464.1233095992174,
+        "points": 791.3995471982186,
+        "points_rank": 131
       },
       {
         "address": "0xA8A0fe1Ad55623659e755fce82D18182Ca7442a8",
@@ -20159,7 +20245,9 @@
         "longest_loss_streak": 1,
         "volume": 11.774730542922642,
         "volume_at": "2026-11-23T02:58:58Z",
-        "leaderboard": 0.0
+        "leaderboard": 0.0,
+        "points": 15.403189242564414,
+        "points_rank": 479
       },
       {
         "address": "0xBDf8d48825CDe97653350617F7C71D285414d75B",
@@ -20173,7 +20261,9 @@
         "longest_loss_streak": 2,
         "volume": 20.60586715254154,
         "volume_at": "2026-11-23T02:58:58Z",
-        "leaderboard": 0.0
+        "leaderboard": 0.0,
+        "points": 31.945451536647784,
+        "points_rank": 416
       },
       {
         "address": "0x17c1dea5FA8b081dE8800B7E8fE3212b21346EA1",
@@ -20187,7 +20277,9 @@
         "longest_loss_streak": 1,
         "volume": 6.868706641052144,
         "volume_at": "2026-11-23T02:58:58Z",
-        "leaderboard": 0.0
+        "leaderboard": 0.0,
+        "points": 8.800675352081093,
+        "points_rank": 514
       },
       {
         "address": "0xC9ae1998445c8c8999905dF4143cAca27Dd16B2d",
@@ -20201,7 +20293,9 @@
         "longest_loss_streak": 1,
         "volume": 14.718432804695693,
         "volume_at": "2026-11-23T02:58:58Z",
-        "leaderboard": 0.0
+        "leaderboard": 0.0,
+        "points": 22.026079031935634,
+        "points_rank": 449
       },
       {
         "address": "0x404E2c91Aa1A379FA97e078D97503fF2c1B40668",
@@ -20215,7 +20309,9 @@
         "longest_loss_streak": 1,
         "volume": 14.718291507238373,
         "volume_at": "2026-11-23T02:58:58Z",
-        "leaderboard": 0.0
+        "leaderboard": 0.0,
+        "points": 22.025850199233965,
+        "points_rank": 450
       },
       {
         "address": "0x2BfA2F57EDce9b6F7E277f806048AaFF898e2866",
@@ -20229,7 +20325,9 @@
         "longest_loss_streak": 7,
         "volume": 312.8712871287129,
         "volume_at": "2026-11-23T02:58:58Z",
-        "leaderboard": 312.8712871287129
+        "leaderboard": 312.8712871287129,
+        "points": 813.2525839157811,
+        "points_rank": 127
       },
       {
         "address": "0xC40fc9207c2C8F06902e40372E45f1f896412b52",
@@ -20243,7 +20341,9 @@
         "longest_loss_streak": 4,
         "volume": 51.02424054559271,
         "volume_at": "2026-11-23T02:58:58Z",
-        "leaderboard": 0.0
+        "leaderboard": 0.0,
+        "points": 88.18552055008965,
+        "points_rank": 311
       },
       {
         "address": "0x373F8F03Af1fDF40b3652e7592ac0D9C0553c4e7",
@@ -20257,7 +20357,9 @@
         "longest_loss_streak": 4,
         "volume": 39.24883491700113,
         "volume_at": "2026-11-23T02:58:58Z",
-        "leaderboard": 0.0
+        "leaderboard": 0.0,
+        "points": 66.12791771539885,
+        "points_rank": 335
       },
       {
         "address": "0x82AD6c6f8670746b22Abce5A1823B5373fDC5f0d",
@@ -20271,7 +20373,9 @@
         "longest_loss_streak": 2,
         "volume": 9.786784647061868,
         "volume_at": "2026-11-23T02:58:58Z",
-        "leaderboard": 0.0
+        "leaderboard": 0.0,
+        "points": 15.083683755706884,
+        "points_rank": 480
       },
       {
         "address": "0x3D8b6ac36eDf8FD85762576d342F362f8bEb71Ef",
@@ -20285,7 +20389,9 @@
         "longest_loss_streak": 7,
         "volume": 58.87351142067261,
         "volume_at": "2026-11-23T02:58:58Z",
-        "leaderboard": 0.0
+        "leaderboard": 0.0,
+        "points": 88.32659531819817,
+        "points_rank": 308
       },
       {
         "address": "0x9087662FBFf096ef1ceF607aeDc8aE18daE78368",
@@ -20299,7 +20405,9 @@
         "longest_loss_streak": 5,
         "volume": 13.73775867131136,
         "volume_at": "2026-11-23T02:58:58Z",
-        "leaderboard": 0.0
+        "leaderboard": 0.0,
+        "points": 23.146125601376422,
+        "points_rank": 446
       },
       {
         "address": "0x02a602243Ab2d8a69D83333Ea0e0498D099d9853",
@@ -20313,7 +20421,9 @@
         "longest_loss_streak": 1,
         "volume": 19.6244174566166,
         "volume_at": "2026-11-23T02:58:58Z",
-        "leaderboard": 0.0
+        "leaderboard": 0.0,
+        "points": 33.06395885417759,
+        "points_rank": 412
       },
       {
         "address": "0xAcC13d8C3209A33535948e3BA416f9173215F8c4",
@@ -20327,7 +20437,9 @@
         "longest_loss_streak": 2,
         "volume": 15.699813420216923,
         "volume_at": "2026-11-23T02:58:58Z",
-        "leaderboard": 0.0
+        "leaderboard": 0.0,
+        "points": 25.342913067600527,
+        "points_rank": 433
       },
       {
         "address": "0xDEC3307E4B71b19C77E8C944401aD683692Ba369",
@@ -20341,7 +20453,9 @@
         "longest_loss_streak": 0,
         "volume": 1.9625728353539238,
         "volume_at": "2026-11-23T02:58:58Z",
-        "leaderboard": 0.0
+        "leaderboard": 0.0,
+        "points": 2.1977206595354386,
+        "points_rank": 566
       },
       {
         "address": "0x578259Ec6e68342E66e179f517D18C3FE1E280ac",
@@ -20355,7 +20469,9 @@
         "longest_loss_streak": 3,
         "volume": 17.662307768356875,
         "volume_at": "2026-11-23T02:58:58Z",
-        "leaderboard": 0.0
+        "leaderboard": 0.0,
+        "points": 29.75814928366556,
+        "points_rank": 424
       },
       {
         "address": "0xb4d85050438C5fdA675ef466A2545569Ebb896e8",
@@ -20369,7 +20485,9 @@
         "longest_loss_streak": 6,
         "volume": 42.19292966797112,
         "volume_at": "2026-11-23T02:58:58Z",
-        "leaderboard": 0.0
+        "leaderboard": 0.0,
+        "points": 72.75151179661059,
+        "points_rank": 328
       },
       {
         "address": "0x954F2977d584F95Da8512d19DEE90773985d2c7b",
@@ -20383,7 +20501,9 @@
         "longest_loss_streak": 3,
         "volume": 31.399736733334684,
         "volume_at": "2026-11-23T02:58:58Z",
-        "leaderboard": 0.0
+        "leaderboard": 0.0,
+        "points": 55.121341425317226,
+        "points_rank": 354
       },
       {
         "address": "0x3eA085218567Ac12bc85b4188d4d2e67d0F2C7f6",
@@ -20397,7 +20517,9 @@
         "longest_loss_streak": 8,
         "volume": 98.12231493876902,
         "volume_at": "2026-11-23T02:58:58Z",
-        "leaderboard": 0.0
+        "leaderboard": 0.0,
+        "points": 164.2110709746349,
+        "points_rank": 245
       },
       {
         "address": "0xA5c467ba8dCA7A8bF28EC666ad7e01e31c3d4C00",
@@ -20411,7 +20533,9 @@
         "longest_loss_streak": 0,
         "volume": 1.9624472407400142,
         "volume_at": "2026-11-23T02:58:58Z",
-        "leaderboard": 0.0
+        "leaderboard": 0.0,
+        "points": 2.1975800166646398,
+        "points_rank": 568
       },
       {
         "address": "0xaeCe390Ed22e063b33660cD3Bd526C233dC0812C",
@@ -20425,7 +20549,9 @@
         "longest_loss_streak": 4,
         "volume": 36.305815590635795,
         "volume_at": "2026-11-23T02:58:58Z",
-        "leaderboard": 0.0
+        "leaderboard": 0.0,
+        "points": 60.61522104562641,
+        "points_rank": 342
       },
       {
         "address": "0x384e29b065D267E88C7FA9efeCF231D000C397F7",
@@ -20439,7 +20565,9 @@
         "longest_loss_streak": 3,
         "volume": 31.39957974270494,
         "volume_at": "2026-11-23T02:58:58Z",
-        "leaderboard": 0.0
+        "leaderboard": 0.0,
+        "points": 52.90332388393586,
+        "points_rank": 361
       },
       {
         "address": "0x229C2F3998d05837a88D466caeE4d673a4445F2f",
@@ -20453,7 +20581,9 @@
         "longest_loss_streak": 1,
         "volume": 6.868643840228533,
         "volume_at": "2026-11-23T02:58:58Z",
-        "leaderboard": 0.0
+        "leaderboard": 0.0,
+        "points": 8.800463813097988,
+        "points_rank": 515
       },
       {
         "address": "0x7Ba1Dd46BD4919Ce2C4ABd73b0F12615ED88147C",
@@ -20467,7 +20597,9 @@
         "longest_loss_streak": 6,
         "volume": 52.00547985569397,
         "volume_at": "2026-11-23T02:58:58Z",
-        "leaderboard": 0.0
+        "leaderboard": 0.0,
+        "points": 91.50189626104118,
+        "points_rank": 300
       },
       {
         "address": "0x2aaD8E468D2AAe5368902E9719a61742d9580703",
@@ -20481,7 +20613,9 @@
         "longest_loss_streak": 0,
         "volume": 1.9625885346806042,
         "volume_at": "2026-11-23T02:58:58Z",
-        "leaderboard": 0.0
+        "leaderboard": 0.0,
+        "points": 2.197738239894223,
+        "points_rank": 565
       },
       {
         "address": "0x398E9fba870113564E2c40aA202699a5355e0DC3",
@@ -20495,7 +20629,9 @@
         "longest_loss_streak": 2,
         "volume": 20.605696030030845,
         "volume_at": "2026-11-23T02:58:58Z",
-        "leaderboard": 0.0
+        "leaderboard": 0.0,
+        "points": 35.27170038520827,
+        "points_rank": 403
       },
       {
         "address": "0x78BbAc91933F6f9341fB34a4B9e84623E41AF745",
@@ -20509,7 +20645,9 @@
         "longest_loss_streak": 1,
         "volume": 2.9436708611100153,
         "volume_at": "2026-11-23T02:58:58Z",
-        "leaderboard": 0.0
+        "leaderboard": 0.0,
+        "points": 4.405198225465694,
+        "points_rank": 536
       },
       {
         "address": "0x0671EE50b94998c8399229c7Ec35a5A3Afbb78B3",
@@ -20523,7 +20661,9 @@
         "longest_loss_streak": 1,
         "volume": 2.9436708611100153,
         "volume_at": "2026-11-23T02:58:58Z",
-        "leaderboard": 0.0
+        "leaderboard": 0.0,
+        "points": 4.405198225465694,
+        "points_rank": 536
       },
       {
         "address": "0x206009F78F70cD81509f5F49219F79C397485394",
@@ -20537,7 +20677,9 @@
         "longest_loss_streak": 6,
         "volume": 755.5373914579195,
         "volume_at": "2026-11-23T02:58:58Z",
-        "leaderboard": 755.5373914579195
+        "leaderboard": 755.5373914579195,
+        "points": 1322.855363699822,
+        "points_rank": 91
       },
       {
         "address": "0x73E6E70F9de3dae281B563491E8501E2EC7BAAf7",
@@ -20551,7 +20693,9 @@
         "longest_loss_streak": 2,
         "volume": 8.833461739842491,
         "volume_at": "2026-11-23T02:58:58Z",
-        "leaderboard": 0.0
+        "leaderboard": 0.0,
+        "points": 15.436858627699152,
+        "points_rank": 476
       },
       {
         "address": "0x422eCF7b9cFA8aD66421De2186de4C91A96fA745",
@@ -20565,7 +20709,9 @@
         "longest_loss_streak": 1,
         "volume": 24.530499451723266,
         "volume_at": "2026-11-23T02:58:58Z",
-        "leaderboard": 0.0
+        "leaderboard": 0.0,
+        "points": 42.99321833451446,
+        "points_rank": 379
       },
       {
         "address": "0x8E9895aE70D2E89ea7c32dd66004ABA73309Da10",
@@ -20579,7 +20725,9 @@
         "longest_loss_streak": 5,
         "volume": 9.812236203700088,
         "volume_at": "2026-11-23T02:58:58Z",
-        "leaderboard": 0.0
+        "leaderboard": 0.0,
+        "points": 16.532041085666922,
+        "points_rank": 470
       },
       {
         "address": "0x762B11769D9d39709BFCaCb2bA7baF0bd4F674D2",
@@ -20593,7 +20741,9 @@
         "longest_loss_streak": 1,
         "volume": 4.9061181066227135,
         "volume_at": "2026-11-23T02:58:58Z",
-        "leaderboard": 0.0
+        "leaderboard": 0.0,
+        "points": 6.602778252840901,
+        "points_rank": 522
       },
       {
         "address": "0xFbB6b6E4014C5Dd4dECC8dc195f437715035B89C",
@@ -20607,7 +20757,9 @@
         "longest_loss_streak": 4,
         "volume": 8.382178217821782,
         "volume_at": "2026-11-23T02:58:58Z",
-        "leaderboard": 0.0
+        "leaderboard": 0.0,
+        "points": 14.930274348627007,
+        "points_rank": 481
       },
       {
         "address": "0xD561f5709aa3807476522906ce9D58A7eaCb9FF7",
@@ -20621,7 +20773,9 @@
         "longest_loss_streak": 2,
         "volume": 24.530669007139757,
         "volume_at": "2026-11-23T02:58:58Z",
-        "leaderboard": 0.0
+        "leaderboard": 0.0,
+        "points": 41.88453411206829,
+        "points_rank": 382
       },
       {
         "address": "0x64B39Fe565c7b9932DfE568d4cfd98D26122B75E",
@@ -20635,7 +20789,9 @@
         "longest_loss_streak": 1,
         "volume": 8.831012583330047,
         "volume_at": "2026-11-23T02:58:58Z",
-        "leaderboard": 0.0
+        "leaderboard": 0.0,
+        "points": 15.43325107733456,
+        "points_rank": 477
       },
       {
         "address": "0x5216cBAC292dD2370fdfB8312EcB079B2b7272Df",
@@ -20649,7 +20805,9 @@
         "longest_loss_streak": 7,
         "volume": 90.27473960876092,
         "volume_at": "2026-11-23T02:58:58Z",
-        "leaderboard": 0.0
+        "leaderboard": 0.0,
+        "points": 159.86073135932335,
+        "points_rank": 248
       },
       {
         "address": "0x42cf576Fb7C0419F2A22Ec4a87Ec686B55E8a845",
@@ -20663,7 +20821,9 @@
         "longest_loss_streak": 1,
         "volume": 5.887483016160697,
         "volume_at": "2026-11-23T02:58:58Z",
-        "leaderboard": 0.0
+        "leaderboard": 0.0,
+        "points": 9.919541737081273,
+        "points_rank": 504
       },
       {
         "address": "0xd64DcFD3dc58D91389D9F2Bea20cbF3cDcE86A4c",
@@ -20676,7 +20836,9 @@
         "best_streak": 1,
         "longest_loss_streak": 0,
         "volume": 0.9813649165713384,
-        "volume_at": "2026-11-26T08:52:51Z"
+        "volume_at": "2026-11-26T08:52:51Z",
+        "points": 1.0989482340935175,
+        "points_rank": 573
       },
       {
         "address": "0x12E597bbEb2173A0eced969Aec6D998C8A781386",
@@ -20689,7 +20851,9 @@
         "best_streak": 1,
         "longest_loss_streak": 0,
         "volume": 0.9812236251426004,
-        "volume_at": "2026-11-26T08:52:50Z"
+        "volume_at": "2026-11-26T08:52:50Z",
+        "points": 1.0987900136767468,
+        "points_rank": 574
       },
       {
         "address": "0xd3cb819c531464ce8887aB63e94da45726F0345a",
@@ -20703,7 +20867,9 @@
         "longest_loss_streak": 3,
         "volume": 7.849757563553012,
         "volume_at": "2026-11-23T02:58:58Z",
-        "leaderboard": 0.0
+        "leaderboard": 0.0,
+        "points": 13.225580055306045,
+        "points_rank": 488
       },
       {
         "address": "0x32136E30A569874c5461EdCfE02cb89B54e3aB79",
@@ -20717,7 +20883,9 @@
         "longest_loss_streak": 1,
         "volume": 9.841584158415841,
         "volume_at": "2026-11-23T02:58:58Z",
-        "leaderboard": 0.0
+        "leaderboard": 0.0,
+        "points": 71.42182352687155,
+        "points_rank": 329
       },
       {
         "address": "0x60d93c9435E5816eD1c9840B0dad17BaBaD64c2e",
@@ -20731,7 +20899,9 @@
         "longest_loss_streak": 5,
         "volume": 32.380724857900724,
         "volume_at": "2026-11-23T02:58:58Z",
-        "leaderboard": 0.0
+        "leaderboard": 0.0,
+        "points": 58.437144611635695,
+        "points_rank": 347
       },
       {
         "address": "0x51D0923f6fdb795bA61A27c2ba44e21F95cCd652",
@@ -20745,7 +20915,9 @@
         "longest_loss_streak": 1,
         "volume": 1.9625885392020626,
         "volume_at": "2026-11-23T02:58:58Z",
-        "leaderboard": 0.0
+        "leaderboard": 0.0,
+        "points": 3.306725310419418,
+        "points_rank": 543
       },
       {
         "address": "0x04F40360Eb30159c408142F8bF587d127b805E47",
@@ -20759,7 +20931,9 @@
         "longest_loss_streak": 1,
         "volume": 1.4762376237623762,
         "volume_at": "2026-11-23T02:58:58Z",
-        "leaderboard": 11909.953053085104
+        "leaderboard": 11909.953053085104,
+        "points": 20006.267344762946,
+        "points_rank": 15
       },
       {
         "address": "0x7CbC772b581b5B234F6aC48854C1E6495efA4318",
@@ -20773,7 +20947,9 @@
         "longest_loss_streak": 1,
         "volume": 3.925318369079187,
         "volume_at": "2026-11-23T02:58:58Z",
-        "leaderboard": 0.0
+        "leaderboard": 0.0,
+        "points": 6.613361721325132,
+        "points_rank": 521
       },
       {
         "address": "0x784e105960E35115F45eF2f316fca4e0D2114445",
@@ -20787,7 +20963,9 @@
         "longest_loss_streak": 1,
         "volume": 8.83374430988896,
         "volume_at": "2026-11-23T02:58:58Z",
-        "leaderboard": 0.0
+        "leaderboard": 0.0,
+        "points": 15.438904897394274,
+        "points_rank": 475
       },
       {
         "address": "0xD41f2a0724992F7CE5A6f634856ed904C62848a9",
@@ -20801,7 +20979,9 @@
         "longest_loss_streak": 2,
         "volume": 1.9683168316831683,
         "volume_at": "2026-11-23T02:58:58Z",
-        "leaderboard": 10536.932727013425
+        "leaderboard": 10536.932727013425,
+        "points": 17700.803509749563,
+        "points_rank": 17
       },
       {
         "address": "0x51ae7B7704e1a4f85CEA4539A6bC6c997f41fE91",
@@ -20815,7 +20995,9 @@
         "longest_loss_streak": 1,
         "volume": 1.9624472407400102,
         "volume_at": "2026-11-23T02:58:58Z",
-        "leaderboard": 203.34397483994357
+        "leaderboard": 203.34397483994357,
+        "points": 228.81668517649135,
+        "points_rank": 211
       },
       {
         "address": "0x2d98c0335BFdcf81a407e675014E08Bbb9fFA1C9",
@@ -20829,7 +21011,9 @@
         "longest_loss_streak": 1,
         "volume": 1.9624472407400102,
         "volume_at": "2026-11-23T02:58:58Z",
-        "leaderboard": 0.0
+        "leaderboard": 0.0,
+        "points": 3.306408217133376,
+        "points_rank": 544
       },
       {
         "address": "0xf6066FE683630E5605b843c23d5511636631D10B",
@@ -20843,7 +21027,9 @@
         "longest_loss_streak": 0,
         "volume": 1.9629590060671986,
         "volume_at": "2026-11-23T02:58:58Z",
-        "leaderboard": 0.0
+        "leaderboard": 0.0,
+        "points": 2.1981530997177257,
+        "points_rank": 564
       },
       {
         "address": "0x9e6b9Cc64ec96E68fB50A27d48A5B94E42947B30",
@@ -20857,7 +21043,9 @@
         "longest_loss_streak": 0,
         "volume": 1.962510040056487,
         "volume_at": "2026-11-23T02:58:58Z",
-        "leaderboard": 0.0
+        "leaderboard": 0.0,
+        "points": 2.1976503403503296,
+        "points_rank": 567
       },
       {
         "address": "0x4d42c8bEc556377D2839dc0b67e0dE7D61c010eb",
@@ -20871,7 +21059,9 @@
         "longest_loss_streak": 5,
         "volume": 10.331683168316832,
         "volume_at": "2026-11-23T02:58:58Z",
-        "leaderboard": 0.0
+        "leaderboard": 0.0,
+        "points": 20.417121935368947,
+        "points_rank": 455
       },
       {
         "address": "0x6E614f64E6340CAF04Ce7bD89ABB477784B60f54",
@@ -20885,7 +21075,9 @@
         "longest_loss_streak": 4,
         "volume": 15.699593627758714,
         "volume_at": "2026-11-23T02:58:58Z",
-        "leaderboard": 0.0
+        "leaderboard": 0.0,
+        "points": 27.560182127371103,
+        "points_rank": 429
       },
       {
         "address": "0xa55D50486c8948d37B0Dadc868a99fb64ca17cc2",
@@ -20899,7 +21091,9 @@
         "longest_loss_streak": 3,
         "volume": 13.73771156303229,
         "volume_at": "2026-11-23T02:58:58Z",
-        "leaderboard": 0.0
+        "leaderboard": 0.0,
+        "points": 24.254953996608112,
+        "points_rank": 440
       },
       {
         "address": "0xfaAf2BDef1e31aAa395341f15Abd785785cCB726",
@@ -20913,7 +21107,9 @@
         "longest_loss_streak": 1,
         "volume": 1.9625885392020828,
         "volume_at": "2026-11-23T02:58:58Z",
-        "leaderboard": 0.0
+        "leaderboard": 0.0,
+        "points": 3.306725310419463,
+        "points_rank": 542
       },
       {
         "address": "0xabCD5d340cb2e7Fa1AdCcAec2FF0fe334aa06961",
@@ -20927,7 +21123,9 @@
         "longest_loss_streak": 1,
         "volume": 2.5655060996865973,
         "volume_at": "2026-11-23T02:58:58Z",
-        "leaderboard": 0.0
+        "leaderboard": 0.0,
+        "points": 4.649256723131673,
+        "points_rank": 529
       },
       {
         "address": "0xda7a7D28a8153A9AA6251621bf57920c0773Fa2a",
@@ -20941,7 +21139,9 @@
         "longest_loss_streak": 1,
         "volume": 1.4762376237623762,
         "volume_at": "2026-11-23T02:58:58Z",
-        "leaderboard": 4408.702820762892
+        "leaderboard": 4408.702820762892,
+        "points": 7405.714876254983,
+        "points_rank": 37
       },
       {
         "address": "0xA39bE0916A7e3143eb1eb370d7C711aB694CdBd5",
@@ -20955,7 +21155,9 @@
         "longest_loss_streak": 2,
         "volume": 4.906628383993763,
         "volume_at": "2026-11-23T02:58:58Z",
-        "leaderboard": 0.0
+        "leaderboard": 0.0,
+        "points": 8.821006074407885,
+        "points_rank": 512
       },
       {
         "address": "0x48faF6176721C8F878A6099c1f12a02772161c41",
@@ -20969,7 +21171,9 @@
         "longest_loss_streak": 1,
         "volume": 2.9436708611100153,
         "volume_at": "2026-11-23T02:58:58Z",
-        "leaderboard": 0.0
+        "leaderboard": 0.0,
+        "points": 5.514026425934435,
+        "points_rank": 527
       },
       {
         "address": "0x59F6f9bfe91E8d087221293FF897Aabd8F6624c6",
@@ -20982,7 +21186,9 @@
         "best_streak": 0,
         "longest_loss_streak": 1,
         "volume": 0.4900990099009901,
-        "volume_at": "2026-11-26T08:52:50Z"
+        "volume_at": "2026-11-26T08:52:50Z",
+        "points": 1.6547769210018615,
+        "points_rank": 570
       },
       {
         "address": "0x43558515A2Aa112517561E3cA62fE5E742B740ab",
@@ -20995,7 +21201,9 @@
         "best_streak": 0,
         "longest_loss_streak": 1,
         "volume": 0.49207920792079207,
-        "volume_at": "2026-11-26T08:52:50Z"
+        "volume_at": "2026-11-26T08:52:50Z",
+        "points": 1.1054157311650654,
+        "points_rank": 571
       },
       {
         "address": "0x3037F49fF5AC84eb966b73bfc9765BeD8743FE5E",
@@ -21009,7 +21217,9 @@
         "longest_loss_streak": 4,
         "volume": 13.737271979120665,
         "volume_at": "2026-11-23T02:58:58Z",
-        "leaderboard": 0.0
+        "leaderboard": 0.0,
+        "points": 24.253843943631963,
+        "points_rank": 441
       },
       {
         "address": "0xD46aF81a5eB6d8Ba82CF75A311fa78F473f0A861",
@@ -21023,7 +21233,9 @@
         "longest_loss_streak": 2,
         "volume": 2.9436708611100153,
         "volume_at": "2026-11-23T02:58:58Z",
-        "leaderboard": 0.0
+        "leaderboard": 0.0,
+        "points": 5.514026425934435,
+        "points_rank": 527
       },
       {
         "address": "0x9aaEf91578844d1AE19Ef8625e5A7AbB291B7E36",
@@ -21037,7 +21249,9 @@
         "longest_loss_streak": 6,
         "volume": 48.08100927713594,
         "volume_at": "2026-11-23T02:58:58Z",
-        "leaderboard": 0.0
+        "leaderboard": 0.0,
+        "points": 82.67228646484187,
+        "points_rank": 321
       },
       {
         "address": "0x92a40Cf5aF69bf8c9d448B695578d6C4379792f2",
@@ -21051,7 +21265,9 @@
         "longest_loss_streak": 11,
         "volume": 1723.9108910891089,
         "volume_at": "2026-11-23T02:58:58Z",
-        "leaderboard": 1723.9108910891089
+        "leaderboard": 1723.9108910891089,
+        "points": 4582.786411424638,
+        "points_rank": 47
       },
       {
         "address": "0x0f0Dd16A2E806ec981a511De91037084C00f2769",
@@ -21065,7 +21281,9 @@
         "longest_loss_streak": 1,
         "volume": 4.906118101850102,
         "volume_at": "2026-11-23T02:58:58Z",
-        "leaderboard": 0.0
+        "leaderboard": 0.0,
+        "points": 7.711606442599156,
+        "points_rank": 517
       },
       {
         "address": "0xd7cE2F69517a6FE82645400F2783707C3F7b0AD8",
@@ -21079,7 +21297,9 @@
         "longest_loss_streak": 1,
         "volume": 2.9437336599241055,
         "volume_at": "2026-11-23T02:58:58Z",
-        "leaderboard": 0.0
+        "leaderboard": 0.0,
+        "points": 4.405303851920646,
+        "points_rank": 535
       },
       {
         "address": "0x772fC4406f33dD98E4460FcD88FfAF935A2961A7",
@@ -21093,7 +21313,9 @@
         "longest_loss_streak": 1,
         "volume": 5.498784554071079,
         "volume_at": "2026-11-23T02:58:58Z",
-        "leaderboard": 0.0
+        "leaderboard": 0.0,
+        "points": 9.997950947068553,
+        "points_rank": 499
       },
       {
         "address": "0x271aD671bF9C5FC1d1C42bbAAdF2e0C65B7327a7",
@@ -21107,7 +21329,9 @@
         "longest_loss_streak": 4,
         "volume": 5.3881188118811885,
         "volume_at": "2026-11-23T02:58:58Z",
-        "leaderboard": 0.0
+        "leaderboard": 0.0,
+        "points": 14.804934463395606,
+        "points_rank": 482
       },
       {
         "address": "0x444bd5CFA03a28dAa8cd315B62ED0233DB2E8f56",
@@ -21120,7 +21344,9 @@
         "best_streak": 0,
         "longest_loss_streak": 1,
         "volume": 0.9801980198019802,
-        "volume_at": "2026-11-26T08:52:55Z"
+        "volume_at": "2026-11-26T08:52:55Z",
+        "points": 2.206369228002482,
+        "points_rank": 561
       },
       {
         "address": "0x2FF6ce6c9d37aaB28fc2d6624776a8cDa249fF07",
@@ -21133,7 +21359,9 @@
         "best_streak": 0,
         "longest_loss_streak": 1,
         "volume": 0.9841584158415841,
-        "volume_at": "2026-11-26T08:52:55Z"
+        "volume_at": "2026-11-26T08:52:55Z",
+        "points": 2.210831462330131,
+        "points_rank": 547
       },
       {
         "address": "0x019646Cc18D2CAb755184F2C9Aa8e12840A2D825",
@@ -21146,7 +21374,9 @@
         "best_streak": 0,
         "longest_loss_streak": 1,
         "volume": 0.9812236203700051,
-        "volume_at": "2026-11-26T08:52:55Z"
+        "volume_at": "2026-11-26T08:52:55Z",
+        "points": 2.2076182088010583,
+        "points_rank": 556
       },
       {
         "address": "0x53c89Bb9E82f412126f43d7013e484b86A2B2430",
@@ -21159,7 +21389,9 @@
         "best_streak": 0,
         "longest_loss_streak": 1,
         "volume": 0.9812236203700051,
-        "volume_at": "2026-11-26T08:52:55Z"
+        "volume_at": "2026-11-26T08:52:55Z",
+        "points": 2.2076182088010583,
+        "points_rank": 556
       },
       {
         "address": "0x67dC208f7dABBCa41E504988928933576D0851a2",
@@ -21172,7 +21404,9 @@
         "best_streak": 0,
         "longest_loss_streak": 1,
         "volume": 0.9812236203700051,
-        "volume_at": "2026-11-26T08:53:06Z"
+        "volume_at": "2026-11-26T08:53:06Z",
+        "points": 2.2076182088010583,
+        "points_rank": 556
       },
       {
         "address": "0xD5F877096D4f6f553ac24fC67612f1d6fa892e3F",
@@ -21185,7 +21419,9 @@
         "best_streak": 0,
         "longest_loss_streak": 1,
         "volume": 0.9812236203700051,
-        "volume_at": "2026-11-26T08:53:06Z"
+        "volume_at": "2026-11-26T08:53:06Z",
+        "points": 2.2076182088010583,
+        "points_rank": 556
       },
       {
         "address": "0xD72D6C609c4cd21c43f68d8EFdfC64EA508fFA60",
@@ -21198,7 +21434,9 @@
         "best_streak": 0,
         "longest_loss_streak": 1,
         "volume": 0.9812236203700051,
-        "volume_at": "2026-11-26T08:53:06Z"
+        "volume_at": "2026-11-26T08:53:06Z",
+        "points": 2.2076182088010583,
+        "points_rank": 556
       },
       {
         "address": "0x15bEbCa36029eb609a9467D5088b9F2a9D8ea31D",
@@ -21211,7 +21449,9 @@
         "best_streak": 0,
         "longest_loss_streak": 1,
         "volume": 0.9812236203700212,
-        "volume_at": "2026-11-26T08:53:06Z"
+        "volume_at": "2026-11-26T08:53:06Z",
+        "points": 2.2076182088010943,
+        "points_rank": 555
       },
       {
         "address": "0xD07bf07ef14302E255d334144CbDb85CbaD7f75A",
@@ -21224,7 +21464,9 @@
         "best_streak": 0,
         "longest_loss_streak": 1,
         "volume": 0.9812236226307082,
-        "volume_at": "2026-11-26T09:01:09Z"
+        "volume_at": "2026-11-26T09:01:09Z",
+        "points": 2.207618213874429,
+        "points_rank": 554
       },
       {
         "address": "0x20E6C8A2B4dAB3bCB8138401FF658EE8c13373BD",
@@ -21237,7 +21479,9 @@
         "best_streak": 0,
         "longest_loss_streak": 1,
         "volume": 0.9812267602856659,
-        "volume_at": "2026-11-26T09:01:09Z"
+        "volume_at": "2026-11-26T09:01:09Z",
+        "points": 2.2076252552624385,
+        "points_rank": 553
       },
       {
         "address": "0x478D1306dFCD508A3AE9Be467aa63DDf46FB719A",
@@ -21250,7 +21494,9 @@
         "best_streak": 0,
         "longest_loss_streak": 1,
         "volume": 0.981239319947931,
-        "volume_at": "2026-11-26T09:01:09Z"
+        "volume_at": "2026-11-26T09:01:09Z",
+        "points": 2.2076534411071114,
+        "points_rank": 552
       },
       {
         "address": "0xaDa115D93B8212413B844ab150d4D175cb89cfE0",
@@ -21263,7 +21509,9 @@
         "best_streak": 0,
         "longest_loss_streak": 1,
         "volume": 0.9812864179281612,
-        "volume_at": "2026-11-26T09:01:09Z"
+        "volume_at": "2026-11-26T09:01:09Z",
+        "points": 2.207759136334191,
+        "points_rank": 551
       },
       {
         "address": "0xfD833D7E6Eda281eb5Af05D02089F3A53c291109",
@@ -21276,7 +21524,9 @@
         "best_streak": 0,
         "longest_loss_streak": 1,
         "volume": 0.9812864186817088,
-        "volume_at": "2026-11-26T09:01:15Z"
+        "volume_at": "2026-11-26T09:01:15Z",
+        "points": 2.2077591380252692,
+        "points_rank": 550
       },
       {
         "address": "0x13C6a5795A7D0AdC95339e6bcEb6869b61b37a79",
@@ -21289,7 +21539,9 @@
         "best_streak": 0,
         "longest_loss_streak": 1,
         "volume": 0.9815219075779259,
-        "volume_at": "2026-11-26T09:01:15Z"
+        "volume_at": "2026-11-26T09:01:15Z",
+        "points": 2.20828761190544,
+        "points_rank": 549
       },
       {
         "address": "0x080B6cB3A4a62975BD68C4521B9cdC388cae5f10",
@@ -21302,7 +21554,9 @@
         "best_streak": 0,
         "longest_loss_streak": 1,
         "volume": 0.9819566816991053,
-        "volume_at": "2026-11-26T09:01:15Z"
+        "volume_at": "2026-11-26T09:01:15Z",
+        "points": 2.209263312970367,
+        "points_rank": 548
       },
       {
         "address": "0x65842c91E3892243B303E04D8307e9A69442E47A",
@@ -21316,7 +21570,9 @@
         "longest_loss_streak": 4,
         "volume": 12.794059405940594,
         "volume_at": "2026-11-23T02:58:58Z",
-        "leaderboard": 0.0
+        "leaderboard": 0.0,
+        "points": 16.977734346124294,
+        "points_rank": 465
       },
       {
         "address": "0x31c51C9563A2870D40a7FAF98f9491fC906468f5",
@@ -21330,7 +21586,9 @@
         "longest_loss_streak": 3,
         "volume": 3.9603960396039604,
         "volume_at": "2026-11-23T02:58:58Z",
-        "leaderboard": 0.0
+        "leaderboard": 0.0,
+        "points": 183.6370031318142,
+        "points_rank": 230
       },
       {
         "address": "0x82799a55888702D5eC46514f354b92CF688fB082",
@@ -21344,7 +21602,9 @@
         "longest_loss_streak": 7,
         "volume": 292.4071822026394,
         "volume_at": "2026-11-23T02:58:58Z",
-        "leaderboard": 292.4071822026394
+        "leaderboard": 292.4071822026394,
+        "points": 508.1836590115808,
+        "points_rank": 171
       },
       {
         "address": "0xa0Eb7c2Cf8dD18d692b5c965A8F965Cb0A50dfD1",
@@ -21358,7 +21618,9 @@
         "longest_loss_streak": 7,
         "volume": 121.68648645779271,
         "volume_at": "2026-11-23T02:58:58Z",
-        "leaderboard": 0.0
+        "leaderboard": 0.0,
+        "points": 215.00529208952167,
+        "points_rank": 218
       },
       {
         "address": "0x900E0834aA2CE8A62C51C01D9900a923Eb944581",
@@ -21372,7 +21634,9 @@
         "longest_loss_streak": 2,
         "volume": 5.887671415617194,
         "volume_at": "2026-11-23T02:58:58Z",
-        "leaderboard": 0.0
+        "leaderboard": 0.0,
+        "points": 11.028651523171737,
+        "points_rank": 496
       },
       {
         "address": "0x28A2DC2d2088bd3e501284dd1Fc76c125bF76980",
@@ -21386,7 +21650,9 @@
         "longest_loss_streak": 4,
         "volume": 6.395049504950495,
         "volume_at": "2026-11-23T02:58:58Z",
-        "leaderboard": 0.0
+        "leaderboard": 0.0,
+        "points": 12.150663342428205,
+        "points_rank": 489
       },
       {
         "address": "0xC9Ad939aAAF30e6eaA4deB3e1a465e1e3d4c0465",
@@ -21400,7 +21666,9 @@
         "longest_loss_streak": 2,
         "volume": 1.4762376237623762,
         "volume_at": "2026-11-23T02:58:58Z",
-        "leaderboard": 0.0
+        "leaderboard": 0.0,
+        "points": 3.3162471934951965,
+        "points_rank": 541
       },
       {
         "address": "0xA5217A02763e823249924Ce92677468a4E4BC754",
@@ -21414,7 +21682,9 @@
         "longest_loss_streak": 13,
         "volume": 51.02623131512362,
         "volume_at": "2026-11-23T02:58:58Z",
-        "leaderboard": 0.0
+        "leaderboard": 0.0,
+        "points": 90.40690316376514,
+        "points_rank": 302
       },
       {
         "address": "0xDdd3Db1747fc7eddc7570a026c0B04D2995aD907",
@@ -21428,7 +21698,9 @@
         "longest_loss_streak": 1,
         "volume": 24.53115569284957,
         "volume_at": "2026-11-23T02:58:58Z",
-        "leaderboard": 0.0
+        "leaderboard": 0.0,
+        "points": 44.10344156435388,
+        "points_rank": 378
       },
       {
         "address": "0xEb7EbCb2D1914FEd695c7442c5f4179E63d3eae0",
@@ -21442,7 +21714,9 @@
         "longest_loss_streak": 7,
         "volume": 31.40080431606317,
         "volume_at": "2026-11-23T02:58:58Z",
-        "leaderboard": 0.0
+        "leaderboard": 0.0,
+        "points": 54.782315999846624,
+        "points_rank": 355
       },
       {
         "address": "0x1B956808118aCfE502244AA33182dDAf3EE17635",
@@ -21456,7 +21730,9 @@
         "longest_loss_streak": 8,
         "volume": 51.02957845905718,
         "volume_at": "2026-11-23T02:58:58Z",
-        "leaderboard": 0.0
+        "leaderboard": 0.0,
+        "points": 91.52041861536435,
+        "points_rank": 299
       },
       {
         "address": "0xa85096e8D5e568a1B82E727bF234217a25fd55C3",
@@ -21470,7 +21746,9 @@
         "longest_loss_streak": 2,
         "volume": 35.32921555775792,
         "volume_at": "2026-11-23T02:58:58Z",
-        "leaderboard": 0.0
+        "leaderboard": 0.0,
+        "points": 47.337160524063584,
+        "points_rank": 370
       },
       {
         "address": "0x0EB13BBd021847EA1175E7Fa85DaDd1E25451eb3",
@@ -21484,7 +21762,9 @@
         "longest_loss_streak": 3,
         "volume": 2.9524752475247524,
         "volume_at": "2026-11-23T02:58:58Z",
-        "leaderboard": 0.0
+        "leaderboard": 0.0,
+        "points": 6.078116875601937,
+        "points_rank": 524
       },
       {
         "address": "0x79D104170dcdAB2b6d0d2B1e5ac955baea86bF81",
@@ -21498,7 +21778,9 @@
         "longest_loss_streak": 1,
         "volume": 8.831004733415522,
         "volume_at": "2026-11-23T02:58:58Z",
-        "leaderboard": 0.0
+        "leaderboard": 0.0,
+        "points": 14.324405260431018,
+        "points_rank": 487
       },
       {
         "address": "0xD4a4Dfa828223ca6A6fb14Da14A6753c8e3aD18f",
@@ -21512,7 +21794,9 @@
         "longest_loss_streak": 2,
         "volume": 7.85008725494071,
         "volume_at": "2026-11-23T02:58:58Z",
-        "leaderboard": 0.0
+        "leaderboard": 0.0,
+        "points": 14.335130477451312,
+        "points_rank": 486
       },
       {
         "address": "0xbDe862EE2EEb42a83c9dD0001bd775311A145035",
@@ -21526,7 +21810,9 @@
         "longest_loss_streak": 1,
         "volume": 34.34281101211626,
         "volume_at": "2026-11-23T02:58:58Z",
-        "leaderboard": 0.0
+        "leaderboard": 0.0,
+        "points": 60.6341967189593,
+        "points_rank": 341
       },
       {
         "address": "0xA19b6dE5100A5407fD67Afbd1C87E47B34c70404",
@@ -21540,7 +21826,9 @@
         "longest_loss_streak": 2,
         "volume": 5.918885947554397,
         "volume_at": "2026-11-23T02:58:58Z",
-        "leaderboard": 0.0
+        "leaderboard": 0.0,
+        "points": 128.0686769217189,
+        "points_rank": 266
       },
       {
         "address": "0x4abd2301ebE6D8B717ae3eb58EEF6cb4070E2261",
@@ -21554,7 +21842,9 @@
         "longest_loss_streak": 1,
         "volume": 1.9624472407400102,
         "volume_at": "2026-11-23T02:58:58Z",
-        "leaderboard": 0.0
+        "leaderboard": 0.0,
+        "points": 4.415236417602117,
+        "points_rank": 534
       },
       {
         "address": "0x9103dC8Ae7E4aBC8cCFE8A6abe4C5c70f65b7e8f",
@@ -21568,7 +21858,9 @@
         "longest_loss_streak": 2,
         "volume": 1.9801980198019802,
         "volume_at": "2026-11-23T02:58:58Z",
-        "leaderboard": 0.0
+        "leaderboard": 0.0,
+        "points": 17.46752436047426,
+        "points_rank": 464
       },
       {
         "address": "0x2FcFF7Da19133253088c3f98e78428a617560513",
@@ -21582,7 +21874,9 @@
         "longest_loss_streak": 1,
         "volume": 1.962486490312808,
         "volume_at": "2026-11-23T02:58:58Z",
-        "leaderboard": 0.0
+        "leaderboard": 0.0,
+        "points": 4.41532449977654,
+        "points_rank": 533
       },
       {
         "address": "0x858A48C2BF4438F4ab6bA8b2837150E948EEeB02",
@@ -21596,7 +21890,9 @@
         "longest_loss_streak": 2,
         "volume": 1.9625100390517138,
         "volume_at": "2026-11-23T02:58:58Z",
-        "leaderboard": 0.0
+        "leaderboard": 0.0,
+        "points": 4.415377346826328,
+        "points_rank": 532
       },
       {
         "address": "0x1ac248F55474249439847238Cd5d158eaB0fd661",
@@ -21610,7 +21906,9 @@
         "longest_loss_streak": 2,
         "volume": 1.9625728373634177,
         "volume_at": "2026-11-23T02:58:58Z",
-        "leaderboard": 0.0
+        "leaderboard": 0.0,
+        "points": 4.4155182760505385,
+        "points_rank": 531
       },
       {
         "address": "0x6995ED9C67Eb1A89fDc0f467d72741C904A716f8",
@@ -21624,7 +21922,9 @@
         "longest_loss_streak": 1,
         "volume": 1.962572840126499,
         "volume_at": "2026-11-23T02:58:58Z",
-        "leaderboard": 0.0
+        "leaderboard": 0.0,
+        "points": 4.415518282251326,
+        "points_rank": 530
       },
       {
         "address": "0xa53D2073c41bD54da3809c3E2db3f93De1c0670D",
@@ -21638,7 +21938,9 @@
         "longest_loss_streak": 3,
         "volume": 8.857425742574257,
         "volume_at": "2026-11-23T02:58:58Z",
-        "leaderboard": 549.8695939891528
+        "leaderboard": 549.8695939891528,
+        "points": 617.9820318885224,
+        "points_rank": 151
       },
       {
         "address": "0xe24C44b56cCaF33875269f5e9d0bfD006f47E4b2",
@@ -21652,7 +21954,9 @@
         "longest_loss_streak": 3,
         "volume": 4.906494886696398,
         "volume_at": "2026-11-23T02:58:58Z",
-        "leaderboard": 0.0
+        "leaderboard": 0.0,
+        "points": 9.92994954515608,
+        "points_rank": 501
       },
       {
         "address": "0x6509f7cc62f291F44564e48cc4186e306E74727b",
@@ -21666,7 +21970,9 @@
         "longest_loss_streak": 3,
         "volume": 11.774761945218374,
         "volume_at": "2026-11-23T02:58:58Z",
-        "leaderboard": 0.0
+        "leaderboard": 0.0,
+        "points": 22.05626421937866,
+        "points_rank": 448
       },
       {
         "address": "0xd1d0E515f7b30370FFd8c50c770861964D1FDc98",
@@ -21680,7 +21986,9 @@
         "longest_loss_streak": 3,
         "volume": 4.9061181018500255,
         "volume_at": "2026-11-23T02:58:58Z",
-        "leaderboard": 0.0
+        "leaderboard": 0.0,
+        "points": 9.929262843536552,
+        "points_rank": 503
       },
       {
         "address": "0xe197628A03d2cC7810BeB9fb68B06967C759Eec6",
@@ -21694,7 +22002,9 @@
         "longest_loss_streak": 3,
         "volume": 4.906416393830654,
         "volume_at": "2026-11-23T02:58:58Z",
-        "leaderboard": 0.0
+        "leaderboard": 0.0,
+        "points": 9.929932251985615,
+        "points_rank": 502
       },
       {
         "address": "0xA1eB0EE545B64B68BAEb21322177C495C8Ae641d",
@@ -21708,7 +22018,9 @@
         "longest_loss_streak": 3,
         "volume": 6.397029702970297,
         "volume_at": "2026-11-23T02:58:58Z",
-        "leaderboard": 0.0
+        "leaderboard": 0.0,
+        "points": 30.187431356864472,
+        "points_rank": 423
       },
       {
         "address": "0xD5d34c948a05F89682A4ab23d4E9F93F42d0F463",
@@ -21722,7 +22034,9 @@
         "longest_loss_streak": 2,
         "volume": 2.9436708611100153,
         "volume_at": "2026-11-23T02:58:58Z",
-        "leaderboard": 0.0
+        "leaderboard": 0.0,
+        "points": 6.622854626403175,
+        "points_rank": 520
       },
       {
         "address": "0xe6ce1730525C2a631e898e409E68b1AcB39412E1",
@@ -21736,7 +22050,9 @@
         "longest_loss_streak": 3,
         "volume": 2.9702970297029703,
         "volume_at": "2026-11-23T02:58:58Z",
-        "leaderboard": 623.8451097737159
+        "leaderboard": 623.8451097737159,
+        "points": 1053.4463872570827,
+        "points_rank": 102
       },
       {
         "address": "0x45F20873bD603aF22B452Be7552F56010A5a2DaA",
@@ -21750,7 +22066,9 @@
         "longest_loss_streak": 2,
         "volume": 2.94373366042648,
         "volume_at": "2026-11-23T02:58:58Z",
-        "leaderboard": 0.0
+        "leaderboard": 0.0,
+        "points": 6.622995557882226,
+        "points_rank": 519
       },
       {
         "address": "0xD63c2DE4AA8a52C0ecf6651C0cF7De99A5032ba6",
@@ -21764,7 +22082,9 @@
         "longest_loss_streak": 3,
         "volume": 14.71898229645398,
         "volume_at": "2026-11-23T02:58:58Z",
-        "leaderboard": 0.0
+        "leaderboard": 0.0,
+        "points": 27.57122371081479,
+        "points_rank": 428
       },
       {
         "address": "0xA5482d9025aB0f811206df66eFE8Eaf8c6b1CcBa",
@@ -21778,7 +22098,9 @@
         "longest_loss_streak": 2,
         "volume": 4.909226620539663,
         "volume_at": "2026-11-23T02:58:58Z",
-        "leaderboard": 0.0
+        "leaderboard": 0.0,
+        "points": 9.936238817247688,
+        "points_rank": 500
       },
       {
         "address": "0xf603cd33912C32d52a9424229566daD45Fb5a9C0",
@@ -21792,7 +22114,9 @@
         "longest_loss_streak": 5,
         "volume": 16.6812882364712,
         "volume_at": "2026-11-23T02:58:58Z",
-        "leaderboard": 0.0
+        "leaderboard": 0.0,
+        "points": 30.877473688086198,
+        "points_rank": 421
       },
       {
         "address": "0xe2b23BB03bdc890Cf1ee27102822a45FA0a544E7",
@@ -21806,7 +22130,9 @@
         "longest_loss_streak": 2,
         "volume": 7.849757563552996,
         "volume_at": "2026-11-23T02:58:58Z",
-        "leaderboard": 0.0
+        "leaderboard": 0.0,
+        "points": 15.44321880457759,
+        "points_rank": 474
       },
       {
         "address": "0xa4A37304149E78A4A793A7fC15a29790F3112464",
@@ -21820,7 +22146,9 @@
         "longest_loss_streak": 4,
         "volume": 9.81262869490652,
         "volume_at": "2026-11-23T02:58:58Z",
-        "leaderboard": 0.0
+        "leaderboard": 0.0,
+        "points": 18.7503488268271,
+        "points_rank": 461
       },
       {
         "address": "0x82EEaC6CDFA0b3592313FecdB103182767Dc413a",
@@ -21834,7 +22162,9 @@
         "longest_loss_streak": 6,
         "volume": 17.714851485148515,
         "volume_at": "2026-11-23T02:58:58Z",
-        "leaderboard": 0.0
+        "leaderboard": 0.0,
+        "points": 23.38715263151008,
+        "points_rank": 442
       },
       {
         "address": "0xECbf598d79f6e885FD93ff61a8Dce3e400F719dc",
@@ -21848,7 +22178,9 @@
         "longest_loss_streak": 6,
         "volume": 11.39525489551488,
         "volume_at": "2026-11-23T02:58:58Z",
-        "leaderboard": 0.0
+        "leaderboard": 0.0,
+        "points": 16.532864445602634,
+        "points_rank": 469
       },
       {
         "address": "0x176B309A261D724D88f745d76C59a903E9c485D5",
@@ -21862,7 +22194,9 @@
         "longest_loss_streak": 5,
         "volume": 12.871287128712872,
         "volume_at": "2026-11-23T02:58:58Z",
-        "leaderboard": 993.373363216027
+        "leaderboard": 993.373363216027,
+        "points": 1683.5610679510655,
+        "points_rank": 81
       },
       {
         "address": "0xFFd89A910e37B8E6F7002C1e8F4A421298c6f03F",
@@ -21876,7 +22210,9 @@
         "longest_loss_streak": 2,
         "volume": 5.8874830184213645,
         "volume_at": "2026-11-23T02:58:58Z",
-        "leaderboard": 0.0
+        "leaderboard": 0.0,
+        "points": 12.137198143092085,
+        "points_rank": 490
       },
       {
         "address": "0x89713e30DA8e54ab22ec86FF41FCF35f29dB7Cd8",
@@ -21890,7 +22226,9 @@
         "longest_loss_streak": 3,
         "volume": 5.887341722220031,
         "volume_at": "2026-11-23T02:58:58Z",
-        "leaderboard": 0.0
+        "leaderboard": 0.0,
+        "points": 12.13688105233761,
+        "points_rank": 491
       },
       {
         "address": "0xE8cD6EAC8989E4d0284E3127b71c1AfFD84A1004",
@@ -21904,7 +22242,9 @@
         "longest_loss_streak": 3,
         "volume": 24.530935897201424,
         "volume_at": "2026-11-23T02:58:58Z",
-        "leaderboard": 0.0
+        "leaderboard": 0.0,
+        "points": 46.32037524858711,
+        "points_rank": 374
       },
       {
         "address": "0x554A9319682c1d3Cfa8A32f2EbEE6C02EF6BA81a",
@@ -21918,7 +22258,9 @@
         "longest_loss_streak": 3,
         "volume": 10.793836608665309,
         "volume_at": "2026-11-23T02:58:58Z",
-        "leaderboard": 0.0
+        "leaderboard": 0.0,
+        "points": 20.958125955581,
+        "points_rank": 454
       },
       {
         "address": "0x37FBA8129aF03B150a22684556EdB9b559d6Ae6F",
@@ -21932,7 +22274,9 @@
         "longest_loss_streak": 3,
         "volume": 3.9248944814800204,
         "volume_at": "2026-11-23T02:58:58Z",
-        "leaderboard": 0.0
+        "leaderboard": 0.0,
+        "points": 8.830472835204233,
+        "points_rank": 510
       },
       {
         "address": "0xcC7FEd0075c5d5a67f856Da4442C748305Bc4346",
@@ -21946,7 +22290,9 @@
         "longest_loss_streak": 1,
         "volume": 3.9248944814800204,
         "volume_at": "2026-11-23T02:58:58Z",
-        "leaderboard": 0.0
+        "leaderboard": 0.0,
+        "points": 8.830472835204233,
+        "points_rank": 510
       },
       {
         "address": "0x7d133E94865Ddb81E30dff7036ba09cec5F6E9D7",
@@ -21960,7 +22306,9 @@
         "longest_loss_streak": 2,
         "volume": 3.9250357799421294,
         "volume_at": "2026-11-23T02:58:58Z",
-        "leaderboard": 0.0
+        "leaderboard": 0.0,
+        "points": 8.830789931032243,
+        "points_rank": 508
       },
       {
         "address": "0xDc40be3213C1dA7865Bba1071717E3e2A629e7d9",
@@ -21974,7 +22322,9 @@
         "longest_loss_streak": 3,
         "volume": 3.9250357799421294,
         "volume_at": "2026-11-23T02:58:58Z",
-        "leaderboard": 0.0
+        "leaderboard": 0.0,
+        "points": 8.830789931032243,
+        "points_rank": 508
       },
       {
         "address": "0x02c09E3c3B35CD93b06baeDd9eb14E87fC5831d3",
@@ -21988,7 +22338,9 @@
         "longest_loss_streak": 3,
         "volume": 3.9251142730590387,
         "volume_at": "2026-11-23T02:58:58Z",
-        "leaderboard": 0.0
+        "leaderboard": 0.0,
+        "points": 8.830966081851775,
+        "points_rank": 507
       },
       {
         "address": "0x2b9e8b1090c234428465021dD694dAfb229c6E93",
@@ -22002,7 +22354,9 @@
         "longest_loss_streak": 3,
         "volume": 14.718652597530669,
         "volume_at": "2026-11-23T02:58:58Z",
-        "leaderboard": 0.0
+        "leaderboard": 0.0,
+        "points": 28.679629738589895,
+        "points_rank": 427
       },
       {
         "address": "0x08888bF187f5e65bB68afe64370381a8a0DF5153",
@@ -22016,7 +22370,9 @@
         "longest_loss_streak": 3,
         "volume": 8.831106783058305,
         "volume_at": "2026-11-23T02:58:58Z",
-        "leaderboard": 0.0
+        "leaderboard": 0.0,
+        "points": 17.6509600121885,
+        "points_rank": 463
       },
       {
         "address": "0x19c0D0B0C164c4875208a024F9105A93A1E66277",
@@ -22030,7 +22386,9 @@
         "longest_loss_streak": 6,
         "volume": 50.04337487007325,
         "volume_at": "2026-11-23T02:58:58Z",
-        "leaderboard": 0.0
+        "leaderboard": 0.0,
+        "points": 90.41340238959387,
+        "points_rank": 301
       },
       {
         "address": "0x138932Dd863246420f7C867AE4132f9F2229d90A",
@@ -22044,7 +22402,9 @@
         "longest_loss_streak": 5,
         "volume": 107.62721181418104,
         "volume_at": "2026-11-23T02:58:58Z",
-        "leaderboard": 0.0
+        "leaderboard": 0.0,
+        "points": 174.9505749844497,
+        "points_rank": 239
       },
       {
         "address": "0x069306E4Ae8BC41031FC4c612B307D9535481319",
@@ -22058,7 +22418,9 @@
         "longest_loss_streak": 3,
         "volume": 61.81671129369135,
         "volume_at": "2026-11-23T02:58:58Z",
-        "leaderboard": 0.0
+        "leaderboard": 0.0,
+        "points": 111.35846717434792,
+        "points_rank": 276
       },
       {
         "address": "0x2B0751c4BF14078F17cfc65CAF28155956D42640",
@@ -22072,7 +22434,9 @@
         "longest_loss_streak": 3,
         "volume": 20.831917038771778,
         "volume_at": "2026-11-23T02:58:58Z",
-        "leaderboard": 0.0
+        "leaderboard": 0.0,
+        "points": 35.01516283916266,
+        "points_rank": 404
       },
       {
         "address": "0x982e9084b2E548Aa4b53f9FbE5C2433540891E85",
@@ -22086,7 +22450,9 @@
         "longest_loss_streak": 5,
         "volume": 9.812236203700051,
         "volume_at": "2026-11-23T02:58:58Z",
-        "leaderboard": 0.0
+        "leaderboard": 0.0,
+        "points": 19.858525687073104,
+        "points_rank": 457
       },
       {
         "address": "0xE1835aF987A0746894BDd1E7a6Bd937ec4103263",
@@ -22100,7 +22466,9 @@
         "longest_loss_streak": 4,
         "volume": 9.34950495049505,
         "volume_at": "2026-11-23T02:58:58Z",
-        "leaderboard": 0.0
+        "leaderboard": 0.0,
+        "points": 18.78538884658242,
+        "points_rank": 460
       },
       {
         "address": "0x23df4498B179a5acb2d5dbCc64e6ed7dE7D01CC3",
@@ -22114,7 +22482,9 @@
         "longest_loss_streak": 7,
         "volume": 48.08082087868402,
         "volume_at": "2026-11-23T02:58:58Z",
-        "leaderboard": 0.0
+        "leaderboard": 0.0,
+        "points": 87.10708821818842,
+        "points_rank": 314
       },
       {
         "address": "0x1B8301F9A84Af817dfe20f0C37A482Dabdb27dB6",
@@ -22128,7 +22498,9 @@
         "longest_loss_streak": 4,
         "volume": 6.868659540559978,
         "volume_at": "2026-11-23T02:58:58Z",
-        "leaderboard": 0.0
+        "leaderboard": 0.0,
+        "points": 14.344640049438757,
+        "points_rank": 484
       },
       {
         "address": "0xd04F64f9B47C478aab1E974549951A32364b4a7C",
@@ -22142,7 +22514,9 @@
         "longest_loss_streak": 5,
         "volume": 6.868565342590036,
         "volume_at": "2026-11-23T02:58:58Z",
-        "leaderboard": 0.0
+        "leaderboard": 0.0,
+        "points": 14.34449926113867,
+        "points_rank": 485
       },
       {
         "address": "0x583976079AEA0b73e0c6e53603912EB8254b9382",
@@ -22156,7 +22530,9 @@
         "longest_loss_streak": 3,
         "volume": 6.869758501469537,
         "volume_at": "2026-11-23T02:58:58Z",
-        "leaderboard": 0.0
+        "leaderboard": 0.0,
+        "points": 147.89047038024043,
+        "points_rank": 256
       },
       {
         "address": "0x2Ee495Dc536eFc5201269332D962baDb2B5A0fa1",
@@ -22170,7 +22546,9 @@
         "longest_loss_streak": 3,
         "volume": 4.9061181018500255,
         "volume_at": "2026-11-23T02:58:58Z",
-        "leaderboard": 0.0
+        "leaderboard": 0.0,
+        "points": 11.038091044005292,
+        "points_rank": 495
       },
       {
         "address": "0x1d6EB6F09a1d76c2687F556e5a92406340B735Fc",
@@ -22184,7 +22562,9 @@
         "longest_loss_streak": 2,
         "volume": 4.906228003668183,
         "volume_at": "2026-11-23T02:58:58Z",
-        "leaderboard": 0.0
+        "leaderboard": 0.0,
+        "points": 11.038337680858291,
+        "points_rank": 494
       },
       {
         "address": "0x30A40D13c05B4e5F550a0Ff5b8Cbe56f90baD0be",
@@ -22198,7 +22578,9 @@
         "longest_loss_streak": 4,
         "volume": 4.906416393830542,
         "volume_at": "2026-11-23T02:58:58Z",
-        "leaderboard": 0.0
+        "leaderboard": 0.0,
+        "points": 11.038760457820125,
+        "points_rank": 493
       },
       {
         "address": "0x5Bb519dB601E75b4C3E3317e6fe47e044744B54E",
@@ -22212,7 +22594,9 @@
         "longest_loss_streak": 7,
         "volume": 40.59405940594059,
         "volume_at": "2026-11-23T02:58:58Z",
-        "leaderboard": 0.0
+        "leaderboard": 0.0,
+        "points": 73.17610162023387,
+        "points_rank": 327
       },
       {
         "address": "0x6a30557bD1Dbd2AeeC400D553959602Cea17ebb7",
@@ -22226,7 +22610,9 @@
         "longest_loss_streak": 6,
         "volume": 100.08663357954698,
         "volume_at": "2026-11-23T02:58:58Z",
-        "leaderboard": 0.0
+        "leaderboard": 0.0,
+        "points": 166.4125329651958,
+        "points_rank": 244
       },
       {
         "address": "0x4b668D60E8444A4e6D9719F558B3B2a8FBcc3d90",
@@ -22240,7 +22626,9 @@
         "longest_loss_streak": 4,
         "volume": 6.397029702970297,
         "volume_at": "2026-11-23T02:58:58Z",
-        "leaderboard": 0.0
+        "leaderboard": 0.0,
+        "points": 52.228174522292335,
+        "points_rank": 362
       },
       {
         "address": "0xFAd4866957b9fC719b00ce0D52Fcc0667F122Aeb",
@@ -22254,7 +22642,9 @@
         "longest_loss_streak": 4,
         "volume": 14.762376237623762,
         "volume_at": "2026-11-23T02:58:58Z",
-        "leaderboard": 0.0
+        "leaderboard": 0.0,
+        "points": 24.846809264125127,
+        "points_rank": 436
       },
       {
         "address": "0x43FCE013802964bA88ce02Ce1E7bd596a9A9e739",
@@ -22268,7 +22658,9 @@
         "longest_loss_streak": 5,
         "volume": 29.207920792079207,
         "volume_at": "2026-11-23T02:58:58Z",
-        "leaderboard": 0.0
+        "leaderboard": 0.0,
+        "points": 53.218982996533725,
+        "points_rank": 359
       },
       {
         "address": "0x5682424CaFbFAC357E3312aDAfb036c7E917892C",
@@ -22282,7 +22674,9 @@
         "longest_loss_streak": 8,
         "volume": 57.893889156246395,
         "volume_at": "2026-11-23T02:58:58Z",
-        "leaderboard": 0.0
+        "leaderboard": 0.0,
+        "points": 102.5308269070898,
+        "points_rank": 285
       },
       {
         "address": "0x8A9F8dd687637321FCcF597AFD2A6FB3a91ff500",
@@ -22296,7 +22690,9 @@
         "longest_loss_streak": 3,
         "volume": 7.850040154448519,
         "volume_at": "2026-11-23T02:58:58Z",
-        "leaderboard": 0.0
+        "leaderboard": 0.0,
+        "points": 16.552681182890574,
+        "points_rank": 467
       },
       {
         "address": "0x9FB3d258dDD56cd041F24BB4aE6c1E21e5C2bC0a",
@@ -22310,7 +22706,9 @@
         "longest_loss_streak": 5,
         "volume": 135.40865551554293,
         "volume_at": "2026-11-23T02:58:58Z",
-        "leaderboard": 0.0
+        "leaderboard": 0.0,
+        "points": 240.33888977291895,
+        "points_rank": 208
       },
       {
         "address": "0x1fDC804D3F5a0f1F2a261c66b176644Ef8383595",
@@ -22324,7 +22722,9 @@
         "longest_loss_streak": 4,
         "volume": 9.812817092855905,
         "volume_at": "2026-11-23T02:58:58Z",
-        "leaderboard": 0.0
+        "leaderboard": 0.0,
+        "points": 19.859829288023867,
+        "points_rank": 456
       },
       {
         "address": "0x9795fc984c1115B531fB8577d124771b49F45395",
@@ -22338,7 +22738,9 @@
         "longest_loss_streak": 5,
         "volume": 7.908910891089109,
         "volume_at": "2026-11-23T02:58:58Z",
-        "leaderboard": 0.0
+        "leaderboard": 0.0,
+        "points": 39.50184115950701,
+        "points_rank": 391
       },
       {
         "address": "0x02Aff9E9B19282Cb10B83D9d5E8F2b6201FcFea5",
@@ -22352,7 +22754,9 @@
         "longest_loss_streak": 3,
         "volume": 7.849914559834629,
         "volume_at": "2026-11-23T02:58:58Z",
-        "leaderboard": 0.0
+        "leaderboard": 0.0,
+        "points": 16.55236402618485,
+        "points_rank": 468
       },
       {
         "address": "0x5da42402F3De4Cccb9E4E8866CE881eC106A079B",
@@ -22366,7 +22770,9 @@
         "longest_loss_streak": 2,
         "volume": 43.174106190612164,
         "volume_at": "2026-11-23T02:58:58Z",
-        "leaderboard": 0.0
+        "leaderboard": 0.0,
+        "points": 62.5922495687929,
+        "points_rank": 338
       },
       {
         "address": "0xadb4FA5f397eaB2dcb2bd1C59b03ACF04CF0D7f2",
@@ -22380,7 +22786,9 @@
         "longest_loss_streak": 3,
         "volume": 63.77931552870341,
         "volume_at": "2026-11-23T02:58:58Z",
-        "leaderboard": 0.0
+        "leaderboard": 0.0,
+        "points": 115.77414417024022,
+        "points_rank": 272
       },
       {
         "address": "0x8abb55C5db7A907ffDdaBf0902CFBc33A13b6135",
@@ -22394,7 +22802,9 @@
         "longest_loss_streak": 2,
         "volume": 29.43670860657864,
         "volume_at": "2026-11-23T02:58:58Z",
-        "leaderboard": 0.0
+        "leaderboard": 0.0,
+        "points": 55.1402642517392,
+        "points_rank": 352
       },
       {
         "address": "0xc1587ec9e8E9f9dEF45D84D645b2359aB7271a06",
@@ -22408,7 +22818,9 @@
         "longest_loss_streak": 4,
         "volume": 9.332141656155056,
         "volume_at": "2026-11-23T02:58:58Z",
-        "leaderboard": 0.0
+        "leaderboard": 0.0,
+        "points": 19.277503923566854,
+        "points_rank": 459
       },
       {
         "address": "0x7B6711C70d35d77D3EF6c15F562FdFD7A72749F1",
@@ -22422,7 +22834,9 @@
         "longest_loss_streak": 11,
         "volume": 20.297029702970296,
         "volume_at": "2026-11-23T02:58:58Z",
-        "leaderboard": 216.30687251091413
+        "leaderboard": 216.30687251091413,
+        "points": 387.4507294169808,
+        "points_rank": 182
       },
       {
         "address": "0x4B4A55A1b01a7b43fB7A0e81dEc791F9c3E37973",
@@ -22436,7 +22850,9 @@
         "longest_loss_streak": 4,
         "volume": 19.370267939103744,
         "volume_at": "2026-11-23T02:58:58Z",
-        "leaderboard": 0.0
+        "leaderboard": 0.0,
+        "points": 36.60028397259126,
+        "points_rank": 397
       },
       {
         "address": "0x2a6f275F4AD47b4e6011F8115729f92cF47636Bc",
@@ -22450,7 +22866,9 @@
         "longest_loss_streak": 14,
         "volume": 20.36846335248164,
         "volume_at": "2026-11-23T02:58:58Z",
-        "leaderboard": 0.0
+        "leaderboard": 0.0,
+        "points": 56.97968454532277,
+        "points_rank": 349
       },
       {
         "address": "0x5B7768E94D70BED29277c723E48A06c5C080D4D2",
@@ -22464,7 +22882,9 @@
         "longest_loss_streak": 3,
         "volume": 50.04296983045785,
         "volume_at": "2026-11-23T02:58:58Z",
-        "leaderboard": 0.0
+        "leaderboard": 0.0,
+        "points": 70.45384880667478,
+        "points_rank": 332
       },
       {
         "address": "0x93bF156A3422Bc76fa3F53D3743BCF5b9f2Cea57",
@@ -22478,7 +22898,9 @@
         "longest_loss_streak": 3,
         "volume": 15.700080310655467,
         "volume_at": "2026-11-23T02:58:58Z",
-        "leaderboard": 0.0
+        "leaderboard": 0.0,
+        "points": 30.887705966530508,
+        "points_rank": 420
       },
       {
         "address": "0xED63cda2B59F4DDaE947B1969311788D54FD3CdE",
@@ -22492,7 +22914,9 @@
         "longest_loss_streak": 7,
         "volume": 11.775068078949817,
         "volume_at": "2026-11-23T02:58:58Z",
-        "leaderboard": 0.0
+        "leaderboard": 0.0,
+        "points": 24.274395816349518,
+        "points_rank": 437
       },
       {
         "address": "0xA037A23479AF96813DD3Db7cB00ce2673cD3Bcc2",
@@ -22506,7 +22930,9 @@
         "longest_loss_streak": 2,
         "volume": 6.868573192378997,
         "volume_at": "2026-11-23T02:58:58Z",
-        "leaderboard": 0.0
+        "leaderboard": 0.0,
+        "points": 15.453345077760432,
+        "points_rank": 473
       },
       {
         "address": "0x2b648C11E5f5Ef9C4288c3E64E26fEB43F6dd7a2",
@@ -22520,7 +22946,9 @@
         "longest_loss_streak": 5,
         "volume": 6.86870663879137,
         "volume_at": "2026-11-23T02:58:58Z",
-        "leaderboard": 0.0
+        "leaderboard": 0.0,
+        "points": 15.453644552361883,
+        "points_rank": 472
       },
       {
         "address": "0x3D18A9B40a497AF8B17f1172d9293e0Db28B267d",
@@ -22534,7 +22962,9 @@
         "longest_loss_streak": 7,
         "volume": 28.048514851485148,
         "volume_at": "2026-11-23T02:58:58Z",
-        "leaderboard": 0.0
+        "leaderboard": 0.0,
+        "points": 54.13865649419344,
+        "points_rank": 357
       },
       {
         "address": "0xC4D9a73A5FC9C0a0D79b55458f0D827760393d1D",
@@ -22548,7 +22978,9 @@
         "longest_loss_streak": 3,
         "volume": 11.7749660368427,
         "volume_at": "2026-11-23T02:58:58Z",
-        "leaderboard": 0.0
+        "leaderboard": 0.0,
+        "points": 24.274255075398592,
+        "points_rank": 438
       },
       {
         "address": "0x0C0e6B601A442361534BcE8AB1021F4ad1Ee5195",
@@ -22562,7 +22994,9 @@
         "longest_loss_streak": 4,
         "volume": 8.723216594504411,
         "volume_at": "2026-11-23T02:58:58Z",
-        "leaderboard": 522.2116356359901
+        "leaderboard": 522.2116356359901,
+        "points": 593.4929340214252,
+        "points_rank": 155
       },
       {
         "address": "0x86ad771C568195E9aaEFa56a8f0E6eB665AB6799",
@@ -22576,7 +23010,9 @@
         "longest_loss_streak": 8,
         "volume": 317.91996972580904,
         "volume_at": "2026-11-23T02:58:58Z",
-        "leaderboard": 317.91996972580904
+        "leaderboard": 317.91996972580904,
+        "points": 554.4956348891599,
+        "points_rank": 165
       },
       {
         "address": "0x89365A08cEE1bAc980EFD31c4280DA1F5a2Ed6cb",
@@ -22590,7 +23026,9 @@
         "longest_loss_streak": 6,
         "volume": 16.68136673285369,
         "volume_at": "2026-11-23T02:58:58Z",
-        "leaderboard": 0.0
+        "leaderboard": 0.0,
+        "points": 33.0953239036388,
+        "points_rank": 411
       },
       {
         "address": "0xe1F9507d7d2912731340d9077e2b74E78F3FebcF",
@@ -22604,7 +23042,9 @@
         "longest_loss_streak": 4,
         "volume": 9.813951667947734,
         "volume_at": "2026-11-23T02:58:58Z",
-        "leaderboard": 0.0
+        "leaderboard": 0.0,
+        "points": 20.96920431735259,
+        "points_rank": 452
       },
       {
         "address": "0x27201D18766E1dd127B6d9E7163fF4AF4b94F847",
@@ -22618,7 +23058,9 @@
         "longest_loss_streak": 4,
         "volume": 9.812377499901384,
         "volume_at": "2026-11-23T02:58:58Z",
-        "leaderboard": 0.0
+        "leaderboard": 0.0,
+        "points": 20.96767097829632,
+        "points_rank": 453
       },
       {
         "address": "0xF497Cf165F366442df637a07325caC2d100cc8Ac",
@@ -22632,7 +23074,9 @@
         "longest_loss_streak": 5,
         "volume": 23.549649480278017,
         "volume_at": "2026-11-23T02:58:58Z",
-        "leaderboard": 0.0
+        "leaderboard": 0.0,
+        "points": 45.22167378832801,
+        "points_rank": 375
       },
       {
         "address": "0xfec17B5aE76aFF970589265122698d86B3F43926",
@@ -22646,7 +23090,9 @@
         "longest_loss_streak": 9,
         "volume": 52.9873471572518,
         "volume_at": "2026-11-23T02:58:58Z",
-        "leaderboard": 0.0
+        "leaderboard": 0.0,
+        "points": 97.03732003470684,
+        "points_rank": 291
       },
       {
         "address": "0x3a59Ca73F078D5EfBE38fE88ddCf9FdB83D43D1f",
@@ -22660,7 +23106,9 @@
         "longest_loss_streak": 2,
         "volume": 25.512049625047304,
         "volume_at": "2026-11-23T02:58:58Z",
-        "leaderboard": 0.0
+        "leaderboard": 0.0,
+        "points": 42.983641143792745,
+        "points_rank": 380
       },
       {
         "address": "0x12856b4788579A92d6De633c5EAB4f877A9dcC58",
@@ -22674,7 +23122,9 @@
         "longest_loss_streak": 5,
         "volume": 17.821782178217823,
         "volume_at": "2026-11-23T02:58:58Z",
-        "leaderboard": 0.0
+        "leaderboard": 0.0,
+        "points": 35.47932199768915,
+        "points_rank": 400
       },
       {
         "address": "0x6579A708D216168742293F0a1c747255a7C20860",
@@ -22688,7 +23138,9 @@
         "longest_loss_streak": 1,
         "volume": 7.849788962960041,
         "volume_at": "2026-11-23T02:58:58Z",
-        "leaderboard": 0.0
+        "leaderboard": 0.0,
+        "points": 17.660945670408466,
+        "points_rank": 462
       },
       {
         "address": "0x00eca02e83ACaD764eBab3f23579d935f656384B",
@@ -22702,7 +23154,9 @@
         "longest_loss_streak": 5,
         "volume": 31.3997367322043,
         "volume_at": "2026-11-23T02:58:58Z",
-        "leaderboard": 0.0
+        "leaderboard": 0.0,
+        "points": 59.55675130599372,
+        "points_rank": 345
       },
       {
         "address": "0xE1e561AA442A0BDC746C3719A752F384ACc1d1B6",
@@ -22716,7 +23170,9 @@
         "longest_loss_streak": 1,
         "volume": 52.00700274564958,
         "volume_at": "2026-11-23T02:58:58Z",
-        "leaderboard": 0.0
+        "leaderboard": 0.0,
+        "points": 73.76227981627848,
+        "points_rank": 326
       },
       {
         "address": "0x716952c3ADa336Ca1d79F955732bD01C49cB753b",
@@ -22730,7 +23186,9 @@
         "longest_loss_streak": 4,
         "volume": 12.756221058378163,
         "volume_at": "2026-11-23T02:58:58Z",
-        "leaderboard": 0.0
+        "leaderboard": 0.0,
+        "points": 24.26435795537626,
+        "points_rank": 439
       },
       {
         "address": "0x10c8Af016515Fc377fAf3d01A2d726c04fceD8D7",
@@ -22744,7 +23202,9 @@
         "longest_loss_streak": 7,
         "volume": 17.662527551646644,
         "volume_at": "2026-11-23T02:58:58Z",
-        "leaderboard": 0.0
+        "leaderboard": 0.0,
+        "points": 35.30267761479105,
+        "points_rank": 402
       },
       {
         "address": "0x97D83735c51178129bAe1BD7686ea0E942184864",
@@ -22758,7 +23218,9 @@
         "longest_loss_streak": 3,
         "volume": 104.99034649771919,
         "volume_at": "2026-11-23T02:58:58Z",
-        "leaderboard": 0.0
+        "leaderboard": 0.0,
+        "points": 186.31680520004818,
+        "points_rank": 228
       },
       {
         "address": "0xA7CB913089dB95732F899Af2ee4C490F2e713Ec9",
@@ -22772,7 +23234,9 @@
         "longest_loss_streak": 4,
         "volume": 13.737899976807109,
         "volume_at": "2026-11-23T02:58:58Z",
-        "leaderboard": 0.0
+        "leaderboard": 0.0,
+        "points": 28.689859987427532,
+        "points_rank": 426
       },
       {
         "address": "0xEF82610FaEe79a38CdDA319b97e436918eE2a40b",
@@ -22786,7 +23250,9 @@
         "longest_loss_streak": 4,
         "volume": 10.793459823065284,
         "volume_at": "2026-11-23T02:58:58Z",
-        "leaderboard": 0.0
+        "leaderboard": 0.0,
+        "points": 23.174972094088037,
+        "points_rank": 445
       },
       {
         "address": "0xE030665A53582F7F3D9Aea12D7645cF0Df48d509",
@@ -22800,7 +23266,9 @@
         "longest_loss_streak": 4,
         "volume": 21.15940594059406,
         "volume_at": "2026-11-23T02:58:58Z",
-        "leaderboard": 0.0
+        "leaderboard": 0.0,
+        "points": 39.59610778400931,
+        "points_rank": 390
       },
       {
         "address": "0xddE309676a518646AC383C51BadDc3937C0DcD5C",
@@ -22814,7 +23282,9 @@
         "longest_loss_streak": 10,
         "volume": 17.662480454168808,
         "volume_at": "2026-11-23T02:58:58Z",
-        "leaderboard": 0.0
+        "leaderboard": 0.0,
+        "points": 35.30271313204186,
+        "points_rank": 401
       },
       {
         "address": "0x8918DACBE361f678af5D99bF573BB79b1aE5015D",
@@ -22828,7 +23298,9 @@
         "longest_loss_streak": 4,
         "volume": 10.793530471793979,
         "volume_at": "2026-11-23T02:58:58Z",
-        "leaderboard": 0.0
+        "leaderboard": 0.0,
+        "points": 23.175104163799432,
+        "points_rank": 444
       },
       {
         "address": "0x27C824AC033D58cBb7C2A460220167f2d95A7a67",
@@ -22842,7 +23314,9 @@
         "longest_loss_streak": 6,
         "volume": 41.21164324903819,
         "volume_at": "2026-11-23T02:58:58Z",
-        "leaderboard": 0.0
+        "leaderboard": 0.0,
+        "points": 76.08799957007834,
+        "points_rank": 325
       },
       {
         "address": "0xDF7de2A3E144605De8dFF7c3189568f335a1E08a",
@@ -22856,7 +23330,9 @@
         "longest_loss_streak": 5,
         "volume": 52.00802320314326,
         "volume_at": "2026-11-23T02:58:58Z",
-        "leaderboard": 0.0
+        "leaderboard": 0.0,
+        "points": 97.0501915802304,
+        "points_rank": 290
       },
       {
         "address": "0x5a965825ee5991ebCE8883bDad8Cf252C90c3Fd0",
@@ -22870,7 +23346,9 @@
         "longest_loss_streak": 1,
         "volume": 29.436583012467167,
         "volume_at": "2026-11-23T02:58:58Z",
-        "leaderboard": 0.0
+        "leaderboard": 0.0,
+        "points": 55.13998239864553,
+        "points_rank": 353
       },
       {
         "address": "0xcA44781d054d780Cf1d2645E62f10a5e4Af235e0",
@@ -22884,7 +23362,9 @@
         "longest_loss_streak": 7,
         "volume": 18.644159362800785,
         "volume_at": "2026-11-23T02:58:58Z",
-        "leaderboard": 0.0
+        "leaderboard": 0.0,
+        "points": 33.8839215755376,
+        "points_rank": 407
       },
       {
         "address": "0x5682A803EA980A8aAb1307fB6393740c5A58175f",
@@ -22898,7 +23378,9 @@
         "longest_loss_streak": 8,
         "volume": 24.5320965470769,
         "volume_at": "2026-11-23T02:58:58Z",
-        "leaderboard": 0.0
+        "leaderboard": 0.0,
+        "points": 47.431613957333845,
+        "points_rank": 369
       },
       {
         "address": "0xf041eF34aEA463b3C4c7e97C34d3edFC9706e8B3",
@@ -22912,7 +23394,9 @@
         "longest_loss_streak": 10,
         "volume": 190.35745300935167,
         "volume_at": "2026-11-23T02:58:58Z",
-        "leaderboard": 190.35745300935167
+        "leaderboard": 190.35745300935167,
+        "points": 336.2457740670621,
+        "points_rank": 189
       },
       {
         "address": "0xc497dA060838feb714b17211ebE97344FBBE71AE",
@@ -22926,7 +23410,9 @@
         "longest_loss_streak": 8,
         "volume": 22.56870844879401,
         "volume_at": "2026-11-23T02:58:58Z",
-        "leaderboard": 0.0
+        "leaderboard": 0.0,
+        "points": 44.12335908748967,
+        "points_rank": 377
       },
       {
         "address": "0x3C12Ea2E2534A2A6cF85762816D84d97a45D5701",
@@ -22940,7 +23426,9 @@
         "longest_loss_streak": 4,
         "volume": 15.70019020971035,
         "volume_at": "2026-11-23T02:58:58Z",
-        "leaderboard": 0.0
+        "leaderboard": 0.0,
+        "points": 31.99671019324675,
+        "points_rank": 415
       },
       {
         "address": "0x6c21331c4Cf063792168e4068dBb57412aB04C63",
@@ -22954,7 +23442,9 @@
         "longest_loss_streak": 8,
         "volume": 37.62376237623762,
         "volume_at": "2026-11-23T02:58:58Z",
-        "leaderboard": 0.0
+        "leaderboard": 0.0,
+        "points": 70.9586439953783,
+        "points_rank": 330
       },
       {
         "address": "0x8B0fc1580de75cd71B571CbA659C18E627e97E38",
@@ -22968,7 +23458,9 @@
         "longest_loss_streak": 5,
         "volume": 18.64381397409621,
         "volume_at": "2026-11-23T02:58:58Z",
-        "leaderboard": 0.0
+        "leaderboard": 0.0,
+        "points": 37.51038380345,
+        "points_rank": 394
       },
       {
         "address": "0x77b8Da292389Eb8cd4451bB78BEDCF599Ea79D2C",
@@ -22982,7 +23474,9 @@
         "longest_loss_streak": 3,
         "volume": 14.71882528962233,
         "volume_at": "2026-11-23T02:58:58Z",
-        "leaderboard": 0.0
+        "leaderboard": 0.0,
+        "points": 30.897179453911406,
+        "points_rank": 418
       },
       {
         "address": "0xeA68BC04D898C4572bB26688bAD975Be8D758993",
@@ -22996,7 +23490,9 @@
         "longest_loss_streak": 4,
         "volume": 17.079476407932784,
         "volume_at": "2026-11-23T02:58:58Z",
-        "leaderboard": 0.0
+        "leaderboard": 0.0,
+        "points": 33.92358258167595,
+        "points_rank": 406
       },
       {
         "address": "0x67caE0333741fe313a16cE70B53191Fcde82680A",
@@ -23010,7 +23506,9 @@
         "longest_loss_streak": 4,
         "volume": 46.1175101563855,
         "volume_at": "2026-11-23T02:58:58Z",
-        "leaderboard": 0.0
+        "leaderboard": 0.0,
+        "points": 86.01692816612137,
+        "points_rank": 315
       },
       {
         "address": "0x7211Ec9aBf16a6843e036B50CeD5896De77f8A07",
@@ -23024,7 +23522,9 @@
         "longest_loss_streak": 3,
         "volume": 52.985997007114534,
         "volume_at": "2026-11-23T02:58:58Z",
-        "leaderboard": 0.0
+        "leaderboard": 0.0,
+        "points": 79.2934095595101,
+        "points_rank": 323
       },
       {
         "address": "0x8383c93312946CE28Ff6960730e2EE8b150AaF24",
@@ -23038,7 +23538,9 @@
         "longest_loss_streak": 3,
         "volume": 27.474999250773852,
         "volume_at": "2026-11-23T02:58:58Z",
-        "leaderboard": 0.0
+        "leaderboard": 0.0,
+        "points": 52.944040084436935,
+        "points_rank": 360
       },
       {
         "address": "0x9Fa3C4c7264EA0597cefd396AcBC445475ffDe77",
@@ -23052,7 +23554,9 @@
         "longest_loss_streak": 6,
         "volume": 50.04282852521349,
         "volume_at": "2026-11-23T02:58:58Z",
-        "leaderboard": 0.0
+        "leaderboard": 0.0,
+        "points": 89.30376998129745,
+        "points_rank": 307
       },
       {
         "address": "0xEb64F8e6618CB67Fc5000797BDc0634aEAD0F6Ad",
@@ -23066,7 +23570,9 @@
         "longest_loss_streak": 4,
         "volume": 23.762376237623762,
         "volume_at": "2026-11-23T02:58:58Z",
-        "leaderboard": 0.0
+        "leaderboard": 0.0,
+        "points": 46.56661012196701,
+        "points_rank": 371
       },
       {
         "address": "0x98e0aDe91D8aaBA571B5262BA78731a3E67A4152",
@@ -23080,7 +23586,9 @@
         "longest_loss_streak": 12,
         "volume": 14.834350739831047,
         "volume_at": "2026-11-23T02:58:58Z",
-        "leaderboard": 0.0
+        "leaderboard": 0.0,
+        "points": 30.26943533188662,
+        "points_rank": 422
       },
       {
         "address": "0x7f0e4931d59391B30a2F73d73BefD1FE03AfBF5e",
@@ -23094,7 +23602,9 @@
         "longest_loss_streak": 6,
         "volume": 25.964779167206668,
         "volume_at": "2026-11-23T02:58:58Z",
-        "leaderboard": 0.0
+        "leaderboard": 0.0,
+        "points": 111.45873356626508,
+        "points_rank": 274
       },
       {
         "address": "0x2Edfe2Fb90B3CBD0F3EcA9F150eb415d379D9A18",
@@ -23108,7 +23618,9 @@
         "longest_loss_streak": 5,
         "volume": 19.624441008746626,
         "volume_at": "2026-11-23T02:58:58Z",
-        "leaderboard": 0.0
+        "leaderboard": 0.0,
+        "points": 37.49934216110752,
+        "points_rank": 395
       },
       {
         "address": "0xd7BB4Ea052Dd3fB5B2fC1CA1EBeC7Ce919CD8f37",
@@ -23122,7 +23634,9 @@
         "longest_loss_streak": 8,
         "volume": 50.05679167659245,
         "volume_at": "2026-11-23T02:58:58Z",
-        "leaderboard": 0.0
+        "leaderboard": 0.0,
+        "points": 92.6549177942666,
+        "points_rank": 298
       },
       {
         "address": "0x58De136Ca97C2Da46e2C58a1147EE3468f60936B",
@@ -23136,7 +23650,9 @@
         "longest_loss_streak": 5,
         "volume": 14.71844850264083,
         "volume_at": "2026-11-23T02:58:58Z",
-        "leaderboard": 0.0
+        "leaderboard": 0.0,
+        "points": 30.89682812406911,
+        "points_rank": 419
       },
       {
         "address": "0xc1418A01b16814796D57D444C0591bCE9c6529De",
@@ -23150,7 +23666,9 @@
         "longest_loss_streak": 3,
         "volume": 56.91084438257619,
         "volume_at": "2026-11-23T02:58:58Z",
-        "leaderboard": 0.0
+        "leaderboard": 0.0,
+        "points": 84.38626761711994,
+        "points_rank": 318
       },
       {
         "address": "0xC79882D21Fa08d4656CA469f0179e4521eed9Ece",
@@ -23164,7 +23682,9 @@
         "longest_loss_streak": 6,
         "volume": 97.02970297029702,
         "volume_at": "2026-11-23T02:58:58Z",
-        "leaderboard": 0.0
+        "leaderboard": 0.0,
+        "points": 266.0949149826686,
+        "points_rank": 201
       },
       {
         "address": "0x7F1f23d68442a98A64dE35889702B865AD485e5C",
@@ -23178,7 +23698,9 @@
         "longest_loss_streak": 2,
         "volume": 60.83734022653091,
         "volume_at": "2026-11-23T02:58:58Z",
-        "leaderboard": 0.0
+        "leaderboard": 0.0,
+        "points": 87.25993656064747,
+        "points_rank": 312
       },
       {
         "address": "0x7Ea047F78Ae0c75Af38A1b3952f5De840C559ba3",
@@ -23192,7 +23714,9 @@
         "longest_loss_streak": 4,
         "volume": 77.51762995874336,
         "volume_at": "2026-11-23T02:58:58Z",
-        "leaderboard": 0.0
+        "leaderboard": 0.0,
+        "points": 141.13860853545174,
+        "points_rank": 260
       },
       {
         "address": "0x106495B99901971cefe81706e56F82Cc669b764C",
@@ -23206,7 +23730,9 @@
         "longest_loss_streak": 6,
         "volume": 32.34536976325282,
         "volume_at": "2026-11-23T02:58:58Z",
-        "leaderboard": 0.0
+        "leaderboard": 0.0,
+        "points": 48.60935122226851,
+        "points_rank": 365
       },
       {
         "address": "0x4322F9eD0172Cb72e145ADd952dF162b6B49Cd21",
@@ -23220,7 +23746,9 @@
         "longest_loss_streak": 2,
         "volume": 58.8734329207734,
         "volume_at": "2026-11-23T02:58:58Z",
-        "leaderboard": 0.0
+        "leaderboard": 0.0,
+        "points": 89.86107057758103,
+        "points_rank": 306
       },
       {
         "address": "0x294690c1C74D3111FDDEdb4601f8e98974f3842b",
@@ -23234,7 +23762,9 @@
         "longest_loss_streak": 5,
         "volume": 55.92574257425743,
         "volume_at": "2026-11-23T02:58:58Z",
-        "leaderboard": 6994.993424676102
+        "leaderboard": 6994.993424676102,
+        "points": 11782.089767048978,
+        "points_rank": 21
       },
       {
         "address": "0xd07366C644592eCE7d267a070D2Ab5c9e8137192",
@@ -23248,7 +23778,9 @@
         "longest_loss_streak": 4,
         "volume": 11.774699144017987,
         "volume_at": "2026-11-23T02:58:58Z",
-        "leaderboard": 0.0
+        "leaderboard": 0.0,
+        "points": 26.491453737918754,
+        "points_rank": 431
       },
       {
         "address": "0xaCe96E1905d61a0985eefCD7370Df59B2268ec3d",
@@ -23262,7 +23794,9 @@
         "longest_loss_streak": 3,
         "volume": 19.625084691190324,
         "volume_at": "2026-11-23T02:58:58Z",
-        "leaderboard": 0.0
+        "leaderboard": 0.0,
+        "points": 40.82695355538179,
+        "points_rank": 387
       },
       {
         "address": "0x3166c0626B7403C5e22359FAE6eEb613ECcC451b",
@@ -23276,7 +23810,9 @@
         "longest_loss_streak": 6,
         "volume": 23.55018328426469,
         "volume_at": "2026-11-23T02:58:58Z",
-        "leaderboard": 0.0
+        "leaderboard": 0.0,
+        "points": 47.44022805021976,
+        "points_rank": 367
       },
       {
         "address": "0xac1F8Ea0de34642c674ff03c103fD03bebB738c4",
@@ -23290,7 +23826,9 @@
         "longest_loss_streak": 12,
         "volume": 23.549429686312664,
         "volume_at": "2026-11-23T02:58:58Z",
-        "leaderboard": 0.0
+        "leaderboard": 0.0,
+        "points": 47.438801633365934,
+        "points_rank": 368
       },
       {
         "address": "0x9529C3c2125BCA32481fd4b821808986aF7Bd2fB",
@@ -23304,7 +23842,9 @@
         "longest_loss_streak": 2,
         "volume": 19.624472407400102,
         "volume_at": "2026-11-23T02:58:58Z",
-        "leaderboard": 0.0
+        "leaderboard": 0.0,
+        "points": 39.71682190248931,
+        "points_rank": 388
       },
       {
         "address": "0xeE0C6696373ca4b788e41ef7292BD12A98571d2c",
@@ -23318,7 +23858,9 @@
         "longest_loss_streak": 9,
         "volume": 44.157747546736104,
         "volume_at": "2026-11-23T02:58:58Z",
-        "leaderboard": 0.0
+        "leaderboard": 0.0,
+        "points": 83.82422552820096,
+        "points_rank": 319
       },
       {
         "address": "0xFBf60EE0E33ffC6C267BC40fa0625183741F6645",
@@ -23332,7 +23874,9 @@
         "longest_loss_streak": 1,
         "volume": 51.023753856114865,
         "volume_at": "2026-11-23T02:58:58Z",
-        "leaderboard": 0.0
+        "leaderboard": 0.0,
+        "points": 77.09628755239588,
+        "points_rank": 324
       },
       {
         "address": "0x7BEeDc920006059f1bf0e867fcEd1F308Ad54987",
@@ -23346,7 +23890,9 @@
         "longest_loss_streak": 4,
         "volume": 20.606135617710407,
         "volume_at": "2026-11-23T02:58:58Z",
-        "leaderboard": 0.0
+        "leaderboard": 0.0,
+        "points": 41.92553253008379,
+        "points_rank": 381
       },
       {
         "address": "0xE8F51102F83D9ccE11d2cC7E5B8e46F8E9833926",
@@ -23360,7 +23906,9 @@
         "longest_loss_streak": 5,
         "volume": 30.41808922951016,
         "volume_at": "2026-11-23T02:58:58Z",
-        "leaderboard": 0.0
+        "leaderboard": 0.0,
+        "points": 59.56573233222359,
+        "points_rank": 344
       },
       {
         "address": "0x863FbB5d502275269d50c586296Fc2EC078Ad3d6",
@@ -23374,7 +23922,9 @@
         "longest_loss_streak": 4,
         "volume": 58.87373121476357,
         "volume_at": "2026-11-23T02:58:58Z",
-        "leaderboard": 0.0
+        "leaderboard": 0.0,
+        "points": 90.3220431305604,
+        "points_rank": 305
       },
       {
         "address": "0xc8f78d56b462d03b5689088C1180d914bae60ab9",
@@ -23388,7 +23938,9 @@
         "longest_loss_streak": 5,
         "volume": 88.30995314497659,
         "volume_at": "2026-11-23T02:58:58Z",
-        "leaderboard": 0.0
+        "leaderboard": 0.0,
+        "points": 162.0939735923243,
+        "points_rank": 246
       },
       {
         "address": "0x6736164a1648e09Fc55152d8Dd3b280a8E29cEA1",
@@ -23402,7 +23954,9 @@
         "longest_loss_streak": 2,
         "volume": 54.948601245442546,
         "volume_at": "2026-11-23T02:58:58Z",
-        "leaderboard": 0.0
+        "leaderboard": 0.0,
+        "points": 83.70898064912014,
+        "points_rank": 320
       },
       {
         "address": "0x3ED90B0e17A797c171811991bdb7e7fc09552B57",
@@ -23416,7 +23970,9 @@
         "longest_loss_streak": 9,
         "volume": 36.633663366336634,
         "volume_at": "2026-11-23T02:58:58Z",
-        "leaderboard": 0.0
+        "leaderboard": 0.0,
+        "points": 106.43796599306745,
+        "points_rank": 282
       },
       {
         "address": "0xd6F5392E328c6cf703029237D07CCc9d0bD9e79f",
@@ -23430,7 +23986,9 @@
         "longest_loss_streak": 4,
         "volume": 22.568143267756525,
         "volume_at": "2026-11-23T02:58:58Z",
-        "leaderboard": 0.0
+        "leaderboard": 0.0,
+        "points": 46.339958953855955,
+        "points_rank": 373
       },
       {
         "address": "0x5bD667f1B4A05E50aF59bEe33a7fbb501D9A49d4",
@@ -23444,7 +24002,9 @@
         "longest_loss_streak": 7,
         "volume": 16.68077014763671,
         "volume_at": "2026-11-23T02:58:58Z",
-        "leaderboard": 0.0
+        "leaderboard": 0.0,
+        "points": 54.630916328497165,
+        "points_rank": 356
       },
       {
         "address": "0xc07F4a8747ed31cd18495D6B14eb8D60e71f7f33",
@@ -23458,7 +24018,9 @@
         "longest_loss_streak": 6,
         "volume": 16.681084136482255,
         "volume_at": "2026-11-23T02:58:58Z",
-        "leaderboard": 0.0
+        "leaderboard": 0.0,
+        "points": 36.42115666324606,
+        "points_rank": 398
       },
       {
         "address": "0x94eA9ee5C052eBC1F795Ca099846ffe79FDfa0F0",
@@ -23472,7 +24034,9 @@
         "longest_loss_streak": 9,
         "volume": 34.343313394590886,
         "volume_at": "2026-11-23T02:58:58Z",
-        "leaderboard": 0.0
+        "leaderboard": 0.0,
+        "points": 67.28816978488466,
+        "points_rank": 333
       },
       {
         "address": "0xa4BBaBdD58FCc4c2B4Effb5550095DE997420868",
@@ -23486,7 +24050,9 @@
         "longest_loss_streak": 6,
         "volume": 19.13385274541665,
         "volume_at": "2026-11-23T02:58:58Z",
-        "leaderboard": 0.0
+        "leaderboard": 0.0,
+        "points": 40.83081044363929,
+        "points_rank": 386
       },
       {
         "address": "0x0e876b29E07DF43d028492e5fe42b99397978546",
@@ -23500,7 +24066,9 @@
         "longest_loss_streak": 2,
         "volume": 14.718432801178931,
         "volume_at": "2026-11-23T02:58:58Z",
-        "leaderboard": 0.0
+        "leaderboard": 0.0,
+        "points": 33.114449288472606,
+        "points_rank": 410
       },
       {
         "address": "0x128c8c2F9F0E8f15a43e82025d3e80763512E410",
@@ -23514,7 +24082,9 @@
         "longest_loss_streak": 3,
         "volume": 14.718699698525187,
         "volume_at": "2026-11-23T02:58:58Z",
-        "leaderboard": 0.0
+        "leaderboard": 0.0,
+        "points": 33.115048247822486,
+        "points_rank": 409
       },
       {
         "address": "0x71Eb44a84C5dc6Af27e81262F19FA92bd45ac57A",
@@ -23528,7 +24098,9 @@
         "longest_loss_streak": 4,
         "volume": 14.718966587330787,
         "volume_at": "2026-11-23T02:58:58Z",
-        "leaderboard": 0.0
+        "leaderboard": 0.0,
+        "points": 33.11564718800581,
+        "points_rank": 408
       },
       {
         "address": "0x044f457963D8716db2A361AB5846585A52aCbc03",
@@ -23542,7 +24114,9 @@
         "longest_loss_streak": 5,
         "volume": 93.21599274642529,
         "volume_at": "2026-11-23T02:58:58Z",
-        "leaderboard": 0.0
+        "leaderboard": 0.0,
+        "points": 170.91440858460194,
+        "points_rank": 240
       },
       {
         "address": "0x6b9b5A0b9be44CFa9f7543a3a65F257f982D9628",
@@ -23556,7 +24130,9 @@
         "longest_loss_streak": 4,
         "volume": 129.52186328608602,
         "volume_at": "2026-11-23T02:58:58Z",
-        "leaderboard": 0.0
+        "leaderboard": 0.0,
+        "points": 215.79491500936874,
+        "points_rank": 216
       },
       {
         "address": "0x884CF8612403c1e5acc8A100478F21d98e1DfE5e",
@@ -23570,7 +24146,9 @@
         "longest_loss_streak": 6,
         "volume": 49.062201494129894,
         "volume_at": "2026-11-23T02:58:58Z",
-        "leaderboard": 0.0
+        "leaderboard": 0.0,
+        "points": 93.7505127662157,
+        "points_rank": 296
       },
       {
         "address": "0x257EEd10cEB853afa5c2c4df853A7AE27C01f4Dd",
@@ -23584,7 +24162,9 @@
         "longest_loss_streak": 3,
         "volume": 17.66214213845895,
         "volume_at": "2026-11-23T02:58:58Z",
-        "leaderboard": 0.0
+        "leaderboard": 0.0,
+        "points": 37.27843540667899,
+        "points_rank": 396
       },
       {
         "address": "0x414461a3E90F11EC9272e4a0616Cb4c9F953931F",
@@ -23598,7 +24178,9 @@
         "longest_loss_streak": 10,
         "volume": 27.474983555214887,
         "volume_at": "2026-11-23T02:58:58Z",
-        "leaderboard": 0.0
+        "leaderboard": 0.0,
+        "points": 56.270648326419895,
+        "points_rank": 351
       },
       {
         "address": "0x4aA29E16FCd443C6f98C68b78FC3F2d02e5291E3",
@@ -23612,7 +24194,9 @@
         "longest_loss_streak": 4,
         "volume": 18.64313104308435,
         "volume_at": "2026-11-23T02:58:58Z",
-        "leaderboard": 0.0
+        "leaderboard": 0.0,
+        "points": 40.83565353051498,
+        "points_rank": 385
       },
       {
         "address": "0x8f1601710ed5196A5A27a62ffAa79Fd773Af2144",
@@ -23626,7 +24210,9 @@
         "longest_loss_streak": 4,
         "volume": 16.68061315336449,
         "volume_at": "2026-11-23T02:58:58Z",
-        "leaderboard": 0.0
+        "leaderboard": 0.0,
+        "points": 37.52908676645503,
+        "points_rank": 393
       },
       {
         "address": "0x59B7eCfA9298a2B69F6CD048ebCDcFa9374115D1",
@@ -23640,7 +24226,9 @@
         "longest_loss_streak": 4,
         "volume": 16.680613153364526,
         "volume_at": "2026-11-23T02:58:58Z",
-        "leaderboard": 0.0
+        "leaderboard": 0.0,
+        "points": 37.52908676645511,
+        "points_rank": 392
       },
       {
         "address": "0xcf32187409C9037350fC0bA33d707BC9Ea8910dA",
@@ -23654,7 +24242,9 @@
         "longest_loss_streak": 8,
         "volume": 39.603960396039604,
         "volume_at": "2026-11-23T02:58:58Z",
-        "leaderboard": 1063.939301626569
+        "leaderboard": 1063.939301626569,
+        "points": 1837.0173365165758,
+        "points_rank": 75
       },
       {
         "address": "0xDEA56C9E80E634Ee59e86c9D5a7d0e9368d457f7",
@@ -23668,7 +24258,9 @@
         "longest_loss_streak": 4,
         "volume": 42.31881188118812,
         "volume_at": "2026-11-23T02:58:58Z",
-        "leaderboard": 1995.1877283215817
+        "leaderboard": 1995.1877283215817,
+        "points": 3409.573130685165,
+        "points_rank": 55
       },
       {
         "address": "0xa581601735Dc2a5EcBd70CaddDcB01b866135e5E",
@@ -23682,7 +24274,9 @@
         "longest_loss_streak": 3,
         "volume": 53.967157826409654,
         "volume_at": "2026-11-23T02:58:58Z",
-        "leaderboard": 0.0
+        "leaderboard": 0.0,
+        "points": 103.67720371922037,
+        "points_rank": 284
       },
       {
         "address": "0x6Ab942F14e416768711C13E392EB8C15E4d9b708",
@@ -23696,7 +24290,9 @@
         "longest_loss_streak": 12,
         "volume": 342.83960396039606,
         "volume_at": "2026-11-23T02:58:58Z",
-        "leaderboard": 342.83960396039606
+        "leaderboard": 342.83960396039606,
+        "points": 911.7975094931751,
+        "points_rank": 114
       },
       {
         "address": "0x2B24FBca79B06cEBecF50CF6B2e6c11A64F2AAB4",
@@ -23710,7 +24306,9 @@
         "longest_loss_streak": 6,
         "volume": 25.51209672227399,
         "volume_at": "2026-11-23T02:58:58Z",
-        "leaderboard": 0.0
+        "leaderboard": 0.0,
+        "points": 54.07222300949397,
+        "points_rank": 358
       },
       {
         "address": "0x4eD9f7462777A13c8D7C082A179a3485ea69A0aa",
@@ -23724,7 +24322,9 @@
         "longest_loss_streak": 5,
         "volume": 128.56244647656536,
         "volume_at": "2026-11-23T02:58:58Z",
-        "leaderboard": 0.0
+        "leaderboard": 0.0,
+        "points": 236.01641801749088,
+        "points_rank": 209
       },
       {
         "address": "0x7d513Caf52da4f2A7166764ac22CdC0A894d8ee9",
@@ -23738,7 +24338,9 @@
         "longest_loss_streak": 8,
         "volume": 51.02906653817281,
         "volume_at": "2026-11-23T02:58:58Z",
-        "leaderboard": 0.0
+        "leaderboard": 0.0,
+        "points": 98.17325577716856,
+        "points_rank": 289
       },
       {
         "address": "0x0e91FF2a17aA570108AC8c7EE0C963e838DdFC2b",
@@ -23752,7 +24354,9 @@
         "longest_loss_streak": 6,
         "volume": 22.568127571695335,
         "volume_at": "2026-11-23T02:58:58Z",
-        "leaderboard": 0.0
+        "leaderboard": 0.0,
+        "points": 48.55752717425202,
+        "points_rank": 366
       },
       {
         "address": "0xb655823e10A844789d5ac8ADaeED51475e63943C",
@@ -23766,7 +24370,9 @@
         "longest_loss_streak": 22,
         "volume": 62.800179960486865,
         "volume_at": "2026-11-23T02:58:58Z",
-        "leaderboard": 0.0
+        "leaderboard": 0.0,
+        "points": 121.33211610550624,
+        "points_rank": 269
       },
       {
         "address": "0xBb392E3812D8103ad611C720F85a7bf492854d1d",
@@ -23780,7 +24386,9 @@
         "longest_loss_streak": 4,
         "volume": 104.00956246025608,
         "volume_at": "2026-11-23T02:58:58Z",
-        "leaderboard": 0.0
+        "leaderboard": 0.0,
+        "points": 191.8716002118779,
+        "points_rank": 222
       },
       {
         "address": "0xE7563F50cbBD0997f3e87518c207Cc20780Bc43c",
@@ -23794,7 +24402,9 @@
         "longest_loss_streak": 2,
         "volume": 23.549413988367476,
         "volume_at": "2026-11-23T02:58:58Z",
-        "leaderboard": 0.0
+        "leaderboard": 0.0,
+        "points": 50.76528630889722,
+        "points_rank": 364
       },
       {
         "address": "0x20763D5aa8d5d5f159f74Dc8D6D9D288915347ec",
@@ -23808,7 +24418,9 @@
         "longest_loss_streak": 6,
         "volume": 54.94867975106855,
         "volume_at": "2026-11-23T02:58:58Z",
-        "leaderboard": 0.0
+        "leaderboard": 0.0,
+        "points": 106.9945490277451,
+        "points_rank": 281
       },
       {
         "address": "0xf579F2f7D3A2a9F1817Ca507D95e59212219b0Bb",
@@ -23822,7 +24434,9 @@
         "longest_loss_streak": 2,
         "volume": 21.587170852188045,
         "volume_at": "2026-11-23T02:58:58Z",
-        "leaderboard": 0.0
+        "leaderboard": 0.0,
+        "points": 46.35050793382204,
+        "points_rank": 372
       },
       {
         "address": "0x8609c90694DAfD54Bef6ae44CC17110cD3EF401d",
@@ -23836,7 +24450,9 @@
         "longest_loss_streak": 2,
         "volume": 19.624472407400102,
         "volume_at": "2026-11-23T02:58:58Z",
-        "leaderboard": 0.0
+        "leaderboard": 0.0,
+        "points": 44.152364176021166,
+        "points_rank": 376
       },
       {
         "address": "0x37Dc6564377829f58f0F61F14186FdD1e38455B1",
@@ -23850,7 +24466,9 @@
         "longest_loss_streak": 9,
         "volume": 29.440586346310866,
         "volume_at": "2026-11-23T02:58:58Z",
-        "leaderboard": 0.0
+        "leaderboard": 0.0,
+        "points": 61.80105313531039,
+        "points_rank": 339
       },
       {
         "address": "0x2F79fe488eC718224D6aACaa5E320484449aFF5D",
@@ -23864,7 +24482,9 @@
         "longest_loss_streak": 4,
         "volume": 54.94908793456873,
         "volume_at": "2026-11-23T02:58:58Z",
-        "leaderboard": 0.0
+        "leaderboard": 0.0,
+        "points": 108.1041344003792,
+        "points_rank": 279
       },
       {
         "address": "0xFf5dA01c242E35Fb313d682C6c1aac6cD979Fcf6",
@@ -23878,7 +24498,9 @@
         "longest_loss_streak": 4,
         "volume": 157.9797659873001,
         "volume_at": "2026-11-23T02:58:58Z",
-        "leaderboard": 0.0
+        "leaderboard": 0.0,
+        "points": 248.41920245910353,
+        "points_rank": 206
       },
       {
         "address": "0x2ADFe026eC7bD117Cf4d498826AEc9c5Dc549674",
@@ -23892,7 +24514,9 @@
         "longest_loss_streak": 4,
         "volume": 52.98660928562969,
         "volume_at": "2026-11-23T02:58:58Z",
-        "leaderboard": 0.0
+        "leaderboard": 0.0,
+        "points": 90.38292439953163,
+        "points_rank": 304
       },
       {
         "address": "0x68C99DDAa15f0E5eF268AD4F0326fF6172526505",
@@ -23906,7 +24530,9 @@
         "longest_loss_streak": 3,
         "volume": 52.98675058183109,
         "volume_at": "2026-11-23T02:58:58Z",
-        "leaderboard": 0.0
+        "leaderboard": 0.0,
+        "points": 90.38306497390957,
+        "points_rank": 303
       },
       {
         "address": "0xcbB0ac99ed673CA783E681f323c27B2Fc9A4b2f4",
@@ -23920,7 +24546,9 @@
         "longest_loss_streak": 2,
         "volume": 51.02384805534084,
         "volume_at": "2026-11-23T02:58:58Z",
-        "leaderboard": 0.0
+        "leaderboard": 0.0,
+        "points": 85.43472188732282,
+        "points_rank": 316
       },
       {
         "address": "0x1191A150efe5AdA1D881aF9Cd887f9C2b1627EeC",
@@ -23934,7 +24562,9 @@
         "longest_loss_streak": 8,
         "volume": 114.80849827010336,
         "volume_at": "2026-11-23T02:58:58Z",
-        "leaderboard": 0.0
+        "leaderboard": 0.0,
+        "points": 213.9459873562082,
+        "points_rank": 219
       },
       {
         "address": "0x9dC7df1C8035E89dA92a032821DA0B5Ba1c7A8e4",
@@ -23948,7 +24578,9 @@
         "longest_loss_streak": 8,
         "volume": 83.40774430836402,
         "volume_at": "2026-11-23T02:58:58Z",
-        "leaderboard": 0.0
+        "leaderboard": 0.0,
+        "points": 156.60623706086955,
+        "points_rank": 250
       },
       {
         "address": "0xeAFbc52e5335d26eC60D3A126C1eB2cF21fdC908",
@@ -23962,7 +24594,9 @@
         "longest_loss_streak": 7,
         "volume": 101.06693090668355,
         "volume_at": "2026-11-23T02:58:58Z",
-        "leaderboard": 0.0
+        "leaderboard": 0.0,
+        "points": 187.46821892232768,
+        "points_rank": 227
       },
       {
         "address": "0xa39cfFd1DEDe4Ce114061567Dba5bF6426fDec39",
@@ -23976,7 +24610,9 @@
         "longest_loss_streak": 9,
         "volume": 133.16534653465345,
         "volume_at": "2026-11-23T02:58:58Z",
-        "leaderboard": 3837.0470961714414
+        "leaderboard": 3837.0470961714414,
+        "points": 4387.148528187363,
+        "points_rank": 48
       },
       {
         "address": "0xaA8cFCe639867448c85996361cB8bd6b38eDEf77",
@@ -23990,7 +24626,9 @@
         "longest_loss_streak": 2,
         "volume": 30.41780663484675,
         "volume_at": "2026-11-23T02:58:58Z",
-        "leaderboard": 0.0
+        "leaderboard": 0.0,
+        "points": 65.10932740631446,
+        "points_rank": 337
       },
       {
         "address": "0x5DD3e3Ce5EB5E5af0c8E5164cEAcA04cA94A2e50",
@@ -24004,7 +24642,9 @@
         "longest_loss_streak": 5,
         "volume": 51.024746053564364,
         "volume_at": "2026-11-23T02:58:58Z",
-        "leaderboard": 0.0
+        "leaderboard": 0.0,
+        "points": 101.49260751603843,
+        "points_rank": 287
       },
       {
         "address": "0xb655ae3Da914Ea13e040069Ec447Cc411d8bE4De",
@@ -24018,7 +24658,9 @@
         "longest_loss_streak": 6,
         "volume": 76.5381505701972,
         "volume_at": "2026-11-23T02:58:58Z",
-        "leaderboard": 0.0
+        "leaderboard": 0.0,
+        "points": 144.47753644935918,
+        "points_rank": 258
       },
       {
         "address": "0xa1053a16cbC9c988cf4802cF550895c5bE66B142",
@@ -24032,7 +24674,9 @@
         "longest_loss_streak": 8,
         "volume": 100.08820664600695,
         "volume_at": "2026-11-23T02:58:58Z",
-        "leaderboard": 0.0
+        "leaderboard": 0.0,
+        "points": 190.81020592765842,
+        "points_rank": 223
       },
       {
         "address": "0x3564C8BD066Ec0755a625B5153c790DDdf9042Cb",
@@ -24046,7 +24690,9 @@
         "longest_loss_streak": 5,
         "volume": 51.02855598841711,
         "volume_at": "2026-11-23T02:58:58Z",
-        "leaderboard": 0.0
+        "leaderboard": 0.0,
+        "points": 101.50126704884266,
+        "points_rank": 286
       },
       {
         "address": "0x131E0255527249A61e20E9c32c1e03DD00c1212C",
@@ -24060,7 +24706,9 @@
         "longest_loss_streak": 17,
         "volume": 710.5445544554456,
         "volume_at": "2026-11-23T02:58:58Z",
-        "leaderboard": 710.5445544554456
+        "leaderboard": 710.5445544554456,
+        "points": 1905.4724243265173,
+        "points_rank": 72
       },
       {
         "address": "0xc6AbC4CbC081c91134d398c16e3205184ea55DfD",
@@ -24074,7 +24722,9 @@
         "longest_loss_streak": 6,
         "volume": 57.90090685652657,
         "volume_at": "2026-11-23T02:58:58Z",
-        "leaderboard": 0.0
+        "leaderboard": 0.0,
+        "points": 112.52463501209405,
+        "points_rank": 273
       },
       {
         "address": "0x0652Df4B02e43e64D289DcBa90b017f40038F6ae",
@@ -24088,7 +24738,9 @@
         "longest_loss_streak": 5,
         "volume": 69.66668865259123,
         "volume_at": "2026-11-23T02:58:58Z",
-        "leaderboard": 0.0
+        "leaderboard": 0.0,
+        "points": 134.56395898451436,
+        "points_rank": 263
       },
       {
         "address": "0x7A957C9EE8362Cf5C176a427164c73115B7e1b8A",
@@ -24102,7 +24754,9 @@
         "longest_loss_streak": 12,
         "volume": 203.12901245513763,
         "volume_at": "2026-11-23T02:58:58Z",
-        "leaderboard": 203.12901245513763
+        "leaderboard": 203.12901245513763,
+        "points": 369.4091866686052,
+        "points_rank": 183
       },
       {
         "address": "0xe534F1bfA07A69e656C7a3bC9cBBed19D0A89680",
@@ -24116,7 +24770,9 @@
         "longest_loss_streak": 3,
         "volume": 25.511468738905815,
         "volume_at": "2026-11-23T02:58:58Z",
-        "leaderboard": 0.0
+        "leaderboard": 0.0,
+        "points": 57.39729831809448,
+        "points_rank": 348
       },
       {
         "address": "0x026Bab1738E5A8cE4111e1Ece9F6e63c91181530",
@@ -24130,7 +24786,9 @@
         "longest_loss_streak": 5,
         "volume": 86.34783558733487,
         "volume_at": "2026-11-23T02:58:58Z",
-        "leaderboard": 0.0
+        "leaderboard": 0.0,
+        "points": 157.697524940187,
+        "points_rank": 249
       },
       {
         "address": "0x72c9ec7218d36e92bADbECCFA490eAAb3Ac22946",
@@ -24144,7 +24802,9 @@
         "longest_loss_streak": 3,
         "volume": 98.12149856021459,
         "volume_at": "2026-11-23T02:58:58Z",
-        "leaderboard": 0.0
+        "leaderboard": 0.0,
+        "points": 187.49524891146115,
+        "points_rank": 226
       },
       {
         "address": "0x208acC5B867ABAbF0F68f28bECeebA67789C131A",
@@ -24158,7 +24818,9 @@
         "longest_loss_streak": 7,
         "volume": 80.07176288853705,
         "volume_at": "2026-11-23T02:58:58Z",
-        "leaderboard": 0.0
+        "leaderboard": 0.0,
+        "points": 153.75938605780613,
+        "points_rank": 254
       },
       {
         "address": "0x89dDC4e1e92C12d3bd05c6D37fB799961D0c0A11",
@@ -24172,7 +24834,9 @@
         "longest_loss_streak": 4,
         "volume": 274.7416717289259,
         "volume_at": "2026-11-23T02:58:58Z",
-        "leaderboard": 274.7416717289259
+        "leaderboard": 274.7416717289259,
+        "points": 490.6163063253374,
+        "points_rank": 174
       },
       {
         "address": "0xd01458c3DD266e0dc5236721686Bb414A4c3BB6e",
@@ -24186,7 +24850,9 @@
         "longest_loss_streak": 8,
         "volume": 383.68485722829,
         "volume_at": "2026-11-23T02:58:58Z",
-        "leaderboard": 383.68485722829
+        "leaderboard": 383.68485722829,
+        "points": 680.3819614410146,
+        "points_rank": 143
       },
       {
         "address": "0xc125051F5CD857b06cBbEF92192f6826e5a4d101",
@@ -24200,7 +24866,9 @@
         "longest_loss_streak": 9,
         "volume": 86.34819668466065,
         "volume_at": "2026-11-23T02:58:58Z",
-        "leaderboard": 0.0
+        "leaderboard": 0.0,
+        "points": 159.99761956791053,
+        "points_rank": 247
       },
       {
         "address": "0xF098Ed4AFCCcf753441E8A6FA188Eb9422E3fB4b",
@@ -24214,7 +24882,9 @@
         "longest_loss_streak": 7,
         "volume": 32.38037947371734,
         "volume_at": "2026-11-23T02:58:58Z",
-        "leaderboard": 0.0
+        "leaderboard": 0.0,
+        "points": 70.63374449287973,
+        "points_rank": 331
       },
       {
         "address": "0x1913064765fA4E0762d89792964331f7B424d9d2",
@@ -24228,7 +24898,9 @@
         "longest_loss_streak": 6,
         "volume": 48.080035895266306,
         "volume_at": "2026-11-23T02:58:58Z",
-        "leaderboard": 0.0
+        "leaderboard": 0.0,
+        "points": 84.7277314571241,
+        "points_rank": 317
       },
       {
         "address": "0x3B50bcfA9a409d6008c5637615B36aFE24986A39",
@@ -24242,7 +24914,9 @@
         "longest_loss_streak": 6,
         "volume": 53.96742471772723,
         "volume_at": "2026-11-23T02:58:58Z",
-        "leaderboard": 0.0
+        "leaderboard": 0.0,
+        "points": 107.6409905021232,
+        "points_rank": 280
       },
       {
         "address": "0x026267A6968cEd2Af4fa7F27e508D9860bA94D4e",
@@ -24256,7 +24930,9 @@
         "longest_loss_streak": 9,
         "volume": 471.96978596580425,
         "volume_at": "2026-11-23T02:58:58Z",
-        "leaderboard": 471.96978596580425
+        "leaderboard": 471.96978596580425,
+        "points": 844.5361967540698,
+        "points_rank": 121
       },
       {
         "address": "0x9e2395Cd0Fbd19c901500697a3A5FE71B623C37f",
@@ -24270,7 +24946,9 @@
         "longest_loss_streak": 9,
         "volume": 72.61522635271568,
         "volume_at": "2026-11-23T02:58:58Z",
-        "leaderboard": 0.0
+        "leaderboard": 0.0,
+        "points": 140.08617137940027,
+        "points_rank": 261
       },
       {
         "address": "0xe729063AA2Fa6A2Aa67B0222d9beDdd0Cf1Ba538",
@@ -24284,7 +24962,9 @@
         "longest_loss_streak": 10,
         "volume": 398.01683168316833,
         "volume_at": "2026-11-23T02:58:58Z",
-        "leaderboard": 398.01683168316833
+        "leaderboard": 398.01683168316833,
+        "points": 1059.3854106528554,
+        "points_rank": 101
       },
       {
         "address": "0xf5AE9f26c1aBCD887Ab6dA550dD8840d4ad27F36",
@@ -24298,7 +24978,9 @@
         "longest_loss_streak": 4,
         "volume": 42.192615675659034,
         "volume_at": "2026-11-23T02:58:58Z",
-        "leaderboard": 0.0
+        "leaderboard": 0.0,
+        "points": 88.27461377450452,
+        "points_rank": 310
       },
       {
         "address": "0x366ea9e1B43F621aa60Cc50b134eD6B4D9f93747",
@@ -24312,7 +24994,9 @@
         "longest_loss_streak": 9,
         "volume": 39.248856898319296,
         "volume_at": "2026-11-23T02:58:58Z",
-        "leaderboard": 0.0
+        "leaderboard": 0.0,
+        "points": 81.6515618511915,
+        "points_rank": 322
       },
       {
         "address": "0xEc3c64F2b7832A2391beA7f34576832000C2C832",
@@ -24326,7 +25010,9 @@
         "longest_loss_streak": 6,
         "volume": 79.20792079207921,
         "volume_at": "2026-11-23T02:58:58Z",
-        "leaderboard": 197.9022345508048
+        "leaderboard": 197.9022345508048,
+        "points": 435.5329424336173,
+        "points_rank": 180
       },
       {
         "address": "0x54fc7932e8D5590067581C10d58ab75467139F7A",
@@ -24340,7 +25026,9 @@
         "longest_loss_streak": 5,
         "volume": 371.2029702970297,
         "volume_at": "2026-11-23T02:58:58Z",
-        "leaderboard": 371.2029702970297
+        "leaderboard": 371.2029702970297,
+        "points": 1005.6658169397485,
+        "points_rank": 109
       },
       {
         "address": "0x4340dd157974fc18b59698888366998C7489B536",
@@ -24354,7 +25042,9 @@
         "longest_loss_streak": 2,
         "volume": 29.436567312638083,
         "volume_at": "2026-11-23T02:58:58Z",
-        "leaderboard": 0.0
+        "leaderboard": 0.0,
+        "points": 66.22822916820382,
+        "points_rank": 334
       },
       {
         "address": "0x9000EA69C13676AE6c1035AAf4808e620997eCE8",
@@ -24368,7 +25058,9 @@
         "longest_loss_streak": 15,
         "volume": 98.12314701514318,
         "volume_at": "2026-11-23T02:58:58Z",
-        "leaderboard": 0.0
+        "leaderboard": 0.0,
+        "points": 185.28115068029751,
+        "points_rank": 229
       },
       {
         "address": "0x4fF958D019F9E37162dD6bf5aeb083C1B4f8dF1F",
@@ -24382,7 +25074,9 @@
         "longest_loss_streak": 7,
         "volume": 54.95755006182898,
         "volume_at": "2026-11-23T02:58:58Z",
-        "leaderboard": 0.0
+        "leaderboard": 0.0,
+        "points": 109.2300641739879,
+        "points_rank": 278
       },
       {
         "address": "0xD7cB433761977d7424A3DE3Fef1035D4e366ab78",
@@ -24396,7 +25090,9 @@
         "longest_loss_streak": 3,
         "volume": 84.38546684121908,
         "volume_at": "2026-11-23T02:58:58Z",
-        "leaderboard": 0.0
+        "leaderboard": 0.0,
+        "points": 136.63190550719705,
+        "points_rank": 262
       },
       {
         "address": "0xEEa47490e5C905fCaF1bD6d62600b59901aD8343",
@@ -24410,7 +25106,9 @@
         "longest_loss_streak": 7,
         "volume": 48.07962770699391,
         "volume_at": "2026-11-23T02:58:58Z",
-        "leaderboard": 0.0
+        "leaderboard": 0.0,
+        "points": 99.30192675020471,
+        "points_rank": 288
       },
       {
         "address": "0x0eCAC276f5e583ec639F262A05c784Ed1dEF5115",
@@ -24424,7 +25122,9 @@
         "longest_loss_streak": 5,
         "volume": 499.31354633004105,
         "volume_at": "2026-11-23T02:58:58Z",
-        "leaderboard": 499.31354633004105
+        "leaderboard": 499.31354633004105,
+        "points": 766.8671389341546,
+        "points_rank": 135
       },
       {
         "address": "0x28106d33D9b56CD311AcfdFD4E01fc8035e760Da",
@@ -24438,7 +25138,9 @@
         "longest_loss_streak": 8,
         "volume": 78.49873741610256,
         "volume_at": "2026-11-23T02:58:58Z",
-        "leaderboard": 0.0
+        "leaderboard": 0.0,
+        "points": 154.43442457623965,
+        "points_rank": 253
       },
       {
         "address": "0x9e0bAbc5417917D0DeC2E2f7fD6FD494f4Ab4c54",
@@ -24452,7 +25154,9 @@
         "longest_loss_streak": 5,
         "volume": 90.27189799193849,
         "volume_at": "2026-11-23T02:58:58Z",
-        "leaderboard": 0.0
+        "leaderboard": 0.0,
+        "points": 175.37874346658452,
+        "points_rank": 238
       },
       {
         "address": "0x99fE8C984910571d478E730154Eb89dB1753478f",
@@ -24466,7 +25170,9 @@
         "longest_loss_streak": 4,
         "volume": 323.7995715395331,
         "volume_at": "2026-11-23T02:58:58Z",
-        "leaderboard": 323.7995715395331
+        "leaderboard": 323.7995715395331,
+        "points": 584.3586658277923,
+        "points_rank": 158
       },
       {
         "address": "0xBc13F10b9Ac96124F83f1e7112ca4CB7638476E4",
@@ -24480,7 +25186,9 @@
         "longest_loss_streak": 5,
         "volume": 500.41862218503155,
         "volume_at": "2026-11-23T02:58:58Z",
-        "leaderboard": 500.41862218503155
+        "leaderboard": 500.41862218503155,
+        "points": 904.1100331234768,
+        "points_rank": 116
       },
       {
         "address": "0xdf8Ae654FBcCE49E293b90dd2d34f27632C6d99C",
@@ -24494,7 +25202,9 @@
         "longest_loss_streak": 4,
         "volume": 40.230105636858525,
         "volume_at": "2026-11-23T02:58:58Z",
-        "leaderboard": 0.0
+        "leaderboard": 0.0,
+        "points": 87.185721030213,
+        "points_rank": 313
       },
       {
         "address": "0x2Bd82F0b4FAA8140156c84d4a97fb13490F3ddf0",
@@ -24508,7 +25218,9 @@
         "longest_loss_streak": 15,
         "volume": 105.7,
         "volume_at": "2026-11-23T02:58:58Z",
-        "leaderboard": 0.0
+        "leaderboard": 0.0,
+        "points": 338.53596130727396,
+        "points_rank": 188
       },
       {
         "address": "0xC8DA00027649255524E22e12f52f384246881bD9",
@@ -24522,7 +25234,9 @@
         "longest_loss_streak": 7,
         "volume": 146.20386584355663,
         "volume_at": "2026-11-23T02:58:58Z",
-        "leaderboard": 0.0
+        "leaderboard": 0.0,
+        "points": 273.49683808714383,
+        "points_rank": 199
       },
       {
         "address": "0x46E38B21715da6B750571aC69D23670d857D56b4",
@@ -24536,7 +25250,9 @@
         "longest_loss_streak": 7,
         "volume": 71.62943419259636,
         "volume_at": "2026-11-23T02:58:58Z",
-        "leaderboard": 0.0
+        "leaderboard": 0.0,
+        "points": 144.5238293145746,
+        "points_rank": 257
       },
       {
         "address": "0xcFe225914348a1d0FB1A24b4a29b16f3381cD3ef",
@@ -24550,7 +25266,9 @@
         "longest_loss_streak": 6,
         "volume": 52.98613829691045,
         "volume_at": "2026-11-23T02:58:58Z",
-        "leaderboard": 0.0
+        "leaderboard": 0.0,
+        "points": 111.44972679697008,
+        "points_rank": 275
       },
       {
         "address": "0x162c75BaF35f9f4734E28552202698F3c88F2574",
@@ -24564,7 +25282,9 @@
         "longest_loss_streak": 9,
         "volume": 187.98892795290303,
         "volume_at": "2026-11-23T02:58:58Z",
-        "leaderboard": 11274.623849206546
+        "leaderboard": 11274.623849206546,
+        "points": 19155.39256051417,
+        "points_rank": 16
       },
       {
         "address": "0xf8475F7A01a2d3c72dfBc133c12e4aF14ddCb5A6",
@@ -24578,7 +25298,9 @@
         "longest_loss_streak": 9,
         "volume": 83.40361524275585,
         "volume_at": "2026-11-23T02:58:58Z",
-        "leaderboard": 0.0
+        "leaderboard": 0.0,
+        "points": 141.3489591724276,
+        "points_rank": 259
       },
       {
         "address": "0x53721212db753E14F0217967e8D34E05F02774B0",
@@ -24592,7 +25314,9 @@
         "longest_loss_streak": 6,
         "volume": 119.71874848616939,
         "volume_at": "2026-11-23T02:58:58Z",
-        "leaderboard": 0.0
+        "leaderboard": 0.0,
+        "points": 228.3207751427739,
+        "points_rank": 212
       },
       {
         "address": "0xfcE2eb83A0142ca302dd7Bc184fB219116fb4dCe",
@@ -24606,7 +25330,9 @@
         "longest_loss_streak": 7,
         "volume": 128.540239323967,
         "volume_at": "2026-11-23T02:58:58Z",
-        "leaderboard": 0.0
+        "leaderboard": 0.0,
+        "points": 242.62679520070944,
+        "points_rank": 207
       },
       {
         "address": "0xc0167fbaFe6AFC6Cee0bb570DD33fb3113e966af",
@@ -24620,7 +25346,9 @@
         "longest_loss_streak": 12,
         "volume": 153.0722303437692,
         "volume_at": "2026-11-23T02:58:58Z",
-        "leaderboard": 0.0
+        "leaderboard": 0.0,
+        "points": 290.05812641557804,
+        "points_rank": 197
       },
       {
         "address": "0x0c1fCC1522350210f0BdDDbf8f27bD816B66EfaD",
@@ -24634,7 +25362,9 @@
         "longest_loss_streak": 13,
         "volume": 483.16831683168317,
         "volume_at": "2026-11-23T02:58:58Z",
-        "leaderboard": 483.16831683168317
+        "leaderboard": 483.16831683168317,
+        "points": 1300.538896977793,
+        "points_rank": 92
       },
       {
         "address": "0xcb6bb88D3a6F8b3227896E198A1e605285B102c7",
@@ -24648,7 +25378,9 @@
         "longest_loss_streak": 12,
         "volume": 937.0664992218091,
         "volume_at": "2026-11-23T02:58:58Z",
-        "leaderboard": 937.0664992218091
+        "leaderboard": 937.0664992218091,
+        "points": 1673.6136073193884,
+        "points_rank": 83
       },
       {
         "address": "0x949174739c0A1c3Cdc4891Fb54c87E1AEA6e9008",
@@ -24662,7 +25394,9 @@
         "longest_loss_streak": 2,
         "volume": 44.15514141047089,
         "volume_at": "2026-11-23T02:58:58Z",
-        "leaderboard": 0.0
+        "leaderboard": 0.0,
+        "points": 95.22584689505833,
+        "points_rank": 293
       },
       {
         "address": "0xDF2c54D5643eED0C580C05040195a7a052c4B7Fd",
@@ -24676,7 +25410,9 @@
         "longest_loss_streak": 7,
         "volume": 142.5742574257426,
         "volume_at": "2026-11-23T02:58:58Z",
-        "leaderboard": 83919.92411362859
+        "leaderboard": 83919.92411362859,
+        "points": 94023.20947609638,
+        "points_rank": 5
       },
       {
         "address": "0xb7092589d0Fda3A10818AAb5a1501Bc1C6f07Fa1",
@@ -24690,7 +25426,9 @@
         "longest_loss_streak": 6,
         "volume": 150.12779480702267,
         "volume_at": "2026-11-23T02:58:58Z",
-        "leaderboard": 0.0
+        "leaderboard": 0.0,
+        "points": 217.14815719019578,
+        "points_rank": 215
       },
       {
         "address": "0xde542d11b8C5250C08C60C33b436890ffADf7C29",
@@ -24704,7 +25442,9 @@
         "longest_loss_streak": 1,
         "volume": 39.248882015483716,
         "volume_at": "2026-11-23T02:58:58Z",
-        "leaderboard": 0.0
+        "leaderboard": 0.0,
+        "points": 88.30458742056322,
+        "points_rank": 309
       },
       {
         "address": "0x33DbfAd343c0D6081CAb18F71Aa5d1187cCad2f4",
@@ -24718,7 +25458,9 @@
         "longest_loss_streak": 7,
         "volume": 317.9148108189566,
         "volume_at": "2026-11-23T02:58:58Z",
-        "leaderboard": 317.9148108189566
+        "leaderboard": 317.9148108189566,
+        "points": 586.6417398605371,
+        "points_rank": 156
       },
       {
         "address": "0xCe73a5E620919208481810c2D77fe8d8cFA4bC1d",
@@ -24732,7 +25474,9 @@
         "longest_loss_streak": 6,
         "volume": 201.1576157833133,
         "volume_at": "2026-11-23T02:58:58Z",
-        "leaderboard": 201.1576157833133
+        "leaderboard": 201.1576157833133,
+        "points": 313.9718130627836,
+        "points_rank": 191
       },
       {
         "address": "0x5416C471Cbc00e97aEE47177B9594C19d7E6C9b7",
@@ -24746,7 +25490,9 @@
         "longest_loss_streak": 7,
         "volume": 263.9475173662079,
         "volume_at": "2026-11-23T02:58:58Z",
-        "leaderboard": 263.9475173662079
+        "leaderboard": 263.9475173662079,
+        "points": 492.94301836162543,
+        "points_rank": 173
       },
       {
         "address": "0x5872B37Fe74498727E8496b16fd94e8eb7b47865",
@@ -24760,7 +25506,9 @@
         "longest_loss_streak": 6,
         "volume": 128.5407307124165,
         "volume_at": "2026-11-23T02:58:58Z",
-        "leaderboard": 0.0
+        "leaderboard": 0.0,
+        "points": 219.42745607554562,
+        "points_rank": 214
       },
       {
         "address": "0x5005EfB178df2B88BE4DF4546ebc2694552928F8",
@@ -24774,7 +25522,9 @@
         "longest_loss_streak": 7,
         "volume": 442.37920792079206,
         "volume_at": "2026-11-23T02:58:58Z",
-        "leaderboard": 4504.558037013306
+        "leaderboard": 4504.558037013306,
+        "points": 8069.5104907514415,
+        "points_rank": 32
       },
       {
         "address": "0x0eF8C3d806F13a4B0d244a24D5FEf21098Ec1104",
@@ -24788,7 +25538,9 @@
         "longest_loss_streak": 5,
         "volume": 64.76112003094478,
         "volume_at": "2026-11-23T02:58:58Z",
-        "leaderboard": 0.0
+        "leaderboard": 0.0,
+        "points": 133.506290087482,
+        "points_rank": 264
       },
       {
         "address": "0x2Ff7016Ac60be2A60f4A5D1F913de7d6D3c99EA3",
@@ -24802,7 +25554,9 @@
         "longest_loss_streak": 11,
         "volume": 374.1434535919281,
         "volume_at": "2026-11-23T02:58:58Z",
-        "leaderboard": 375.1247356514534
+        "leaderboard": 375.1247356514534,
+        "points": 627.6427907329715,
+        "points_rank": 149
       },
       {
         "address": "0xd175E1f100adf4A648dcAEa2db6dc3fc5D50688C",
@@ -24816,7 +25570,9 @@
         "longest_loss_streak": 3,
         "volume": 42.19275697211155,
         "volume_at": "2026-11-23T02:58:58Z",
-        "leaderboard": 0.0
+        "leaderboard": 0.0,
+        "points": 94.92790006919999,
+        "points_rank": 294
       },
       {
         "address": "0x36431BaBf83157Acf879eAac6Aeac23E752b0e15",
@@ -24830,7 +25586,9 @@
         "longest_loss_streak": 2,
         "volume": 107.83616188587409,
         "volume_at": "2026-11-23T02:58:58Z",
-        "leaderboard": 0.0
+        "leaderboard": 0.0,
+        "points": 215.006359516669,
+        "points_rank": 217
       },
       {
         "address": "0x881120D15B490BFd54eA4069467b7B7B6dEE7ae5",
@@ -24844,7 +25602,9 @@
         "longest_loss_streak": 5,
         "volume": 55.9297118214662,
         "volume_at": "2026-11-23T02:58:58Z",
-        "leaderboard": 0.0
+        "leaderboard": 0.0,
+        "points": 120.29008999366675,
+        "points_rank": 270
       },
       {
         "address": "0xc330461f5ff9BC43C4E25F2bb76A762C64c9fA77",
@@ -24858,7 +25618,9 @@
         "longest_loss_streak": 10,
         "volume": 325.76582591699326,
         "volume_at": "2026-11-23T02:58:58Z",
-        "leaderboard": 325.76582591699326
+        "leaderboard": 325.76582591699326,
+        "points": 603.2206202517926,
+        "points_rank": 153
       },
       {
         "address": "0x39EdF9fc2B17C31a800daD2eaDff0f78770f5F78",
@@ -24872,7 +25634,9 @@
         "longest_loss_streak": 8,
         "volume": 602.9643057436693,
         "volume_at": "2026-11-23T02:58:58Z",
-        "leaderboard": 602.9643057436693
+        "leaderboard": 602.9643057436693,
+        "points": 1083.2606955257156,
+        "points_rank": 100
       },
       {
         "address": "0xd5312687725Da7F7DDEb956b776e69659a8B789b",
@@ -24886,7 +25650,9 @@
         "longest_loss_streak": 7,
         "volume": 55.929746369630955,
         "volume_at": "2026-11-23T02:58:58Z",
-        "leaderboard": 0.0
+        "leaderboard": 0.0,
+        "points": 122.5077533140546,
+        "points_rank": 268
       },
       {
         "address": "0xdf4f1C2b58Daca36075389E1154B15BbeEA9d39E",
@@ -24900,7 +25666,9 @@
         "longest_loss_streak": 1,
         "volume": 73.59087665180874,
         "volume_at": "2026-11-23T02:58:58Z",
-        "leaderboard": 0.0
+        "leaderboard": 0.0,
+        "points": 154.4811460206108,
+        "points_rank": 252
       },
       {
         "address": "0xabAE9B378c92a5cF725F2c1579e84595B7825680",
@@ -24914,7 +25682,9 @@
         "longest_loss_streak": 3,
         "volume": 142.41989149704682,
         "volume_at": "2026-11-23T02:58:58Z",
-        "leaderboard": 0.0
+        "leaderboard": 0.0,
+        "points": 262.93738562335545,
+        "points_rank": 202
       },
       {
         "address": "0xE073961a3621aD5502aE84eFd7a26Dc6944BB697",
@@ -24928,7 +25698,9 @@
         "longest_loss_streak": 6,
         "volume": 59.855080430752125,
         "volume_at": "2026-11-23T02:58:58Z",
-        "leaderboard": 0.0
+        "leaderboard": 0.0,
+        "points": 130.22989019573734,
+        "points_rank": 265
       },
       {
         "address": "0xD8cA5869a172481B8C01D017DD93b68E274e7421",
@@ -24942,7 +25714,9 @@
         "longest_loss_streak": 11,
         "volume": 2329.4554455445545,
         "volume_at": "2026-11-23T02:58:58Z",
-        "leaderboard": 2329.4554455445545
+        "leaderboard": 2329.4554455445545,
+        "points": 6212.534611032551,
+        "points_rank": 39
       },
       {
         "address": "0x1e9d26aE6Abff91d5b26DA8a01d7A97A6F973cAa",
@@ -24956,7 +25730,9 @@
         "longest_loss_streak": 13,
         "volume": 641.7382596819243,
         "volume_at": "2026-11-23T02:58:58Z",
-        "leaderboard": 641.7382596819243
+        "leaderboard": 641.7382596819243,
+        "points": 1135.8198305767185,
+        "points_rank": 97
       },
       {
         "address": "0xc2FadB06F3ae12d95f8Da5a596E063d872F4E71E",
@@ -24970,7 +25746,9 @@
         "longest_loss_streak": 8,
         "volume": 127.56172388204536,
         "volume_at": "2026-11-23T02:58:58Z",
-        "leaderboard": 0.0
+        "leaderboard": 0.0,
+        "points": 250.4041435208312,
+        "points_rank": 205
       },
       {
         "address": "0x09D4A2109F21Dd8722aA08c002dE62089f37BDc0",
@@ -24984,7 +25762,9 @@
         "longest_loss_streak": 7,
         "volume": 500.4186739944928,
         "volume_at": "2026-11-23T02:58:58Z",
-        "leaderboard": 500.4186739944928
+        "leaderboard": 500.4186739944928,
+        "points": 904.109863438687,
+        "points_rank": 117
       },
       {
         "address": "0x2eA007107aA2dF4Abe53D6D4A5F0Cab9A504b9E7",
@@ -24998,7 +25778,9 @@
         "longest_loss_streak": 6,
         "volume": 154.05317596059814,
         "volume_at": "2026-11-23T02:58:58Z",
-        "leaderboard": 0.0
+        "leaderboard": 0.0,
+        "points": 254.0360974294934,
+        "points_rank": 204
       },
       {
         "address": "0xC00cFB528E46FdC25c803276e5f85aab6399F517",
@@ -25012,7 +25794,9 @@
         "longest_loss_streak": 6,
         "volume": 140.31499341198636,
         "volume_at": "2026-11-23T02:58:58Z",
-        "leaderboard": 0.0
+        "leaderboard": 0.0,
+        "points": 271.33638167764417,
+        "points_rank": 200
       },
       {
         "address": "0xa2dEEecf2566C0B0DCaC330bD4E44fc5554819c4",
@@ -25026,7 +25810,9 @@
         "longest_loss_streak": 3,
         "volume": 308.10600657732914,
         "volume_at": "2026-11-23T02:58:58Z",
-        "leaderboard": 308.10600657732914
+        "leaderboard": 308.10600657732914,
+        "points": 468.99626544199424,
+        "points_rank": 177
       },
       {
         "address": "0x5963EAC67C9cB54cE4D474DaE13C7caE12639731",
@@ -25040,7 +25826,9 @@
         "longest_loss_streak": 3,
         "volume": 368.94265654987544,
         "volume_at": "2026-11-23T02:58:58Z",
-        "leaderboard": 368.94265654987544
+        "leaderboard": 368.94265654987544,
+        "points": 520.5389772422783,
+        "points_rank": 169
       },
       {
         "address": "0xB0c6DBb81aFbBFb67D8c5ae8a05Ed10f234319fd",
@@ -25054,7 +25842,9 @@
         "longest_loss_streak": 6,
         "volume": 316.935794544473,
         "volume_at": "2026-11-23T02:58:58Z",
-        "leaderboard": 316.935794544473
+        "leaderboard": 316.935794544473,
+        "points": 585.5472539089651,
+        "points_rank": 157
       },
       {
         "address": "0xBd0341D84a1Ac2D3FCB702A4e84AB7F3102B0a70",
@@ -25068,7 +25858,9 @@
         "longest_loss_streak": 10,
         "volume": 7376.237623762377,
         "volume_at": "2026-11-23T02:58:58Z",
-        "leaderboard": 7376.237623762377
+        "leaderboard": 7376.237623762377,
+        "points": 13051.925484300493,
+        "points_rank": 20
       },
       {
         "address": "0x3833F73CB8705C7c86ff30B0a3547FA92daB7566",
@@ -25082,7 +25874,9 @@
         "longest_loss_streak": 11,
         "volume": 623.7920792079208,
         "volume_at": "2026-11-23T02:58:58Z",
-        "leaderboard": 623.7920792079208
+        "leaderboard": 623.7920792079208,
+        "points": 1718.0251876534137,
+        "points_rank": 79
       },
       {
         "address": "0xBFc5AA2D0237644415d05eBc89270D4fe1A45f42",
@@ -25096,7 +25890,9 @@
         "longest_loss_streak": 6,
         "volume": 109.8967157852803,
         "volume_at": "2026-11-23T02:58:58Z",
-        "leaderboard": 0.0
+        "leaderboard": 0.0,
+        "points": 227.29318590152315,
+        "points_rank": 213
       },
       {
         "address": "0x061Dc5C69422739b86E6989A81B47ad481D96e16",
@@ -25110,7 +25906,9 @@
         "longest_loss_streak": 7,
         "volume": 88.30883846791053,
         "volume_at": "2026-11-23T02:58:58Z",
-        "leaderboard": 0.0
+        "leaderboard": 0.0,
+        "points": 187.59462660330476,
+        "points_rank": 225
       },
       {
         "address": "0xD727E5912BC22351EEA446f5E14D9867A0Dcb200",
@@ -25124,7 +25922,9 @@
         "longest_loss_streak": 12,
         "volume": 140.4445984301907,
         "volume_at": "2026-11-23T02:58:58Z",
-        "leaderboard": 370.0787217960764
+        "leaderboard": 370.0787217960764,
+        "points": 806.1821631125018,
+        "points_rank": 128
       },
       {
         "address": "0xF03b28E271b78e2ac1c59cDef91A540463CE67A8",
@@ -25138,7 +25938,9 @@
         "longest_loss_streak": 12,
         "volume": 260.0283726544362,
         "volume_at": "2026-11-23T02:58:58Z",
-        "leaderboard": 260.0283726544362
+        "leaderboard": 260.0283726544362,
+        "points": 485.23143521040294,
+        "points_rank": 176
       },
       {
         "address": "0xd813Bc31657E064a99546383c8181daca3Ca93FF",
@@ -25152,7 +25954,9 @@
         "longest_loss_streak": 13,
         "volume": 699.2574257425742,
         "volume_at": "2026-11-23T02:58:58Z",
-        "leaderboard": 699.2574257425742
+        "leaderboard": 699.2574257425742,
+        "points": 1919.3592527021754,
+        "points_rank": 71
       },
       {
         "address": "0xdB8290f9a09bBa04FFE5ACB91D0d6dE7478140Ea",
@@ -25166,7 +25970,9 @@
         "longest_loss_streak": 3,
         "volume": 68.68497834354717,
         "volume_at": "2026-11-23T02:58:58Z",
-        "leaderboard": 0.0
+        "leaderboard": 0.0,
+        "points": 154.5317596257864,
+        "points_rank": 251
       },
       {
         "address": "0xA47abBAB0AC4b9A407a84F99BDAb6dC805d68d5D",
@@ -25180,7 +25986,9 @@
         "longest_loss_streak": 8,
         "volume": 318.74900474206294,
         "volume_at": "2026-11-23T02:58:58Z",
-        "leaderboard": 369.43882018627903
+        "leaderboard": 369.43882018627903,
+        "points": 542.1889254278357,
+        "points_rank": 166
       },
       {
         "address": "0x43AfA98ee8fED59c1DD9774714e56235Be8Be206",
@@ -25194,7 +26002,9 @@
         "longest_loss_streak": 8,
         "volume": 95.178816780301,
         "volume_at": "2026-11-23T02:58:58Z",
-        "leaderboard": 0.0
+        "leaderboard": 0.0,
+        "points": 198.61558271357603,
+        "points_rank": 220
       },
       {
         "address": "0xcc5EBA81C50D3b1CbC5eEaaf1912aB7caF7525CD",
@@ -25208,7 +26018,9 @@
         "longest_loss_streak": 7,
         "volume": 172.6964718560329,
         "volume_at": "2026-11-23T02:58:58Z",
-        "leaderboard": 0.0
+        "leaderboard": 0.0,
+        "points": 320.1191349004366,
+        "points_rank": 190
       },
       {
         "address": "0xe1Dc7d4E4E6eb64BfD8D52E1D762F1F1d8FF4239",
@@ -25222,7 +26034,9 @@
         "longest_loss_streak": 10,
         "volume": 2022.6831683168316,
         "volume_at": "2026-11-23T02:58:58Z",
-        "leaderboard": 2022.6831683168316
+        "leaderboard": 2022.6831683168316,
+        "points": 5420.137216078538,
+        "points_rank": 42
       },
       {
         "address": "0x3344e778CeaB005a3E4eBc92A80f0ECc30F2C84b",
@@ -25236,7 +26050,9 @@
         "longest_loss_streak": 9,
         "volume": 224.70111022479958,
         "volume_at": "2026-11-23T02:58:58Z",
-        "leaderboard": 224.70111022479958
+        "leaderboard": 224.70111022479958,
+        "points": 435.69005543291223,
+        "points_rank": 179
       },
       {
         "address": "0x51caEb376ff4D58b35D1f57bD34Ee89641d5b040",
@@ -25250,7 +26066,9 @@
         "longest_loss_streak": 11,
         "volume": 1089.8019801980197,
         "volume_at": "2026-11-23T02:58:58Z",
-        "leaderboard": 1089.8019801980197
+        "leaderboard": 1089.8019801980197,
+        "points": 2961.237261384628,
+        "points_rank": 62
       },
       {
         "address": "0x41c44237c88548B66Bc5c3e07134F7e0a3B367f5",
@@ -25264,7 +26082,9 @@
         "longest_loss_streak": 10,
         "volume": 2965.980198019802,
         "volume_at": "2026-11-23T02:58:58Z",
-        "leaderboard": 2965.980198019802
+        "leaderboard": 2965.980198019802,
+        "points": 7883.929752747707,
+        "points_rank": 33
       },
       {
         "address": "0x791c12B55Fcbc7781B1665dDF7b5A3D966278f7d",
@@ -25278,7 +26098,9 @@
         "longest_loss_streak": 8,
         "volume": 147.18651032245114,
         "volume_at": "2026-11-23T02:58:58Z",
-        "leaderboard": 0.0
+        "leaderboard": 0.0,
+        "points": 294.5582538582933,
+        "points_rank": 195
       },
       {
         "address": "0x15A3D6ADA0b48B6A102e23fE2a64fBF98526432a",
@@ -25292,7 +26114,9 @@
         "longest_loss_streak": 6,
         "volume": 126.57889889442768,
         "volume_at": "2026-11-23T02:58:58Z",
-        "leaderboard": 0.0
+        "leaderboard": 0.0,
+        "points": 255.9552408927508,
+        "points_rank": 203
       },
       {
         "address": "0x6077983D0467cf3C76Be302dAC7F8DD7dA19C986",
@@ -25306,7 +26130,9 @@
         "longest_loss_streak": 5,
         "volume": 396.4135262471596,
         "volume_at": "2026-11-23T02:58:58Z",
-        "leaderboard": 396.4135262471596
+        "leaderboard": 396.4135262471596,
+        "points": 688.8013434854201,
+        "points_rank": 140
       },
       {
         "address": "0xE90afF94e8b963DE036A7C56044151B4826E2911",
@@ -25320,7 +26146,9 @@
         "longest_loss_streak": 9,
         "volume": 534.7937886495089,
         "volume_at": "2026-11-23T02:58:58Z",
-        "leaderboard": 534.7937886495089
+        "leaderboard": 534.7937886495089,
+        "points": 860.1100051107967,
+        "points_rank": 120
       },
       {
         "address": "0x5a9052796FbecffD7649fc2382d7D68c1D050680",
@@ -25334,7 +26162,9 @@
         "longest_loss_streak": 5,
         "volume": 107.933891755926,
         "volume_at": "2026-11-23T02:58:58Z",
-        "leaderboard": 0.0
+        "leaderboard": 0.0,
+        "points": 231.74822376009536,
+        "points_rank": 210
       },
       {
         "address": "0xd9E02557195C691048e062Eb367D07116BBFb550",
@@ -25348,7 +26178,9 @@
         "longest_loss_streak": 13,
         "volume": 136.3906798199134,
         "volume_at": "2026-11-23T02:58:58Z",
-        "leaderboard": 0.0
+        "leaderboard": 0.0,
+        "points": 283.5743657569228,
+        "points_rank": 198
       },
       {
         "address": "0xd2BCe1FF79a6DcE8Fa0Bcd72c7F0FAfdBd1e1634",
@@ -25362,7 +26194,9 @@
         "longest_loss_streak": 6,
         "volume": 363.04983511599045,
         "volume_at": "2026-11-23T02:58:58Z",
-        "leaderboard": 363.04983511599045
+        "leaderboard": 363.04983511599045,
+        "points": 683.7537884095243,
+        "points_rank": 142
       },
       {
         "address": "0x4840490f39414b0e0F8761Bf18bF53093A447d5b",
@@ -25376,7 +26210,9 @@
         "longest_loss_streak": 5,
         "volume": 444.50001309728964,
         "volume_at": "2026-11-23T02:58:58Z",
-        "leaderboard": 444.50001309728964
+        "leaderboard": 444.50001309728964,
+        "points": 676.0203555792234,
+        "points_rank": 144
       },
       {
         "address": "0x64e5955D75d80538e1dE669b3219ECB6f8189CdE",
@@ -25390,7 +26226,9 @@
         "longest_loss_streak": 9,
         "volume": 326.7539024850173,
         "volume_at": "2026-11-23T02:58:58Z",
-        "leaderboard": 326.7539024850173
+        "leaderboard": 326.7539024850173,
+        "points": 612.0710962638432,
+        "points_rank": 152
       },
       {
         "address": "0xC3C214cED1E550AE9C6b2Aac4Ee99b32C38B5bC4",
@@ -25404,7 +26242,9 @@
         "longest_loss_streak": 2,
         "volume": 313.9910875170971,
         "volume_at": "2026-11-23T02:58:58Z",
-        "leaderboard": 313.9910875170971
+        "leaderboard": 313.9910875170971,
+        "points": 595.5544793237184,
+        "points_rank": 154
       },
       {
         "address": "0x3C3060e0a6F50D6e2814D20D5e4e4d273b31263A",
@@ -25418,7 +26258,9 @@
         "longest_loss_streak": 11,
         "volume": 1603.6930693069307,
         "volume_at": "2026-11-23T02:58:58Z",
-        "leaderboard": 1603.6930693069307
+        "leaderboard": 1603.6930693069307,
+        "points": 4328.898600666798,
+        "points_rank": 49
       },
       {
         "address": "0x957CEC45254c0F6C44E23fD84201dcBbC4b618E8",
@@ -25432,7 +26274,9 @@
         "longest_loss_streak": 12,
         "volume": 690.2039287727815,
         "volume_at": "2026-11-23T02:58:58Z",
-        "leaderboard": 133473.7786408027
+        "leaderboard": 133473.7786408027,
+        "points": 224898.55098484622,
+        "points_rank": 1
       },
       {
         "address": "0xAd540C97b8d3dBb497d78AB662607Cc80f4F3C6d",
@@ -25446,7 +26290,9 @@
         "longest_loss_streak": 5,
         "volume": 466.08062309530794,
         "volume_at": "2026-11-23T02:58:58Z",
-        "leaderboard": 466.08062309530794
+        "leaderboard": 466.08062309530794,
+        "points": 784.1490586325218,
+        "points_rank": 132
       },
       {
         "address": "0x95Bca0D70b1Fd954216372F01D5Ab4eCFD74635f",
@@ -25460,7 +26306,9 @@
         "longest_loss_streak": 10,
         "volume": 433.69994532684683,
         "volume_at": "2026-11-23T02:58:58Z",
-        "leaderboard": 433.69994532684683
+        "leaderboard": 433.69994532684683,
+        "points": 816.0942615973325,
+        "points_rank": 126
       },
       {
         "address": "0xa40630445cB2F514fc3dd52ae3Ea6854654d06eF",
@@ -25474,7 +26322,9 @@
         "longest_loss_streak": 6,
         "volume": 549.4855915029924,
         "volume_at": "2026-11-23T02:58:58Z",
-        "leaderboard": 549.4855915029924
+        "leaderboard": 549.4855915029924,
+        "points": 1025.58824040304,
+        "points_rank": 104
       },
       {
         "address": "0x7c04511f4EC31e54C3a70666033D7f8769269D49",
@@ -25488,7 +26338,9 @@
         "longest_loss_streak": 13,
         "volume": 880.1614495487228,
         "volume_at": "2026-11-23T02:58:58Z",
-        "leaderboard": 880.1614495487228
+        "leaderboard": 880.1614495487228,
+        "points": 1579.399287891221,
+        "points_rank": 86
       },
       {
         "address": "0x55B691E706c0d5Ee36815fe205381841eEcef98B",
@@ -25502,7 +26354,9 @@
         "longest_loss_streak": 8,
         "volume": 6483.069306930693,
         "volume_at": "2026-11-23T02:58:58Z",
-        "leaderboard": 6483.069306930693
+        "leaderboard": 6483.069306930693,
+        "points": 11507.019590798645,
+        "points_rank": 24
       },
       {
         "address": "0x1B7c2bC6DF851a0912B71017bF688529d7E0e9C6",
@@ -25516,7 +26370,9 @@
         "longest_loss_streak": 6,
         "volume": 345.3901491792828,
         "volume_at": "2026-11-23T02:58:58Z",
-        "leaderboard": 345.3901491792828
+        "leaderboard": 345.3901491792828,
+        "points": 655.1090978539968,
+        "points_rank": 146
       },
       {
         "address": "0xA5c8781552a5F7816e4577576b465Cc18c8c4f6a",
@@ -25530,7 +26386,9 @@
         "longest_loss_streak": 5,
         "volume": 307.1231030721035,
         "volume_at": "2026-11-23T02:58:58Z",
-        "leaderboard": 307.1231030721035
+        "leaderboard": 307.1231030721035,
+        "points": 559.034084212277,
+        "points_rank": 163
       },
       {
         "address": "0x78Ae3A601DE0aBD43DB4A818a9E529b1A16a707b",
@@ -25544,7 +26402,9 @@
         "longest_loss_streak": 7,
         "volume": 405.2438951578423,
         "volume_at": "2026-11-23T02:58:58Z",
-        "leaderboard": 405.2438951578423
+        "leaderboard": 405.2438951578423,
+        "points": 766.1324912609853,
+        "points_rank": 136
       },
       {
         "address": "0x67DAA1234F9b32bECAdAFbaE9Efab12f03876d7e",
@@ -25558,7 +26418,9 @@
         "longest_loss_streak": 8,
         "volume": 408.20296839950345,
         "volume_at": "2026-11-23T02:58:58Z",
-        "leaderboard": 408.20296839950345
+        "leaderboard": 408.20296839950345,
+        "points": 778.6889788173947,
+        "points_rank": 133
       },
       {
         "address": "0x6a55554C5173736a99B48456E32C214219306675",
@@ -25572,7 +26434,9 @@
         "longest_loss_streak": 9,
         "volume": 356.19445716296974,
         "volume_at": "2026-11-23T02:58:58Z",
-        "leaderboard": 356.19445716296974
+        "leaderboard": 356.19445716296974,
+        "points": 697.1583531178999,
+        "points_rank": 138
       },
       {
         "address": "0x70fd8ec5743a12963F26f5bEe2f36C457B7720b4",
@@ -25586,7 +26450,9 @@
         "longest_loss_streak": 6,
         "volume": 329.6891425798392,
         "volume_at": "2026-11-23T02:58:58Z",
-        "leaderboard": 329.6891425798392
+        "leaderboard": 329.6891425798392,
+        "points": 641.9611998235245,
+        "points_rank": 148
       },
       {
         "address": "0x2cE06e9bC08C47B631B184E4Ecc7fAE8D510Cd3A",
@@ -25600,7 +26466,9 @@
         "longest_loss_streak": 4,
         "volume": 446.4528381013306,
         "volume_at": "2026-11-23T02:58:58Z",
-        "leaderboard": 446.4528381013306
+        "leaderboard": 446.4528381013306,
+        "points": 838.1350120132528,
+        "points_rank": 123
       },
       {
         "address": "0x66aF19E35A7Da43bB87a3456A9731882f2Ae9f2C",
@@ -25614,7 +26482,9 @@
         "longest_loss_streak": 8,
         "volume": 230.5880845041515,
         "volume_at": "2026-11-23T02:58:58Z",
-        "leaderboard": 230.5880845041515
+        "leaderboard": 230.5880845041515,
+        "points": 485.5263448327881,
+        "points_rank": 175
       },
       {
         "address": "0xB4200865dCac4394C2e8562b35947Efb695b8D3B",
@@ -25628,7 +26498,9 @@
         "longest_loss_streak": 7,
         "volume": 1001.8668743244668,
         "volume_at": "2026-11-23T02:58:58Z",
-        "leaderboard": 14762.907724178714
+        "leaderboard": 14762.907724178714,
+        "points": 25791.17984328307,
+        "points_rank": 13
       },
       {
         "address": "0xc8466eAAA8E9265F7b4247B54C1Dd995CA4347ca",
@@ -25642,7 +26514,9 @@
         "longest_loss_streak": 14,
         "volume": 274.7399950098335,
         "volume_at": "2026-11-23T02:58:58Z",
-        "leaderboard": 274.7399950098335
+        "leaderboard": 274.7399950098335,
+        "points": 573.7737900904085,
+        "points_rank": 161
       },
       {
         "address": "0x1529f55Caf2dfCeeaa80F1599455D54CE89b1D1A",
@@ -25656,7 +26530,9 @@
         "longest_loss_streak": 6,
         "volume": 1817.1881188118812,
         "volume_at": "2026-11-23T02:58:58Z",
-        "leaderboard": 1817.1881188118812
+        "leaderboard": 1817.1881188118812,
+        "points": 4993.566635581676,
+        "points_rank": 45
       },
       {
         "address": "0xD17908BF0FBbCbf144628dd67Af156941a33DEDA",
@@ -25670,7 +26546,9 @@
         "longest_loss_streak": 3,
         "volume": 559.2941824069038,
         "volume_at": "2026-11-23T02:58:58Z",
-        "leaderboard": 559.2941824069038
+        "leaderboard": 559.2941824069038,
+        "points": 972.2577810528275,
+        "points_rank": 111
       },
       {
         "address": "0x03bF720BC2C85383826a8cde93955b9D8ee6F1d7",
@@ -25684,7 +26562,9 @@
         "longest_loss_streak": 11,
         "volume": 394.4517854879287,
         "volume_at": "2026-11-23T02:58:58Z",
-        "leaderboard": 394.4517854879287
+        "leaderboard": 394.4517854879287,
+        "points": 798.7561055256699,
+        "points_rank": 129
       },
       {
         "address": "0x79ded8c729b9235BDb0F7Bcd2740d665614D7C98",
@@ -25698,7 +26578,9 @@
         "longest_loss_streak": 7,
         "volume": 762.3762376237623,
         "volume_at": "2026-11-23T02:58:58Z",
-        "leaderboard": 762.3762376237623
+        "leaderboard": 762.3762376237623,
+        "points": 1463.5220324046775,
+        "points_rank": 89
       },
       {
         "address": "0xE7c8971A79e0293c20B7BFEbBCeA8fD98aA644Ce",
@@ -25712,7 +26594,9 @@
         "longest_loss_streak": 17,
         "volume": 488.6459435996014,
         "volume_at": "2026-11-23T02:58:58Z",
-        "leaderboard": 488.6459435996014
+        "leaderboard": 488.6459435996014,
+        "points": 989.6132969878985,
+        "points_rank": 110
       },
       {
         "address": "0x1FF3BcEcA5B5c1f2f077e3ecD345CA88813300BB",
@@ -25726,7 +26610,9 @@
         "longest_loss_streak": 5,
         "volume": 2379.450964294952,
         "volume_at": "2026-11-23T02:58:58Z",
-        "leaderboard": 2379.450964294952
+        "leaderboard": 2379.450964294952,
+        "points": 4117.104570143205,
+        "points_rank": 50
       },
       {
         "address": "0xD7094C45421321DaC9fa7C0f754Fa2eCfd68927e",
@@ -25740,7 +26626,9 @@
         "longest_loss_streak": 6,
         "volume": 765.3532307061123,
         "volume_at": "2026-11-23T02:58:58Z",
-        "leaderboard": 765.3532307061123
+        "leaderboard": 765.3532307061123,
+        "points": 1599.9685819903016,
+        "points_rank": 85
       },
       {
         "address": "0x3637Ac870b21813BB45741D79975B351c1E1fB26",
@@ -25754,7 +26642,9 @@
         "longest_loss_streak": 15,
         "volume": 1394.319015735005,
         "volume_at": "2026-11-23T02:58:58Z",
-        "leaderboard": 1394.319015735005
+        "leaderboard": 1394.319015735005,
+        "points": 2734.5215075551537,
+        "points_rank": 65
       },
       {
         "address": "0x9a589826e5f7a28fF9f4d1A8963eF454562Be3A2",
@@ -25768,7 +26658,9 @@
         "longest_loss_streak": 13,
         "volume": 1437.4761726302165,
         "volume_at": "2026-11-23T02:58:58Z",
-        "leaderboard": 1437.4761726302165
+        "leaderboard": 1437.4761726302165,
+        "points": 2773.966223632924,
+        "points_rank": 63
       },
       {
         "address": "0xfDd4db20a715aD3090852b1d97fea55602466962",
@@ -25782,7 +26674,9 @@
         "longest_loss_streak": 9,
         "volume": 4739.306020146705,
         "volume_at": "2026-11-23T02:58:58Z",
-        "leaderboard": 4739.306020146705
+        "leaderboard": 4739.306020146705,
+        "points": 8356.426231570484,
+        "points_rank": 29
       },
       {
         "address": "0x1BC0795a2cDbfB4C2253fE34717f356674C795f4",
@@ -25796,7 +26690,9 @@
         "longest_loss_streak": 10,
         "volume": 2747.4132240491467,
         "volume_at": "2026-11-23T02:58:58Z",
-        "leaderboard": 2747.4132240491467
+        "leaderboard": 2747.4132240491467,
+        "points": 5244.345989297827,
+        "points_rank": 43
       },
       {
         "address": "0xB4691d801b05c862a7F2513f91D423360650b021",
@@ -25810,7 +26706,9 @@
         "longest_loss_streak": 4,
         "volume": 3260.59291854842,
         "volume_at": "2026-11-23T02:58:58Z",
-        "leaderboard": 3260.59291854842
+        "leaderboard": 3260.59291854842,
+        "points": 5985.338383548631,
+        "points_rank": 41
       },
       {
         "address": "0xEaFaF83FA2fBe239bb01962471cBD05789714e09",
@@ -25824,7 +26722,9 @@
         "longest_loss_streak": 19,
         "volume": 0.0,
         "flag": "seed",
-        "volume_at": "2026-11-23T02:58:58Z"
+        "volume_at": "2026-11-23T02:58:58Z",
+        "points": null,
+        "points_rank": null
       },
       {
         "address": "0x28AeDAF59D20903C51989DcC94BE57b99b0784b3",
@@ -25838,7 +26738,9 @@
         "longest_loss_streak": 21,
         "volume": 0.0,
         "flag": "seed",
-        "volume_at": "2026-11-23T02:58:58Z"
+        "volume_at": "2026-11-23T02:58:58Z",
+        "points": null,
+        "points_rank": null
       },
       {
         "address": "0xD620a91E47a31CEfAe93dD761a271Cecbe6eCcD0",
@@ -25852,7 +26754,9 @@
         "longest_loss_streak": 12,
         "volume": 0.0,
         "flag": "seed",
-        "volume_at": "2026-11-23T02:58:58Z"
+        "volume_at": "2026-11-23T02:58:58Z",
+        "points": null,
+        "points_rank": null
       },
       {
         "address": "0xcfc3e5bA5F8432912A369Dc1e04733e5485Fc7e6",
@@ -25866,7 +26770,9 @@
         "longest_loss_streak": 15,
         "volume": 0.0,
         "flag": "seed",
-        "volume_at": "2026-11-23T02:58:58Z"
+        "volume_at": "2026-11-23T02:58:58Z",
+        "points": null,
+        "points_rank": null
       },
       {
         "address": "0xD1D6872BD75cFB0C221D69055D67035A627d341C",
@@ -25880,7 +26786,9 @@
         "longest_loss_streak": 20,
         "volume": 0.0,
         "flag": "seed",
-        "volume_at": "2026-11-23T02:58:58Z"
+        "volume_at": "2026-11-23T02:58:58Z",
+        "points": null,
+        "points_rank": null
       },
       {
         "address": "0x1f05271da0928733AC088E0E48E8FA2727A89dAD",
@@ -25894,7 +26802,9 @@
         "longest_loss_streak": 14,
         "volume": 4129.921971783167,
         "volume_at": "2026-11-23T02:58:58Z",
-        "leaderboard": 4129.921971783167
+        "leaderboard": 4129.921971783167,
+        "points": 8208.446038055454,
+        "points_rank": 31
       },
       {
         "address": "0x22D0724B70DaB77d047Ae37906b1f3C694562BCf",
@@ -25908,10 +26818,12 @@
         "longest_loss_streak": 11,
         "volume": 18679.428600990665,
         "volume_at": "2026-11-23T02:58:58Z",
-        "leaderboard": 18679.428600990665
+        "leaderboard": 18679.428600990665,
+        "points": 34290.32974764468,
+        "points_rank": 12
       }
     ],
-    "note": "盈亏是已结算、含手续费的 racePnl。交易量是该周 /token-races/volume 的 userVolume（excludeSeed=true，周四 00:00 UTC 到下周四 00:00 UTC，不含结束时刻）；没查到的留空，页面显示「—」。轮次是 racesPlayed（参与轮数），不是成交笔数。种子钱包和 3 个 Agent 即使出现在榜上也会标出；种子的 userVolume 为 0。卡片上的真实成交量是同一接口不带 user 的 totalVolume（excludeSeed=true），不是各行相加。",
+    "note": "盈亏是已结算、含手续费的 racePnl。交易量是该周 /token-races/volume 的 userVolume（excludeSeed=true，周四 00:00 UTC 到下周四 00:00 UTC，不含结束时刻）；没查到的留空，页面显示「—」。轮次是 racesPlayed（参与轮数），不是成交笔数。种子钱包和 3 个 Agent 即使出现在榜上也会标出；种子的 userVolume 为 0。卡片上的真实成交量是同一接口不带 user 的 totalVolume（excludeSeed=true），不是各行相加。积分是这一周积分榜上的 points，按钱包地址对齐，包含不在成交量前 200 的玩家。还没发放时为 null，页面显示「未发放」；进行中的一周，或这个钱包没有积分，页面显示「—」。",
     "real_volume": 133439.1452346017,
     "real_volume_at": "2026-11-23T02:58:58Z"
   }
