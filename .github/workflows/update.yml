@@ -4,10 +4,22 @@ on:
   schedule:
     # Every 10 minutes. GitHub throttles scheduled workflows, so this cron
     # often runs hours apart rather than every 10 minutes. The open week's
-    # leaderboard and volume split refresh in the browser; this job is the
-    # snapshot other windows and finished weeks fall back to.
+    # leaderboard, volume split and Blitz board refresh in the browser, and
+    # so does a just-closed week whose snapshot is older than the week end.
+    # This job is the snapshot other windows and finished weeks fall back to.
+    # It writes the new week's file and the closing week's final snapshot
+    # before the slow all-time scan.
     - cron: "*/10 * * * *"
   workflow_dispatch:
+    inputs:
+      scope:
+        description: "full 扫描全部窗口；rollover 只写本周和快照早于周末的刚结束一周"
+        type: choice
+        required: false
+        default: full
+        options:
+          - full
+          - rollover
   push:
     branches: [main, master]
     paths:
@@ -33,7 +45,16 @@ jobs:
         # Also writes blitzPlayers for each points week. The leaderboard is
         # one or two requests; per-player userVolume is capped at about 3
         # minutes (BLITZ_PLAYER_BUDGET_S) on top of the existing run.
-        run: python fetch.py
+        # scope=rollover skips the all-time scan and only writes the open
+        # week plus a closing week whose snapshot predates the week end.
+        # No repository secret is required. An external cron can POST
+        # workflow_dispatch with that input; see README.
+        run: |
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ] && [ "${{ inputs.scope }}" = "rollover" ]; then
+            python fetch.py --rollover
+          else
+            python fetch.py
+          fi
 
       - name: Commit snapshot
         run: |
