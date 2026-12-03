@@ -1,0 +1,398 @@
+{
+  "start": "2026-12-03",
+  "end": "2026-12-09",
+  "start_at": "2026-12-03T00:00:00Z",
+  "end_exclusive": "2026-12-10T00:00:00Z",
+  "kind": "thursday",
+  "current": true,
+  "finalized": false,
+  "hasPoints": false,
+  "points": {
+    "status": "not_distributed",
+    "note": "这一周的积分还没发放。页面不会用其他周的积分充数。",
+    "source": "https://www.42.space/api/points/leaderboard",
+    "query": {
+      "from": "2026-12-03T00:00:00.000Z",
+      "to": "2026-12-10T00:00:00.000Z"
+    },
+    "fetched_at": "2026-12-03T01:55:14Z",
+    "snapshot_id": "15",
+    "updated_at": "2026-11-26T07:18:44.947379+00:00",
+    "period": {
+      "from": "2026-12-03T00:00:00.000Z",
+      "to": "2026-12-03T00:00:00.000Z"
+    },
+    "latest_week": {
+      "from": "2026-11-19T00:00:00.000Z",
+      "to": "2026-11-26T00:00:00.000Z"
+    },
+    "total_traders": null,
+    "total_distributed_points": null,
+    "returned": 0,
+    "rows": []
+  },
+  "volume": {
+    "period": "week",
+    "total_traders": 9,
+    "returned": 9,
+    "rows": [
+      {
+        "rank": 1,
+        "trader": "0x583AF2BD8A25B2E5886176B7D5bfA4D209e5b8d4",
+        "volume": 33725.30494141233,
+        "pnl": -1255.4366667735692,
+        "pnl_pct": -3.7225361459429838,
+        "win_rate": 0.0,
+        "trade_count": 7,
+        "profitable_sells": 0,
+        "losing_sells": 7,
+        "winning_predictions": 0,
+        "losing_predictions": 0,
+        "points_rank": null,
+        "points": null,
+        "name": null,
+        "blitz_volume": 0.0,
+        "regular_volume": 19264.334399475054,
+        "pool_role": "agent"
+      },
+      {
+        "rank": 2,
+        "trader": "0x66544aCf5d062e57f84d3dCb032880F9ACb27718",
+        "volume": 28912.103728319235,
+        "pnl": -1069.8323150543358,
+        "pnl_pct": -3.7002921859554667,
+        "win_rate": 0.0,
+        "trade_count": 6,
+        "profitable_sells": 0,
+        "losing_sells": 6,
+        "winning_predictions": 0,
+        "losing_predictions": 0,
+        "points_rank": null,
+        "points": null,
+        "name": null,
+        "blitz_volume": 0.0,
+        "regular_volume": 9641.275364358626,
+        "pool_role": "agent"
+      },
+      {
+        "rank": 3,
+        "trader": "0x7597540e4AdFa8362cDa673B175f8BdBEA3936de",
+        "volume": 28912.103728319235,
+        "pnl": -1069.8323150543358,
+        "pnl_pct": -3.7002921859554667,
+        "win_rate": 0.0,
+        "trade_count": 6,
+        "profitable_sells": 0,
+        "losing_sells": 6,
+        "winning_predictions": 0,
+        "losing_predictions": 0,
+        "points_rank": null,
+        "points": null,
+        "name": null,
+        "blitz_volume": 0.0,
+        "regular_volume": 9641.275364358626,
+        "pool_role": "agent"
+      },
+      {
+        "rank": 4,
+        "trader": "0x81d48d2c5D0744e8eF7A5c35cDceB0A27A1c707B",
+        "volume": 143.40983279212153,
+        "pnl": -2.235391981067879,
+        "pnl_pct": -1.558743872401115,
+        "win_rate": 0.0,
+        "trade_count": 3,
+        "profitable_sells": 0,
+        "losing_sells": 3,
+        "winning_predictions": 0,
+        "losing_predictions": 0,
+        "points_rank": null,
+        "points": null,
+        "name": null,
+        "blitz_volume": 0.0,
+        "regular_volume": 143.40983279212153,
+        "pool_role": "trader"
+      },
+      {
+        "rank": 5,
+        "trader": "0xD55C8175B55536da5412a72645f949623aEf1e4c",
+        "volume": 137.69654109868046,
+        "pnl": -0.69499960677386,
+        "pnl_pct": -0.5047327995521597,
+        "win_rate": 0.5714285714285714,
+        "trade_count": 14,
+        "profitable_sells": 8,
+        "losing_sells": 6,
+        "winning_predictions": 0,
+        "losing_predictions": 0,
+        "points_rank": null,
+        "points": null,
+        "name": null,
+        "blitz_volume": 0.0,
+        "regular_volume": 137.69654109868046,
+        "pool_role": "trader"
+      },
+      {
+        "rank": 6,
+        "trader": "0x66a6b15Dec1C2785BC21BeA7579F61D924CFdB78",
+        "volume": 39.323398615550225,
+        "pnl": -0.6037652054053284,
+        "pnl_pct": -1.5353840885120562,
+        "win_rate": 0.0,
+        "trade_count": 1,
+        "profitable_sells": 0,
+        "losing_sells": 1,
+        "winning_predictions": 0,
+        "losing_predictions": 0,
+        "points_rank": null,
+        "points": null,
+        "name": null,
+        "blitz_volume": 0.0,
+        "regular_volume": 39.323398615550225,
+        "pool_role": "trader"
+      },
+      {
+        "rank": 7,
+        "trader": "0xDc8d39fCfcB06e2CB6ac0324066ddB5B5576a095",
+        "volume": 29.095572881501212,
+        "pnl": -0.4497530215891145,
+        "pnl_pct": -1.5457781959504386,
+        "win_rate": 0.0,
+        "trade_count": 3,
+        "profitable_sells": 0,
+        "losing_sells": 3,
+        "winning_predictions": 0,
+        "losing_predictions": 0,
+        "points_rank": null,
+        "points": null,
+        "name": null,
+        "blitz_volume": 0.0,
+        "regular_volume": 29.095572881501212,
+        "pool_role": "trader"
+      },
+      {
+        "rank": 8,
+        "trader": "0xe88c2c0E9071de5216066bD9C0F5A42ca8ccbcCD",
+        "volume": 19.69067450361755,
+        "pnl": -0.306699658594457,
+        "pnl_pct": -1.557588382958189,
+        "win_rate": 0.0,
+        "trade_count": 3,
+        "profitable_sells": 0,
+        "losing_sells": 3,
+        "winning_predictions": 0,
+        "losing_predictions": 0,
+        "points_rank": null,
+        "points": null,
+        "name": null,
+        "blitz_volume": 0.0,
+        "regular_volume": 19.69067450361755,
+        "pool_role": "trader"
+      },
+      {
+        "rank": 9,
+        "trader": "0x3cB4e671E2A1ECe36246d397190D6F185eFB4efb",
+        "volume": 19.68620369020825,
+        "pnl": -0.3066256266004331,
+        "pnl_pct": -1.5575660570501264,
+        "win_rate": 0.0,
+        "trade_count": 10,
+        "profitable_sells": 0,
+        "losing_sells": 10,
+        "winning_predictions": 0,
+        "losing_predictions": 0,
+        "points_rank": null,
+        "points": null,
+        "name": null,
+        "blitz_volume": 0.0,
+        "regular_volume": 19.68620369020825,
+        "pool_role": "trader"
+      }
+    ],
+    "aggregate": {
+      "complete": true,
+      "scanned_traders": 9,
+      "total_traders": 9,
+      "total_volume": 91938.41462163247,
+      "mm": {
+        "count": 0,
+        "volume": 0.0,
+        "share_pct": 0.0,
+        "tiers": {
+          "A": {
+            "count": 0,
+            "volume": 0.0,
+            "share_pct": 0.0
+          },
+          "B": {
+            "count": 0,
+            "volume": 0.0,
+            "share_pct": 0.0
+          },
+          "C": {
+            "count": 0,
+            "volume": 0.0,
+            "share_pct": 0.0,
+            "addresses": []
+          }
+        }
+      },
+      "retail": {
+        "count": 6,
+        "volume": 388.9022235816792,
+        "share_pct": 0.42300296908771495,
+        "top": {
+          "trader": "0x81d48d2c5D0744e8eF7A5c35cDceB0A27A1c707B",
+          "volume": 143.40983279212153,
+          "rank": 4
+        }
+      },
+      "agent": {
+        "count": 3,
+        "volume": 91549.5123980508,
+        "share_pct": 99.5769970309123,
+        "addresses": [
+          {
+            "address": "0x583AF2BD8A25B2E5886176B7D5bfA4D209e5b8d4",
+            "id": "grok",
+            "label": "grok",
+            "volume": 33725.304941,
+            "rank": 1
+          },
+          {
+            "address": "0x66544aCf5d062e57f84d3dCb032880F9ACb27718",
+            "id": "codex",
+            "label": "codex",
+            "volume": 28912.103728,
+            "rank": 2
+          },
+          {
+            "address": "0x7597540e4AdFa8362cDa673B175f8BdBEA3936de",
+            "id": "claude",
+            "label": "claude",
+            "volume": 28912.103728,
+            "rank": 3
+          }
+        ]
+      },
+      "seed": {
+        "count": 0,
+        "volume": 0.0,
+        "share_pct": 0.0,
+        "addresses": []
+      },
+      "pool_adjusted": true
+    },
+    "from": "2026-12-03",
+    "to": "2026-12-09",
+    "start": "2026-12-03T00:00:00Z",
+    "end_exclusive": "2026-12-10T00:00:00Z",
+    "points_week_start": "Thursday 00:00 UTC",
+    "kind": "thursday"
+  },
+  "breakdown": {
+    "status": "ok",
+    "fetched_at": "2026-12-03T01:55:14Z",
+    "formula": "regular = total - blitz_total - agents; blitz_seed = blitz_total - blitz_real",
+    "total": 91938.41462163247,
+    "blitz_total": 0.0,
+    "blitz_real": 0.0,
+    "blitz_seed": 0.0,
+    "agents": {
+      "sum": 53002.627269858494,
+      "codex": {
+        "address": "0x66544aCf5d062e57f84d3dCb032880F9ACb27718",
+        "label": "codex",
+        "volume": 19270.82836396061,
+        "leaderboard_volume": 28912.103728319235,
+        "baseline_volume": 3924004.9227196113,
+        "end_volume": 3943275.751083572,
+        "baseline_hour": "2026-12-03T00:00:00Z",
+        "end_hour": "2026-12-03T01:00:00Z",
+        "match": false
+      },
+      "claude": {
+        "address": "0x7597540e4AdFa8362cDa673B175f8BdBEA3936de",
+        "label": "claude",
+        "volume": 19270.82836396061,
+        "leaderboard_volume": 28912.103728319235,
+        "baseline_volume": 3981821.028646756,
+        "end_volume": 4001091.8570107166,
+        "baseline_hour": "2026-12-03T00:00:00Z",
+        "end_hour": "2026-12-03T01:00:00Z",
+        "match": false
+      },
+      "grok": {
+        "address": "0x583AF2BD8A25B2E5886176B7D5bfA4D209e5b8d4",
+        "label": "grok",
+        "volume": 14460.970541937277,
+        "leaderboard_volume": 33725.30494141233,
+        "baseline_volume": 3954210.370953493,
+        "end_volume": 3968671.34149543,
+        "baseline_hour": "2026-12-03T00:00:00Z",
+        "end_hour": "2026-12-03T01:00:00Z",
+        "match": false
+      }
+    },
+    "regular": 38935.78735177398,
+    "reconciled": true,
+    "residual": 0.0,
+    "race_count": 0,
+    "seed_addresses": [],
+    "gaps_closed": true,
+    "note": "codex 的挖矿成交量与排行榜成交量不一致（挖矿 19270.82836396061，排行榜 28912.103728319235）。拆分使用挖矿差额。 claude 的挖矿成交量与排行榜成交量不一致（挖矿 19270.82836396061，排行榜 28912.103728319235）。拆分使用挖矿差额。 grok 的挖矿成交量与排行榜成交量不一致（挖矿 14460.970541937277，排行榜 33725.30494141233）。拆分使用挖矿差额。",
+    "wallet_check": {
+      "real_sum": 0.0,
+      "real_gap": 0,
+      "seed_sum": 0.0,
+      "seed_gap": 0,
+      "failed": 0
+    },
+    "sources": {
+      "blitz": "GET /api/v1/token-races/volume?from&to，excludeSeed=true 为真实玩家",
+      "leaderboard": "GET /api/v1/token-races/leaderboard",
+      "agents": "GET /api/v1/mining/history 累计 volume 的窗口差额"
+    },
+    "wallets": [
+      {
+        "address": "0x66544aCf5d062e57f84d3dCb032880F9ACb27718",
+        "blitz": 0.0,
+        "regular": 9641.275364358626,
+        "leaderboard": 28912.103728319235,
+        "agent": 19270.82836396061,
+        "role": "agent",
+        "races": null
+      },
+      {
+        "address": "0x7597540e4AdFa8362cDa673B175f8BdBEA3936de",
+        "blitz": 0.0,
+        "regular": 9641.275364358626,
+        "leaderboard": 28912.103728319235,
+        "agent": 19270.82836396061,
+        "role": "agent",
+        "races": null
+      },
+      {
+        "address": "0x583AF2BD8A25B2E5886176B7D5bfA4D209e5b8d4",
+        "blitz": 0.0,
+        "regular": 19264.334399475054,
+        "leaderboard": 33725.30494141233,
+        "agent": 14460.970541937277,
+        "role": "agent",
+        "races": null
+      }
+    ]
+  },
+  "blitzPlayers": {
+    "status": "ok",
+    "fetched_at": "2026-12-03T01:55:34Z",
+    "from": "2026-12-03",
+    "to": "2026-12-09",
+    "sort_by": "pnl",
+    "total": 0,
+    "volume_missing": 0,
+    "players": [],
+    "note": "盈亏是已结算、含手续费的 racePnl。交易量是该周 /token-races/volume 的 userVolume（excludeSeed=true，周四 00:00 UTC 到下周四 00:00 UTC，不含结束时刻）；没查到的留空，页面显示「—」。轮次是 racesPlayed（参与轮数），不是成交笔数。种子钱包和 3 个 Agent 即使出现在榜上也会标出；种子的 userVolume 为 0。卡片上的真实成交量是同一接口不带 user 的 totalVolume（excludeSeed=true），不是各行相加。",
+    "real_volume": 0.0,
+    "real_volume_at": "2026-12-03T01:55:14Z"
+  }
+}
