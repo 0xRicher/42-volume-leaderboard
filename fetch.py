@@ -737,6 +737,47 @@ def should_skip_week(path: Path, end_exclusive: datetime, now: datetime) -> bool
     return status in {"not_distributed", "pending", "mismatch"}
 
 
+def snapshot_covers_week(doc: dict | None, end_exclusive: datetime) -> bool:
+    """True when the stored split was taken at or after the week ended.
+
+    A file written while the week was still open is not a final snapshot.
+    Rollover must refresh that week even if the rest of the file looks frozen.
+    """
+    if not isinstance(doc, dict):
+        return False
+    raw = (doc.get("breakdown") or {}).get("fetched_at")
+    if not raw:
+        return False
+    try:
+        fetched = parse_iso(str(raw))
+    except ValueError:
+        return False
+    return fetched >= end_exclusive
+
+
+def week_is_cached(
+    path: Path,
+    end_exclusive: datetime,
+    now: datetime,
+    kind: str,
+    current_start: datetime | None = None,
+) -> bool:
+    """Skip a finished week.
+
+    The week that just closed is not skipped when its split was taken before
+    the week ended. Older weeks stay as stored, even if that snapshot landed
+    a few minutes early.
+    """
+    if not should_skip_week(path, end_exclusive, now):
+        return False
+    existing = load_week_file(path)
+    closing = current_start is not None and same_instant(end_exclusive, current_start)
+    if closing and not snapshot_covers_week(existing, end_exclusive):
+        return False
+    breakdown = (existing or {}).get("breakdown")
+    return breakdown_fresh(breakdown, now, current=False, kind=kind) or platform_split_cached(breakdown)
+
+
 def points_period_bounds(payload: dict) -> tuple[datetime, datetime] | None:
     period = payload.get("period") or {}
     raw_from = period.get("from")
@@ -1188,14 +1229,7 @@ def update_week_history(
         path = week_path(start)
         existing = load_week_file(path)
         is_current = slot["group"] == "points" and same_instant(start, current_start)
-        frozen = (
-            not is_current
-            and should_skip_week(path, end, now)
-            and (
-                breakdown_fresh((existing or {}).get("breakdown"), now, current=False, kind=slot["kind"])
-                or platform_split_cached((existing or {}).get("breakdown"))
-            )
-        )
+        frozen = not is_current and week_is_cached(path, end, now, slot["kind"], current_start)
         if frozen:
             continue
         if pending_start is None or start < pending_start:
@@ -1219,10 +1253,7 @@ def update_week_history(
         # gaps are not re-crawled: the per-wallet cache does not survive a
         # fresh Actions checkout, so repeating the crawl spends the budget
         # and never resumes.
-        if should_skip_week(path, end, now) and (
-            breakdown_fresh((existing or {}).get("breakdown"), now, current=False, kind=slot["kind"])
-            or platform_split_cached((existing or {}).get("breakdown"))
-        ):
+        if week_is_cached(path, end, now, slot["kind"], current_start):
             if not existing:
                 continue
             if existing.get("current"):
@@ -1231,7 +1262,17 @@ def update_week_history(
             doc = existing
             print(f"week {label} cached", flush=True)
         else:
-            if should_skip_week(path, end, now) and existing:
+            closing = (not is_current) and now >= end and not snapshot_covers_week(existing, end)
+            if closing:
+                print(
+                    f"week {label} snapshot is older than the week end; writing the final snapshot",
+                    flush=True,
+                )
+            if (
+                should_skip_week(path, end, now)
+                and existing
+                and snapshot_covers_week(existing, end)
+            ):
                 doc = existing
                 if doc.get("current"):
                     doc["current"] = False
@@ -1239,6 +1280,7 @@ def update_week_history(
             elif is_current:
                 # Fetch this week's leaderboard now, not the copy taken before
                 # the historical Blitz backfill, so the total matches Blitz.
+                # A new week has no file yet; this write creates it.
                 doc = refresh_week(start, end, "thursday", now, compiled)
             else:
                 doc = refresh_week(start, end, slot["kind"], now, compiled)
@@ -3711,8 +3753,23 @@ def main() -> int:
         flush=True,
     )
 
+    # Week files first. GitHub often kills or delays the scheduled run, and the
+    # all-time scan is the slow part. The open week (no file yet, right after
+    # Thursday 00:00 UTC) and the week that just closed (snapshot older than
+    # its end) are on disk even if the rest of this process stops.
+    if "--rollover" in sys.argv:
+        print(
+            "scope=rollover: writing the open week and any closing week whose snapshot predates the week end",
+            flush=True,
+        )
+        update_week_history(compiled, now, None, None, week_start, week_end)
+        return 0
+
+    print("writing week snapshots before the full scan ...", flush=True)
+    week_index = update_week_history(compiled, now, None, None, week_start, week_end)
+    seed_addresses = {str(addr).lower() for addr in (week_index.get("blitzSeedWallets") or [])}
+
     periods: dict[str, dict] = {}
-    held_rows: dict[str, tuple[list[dict], int]] = {}
     all_rows: list[dict] | None = None
     all_total = 0
     for index, period in enumerate(PERIODS):
@@ -3720,23 +3777,22 @@ def main() -> int:
             time.sleep(REQUEST_PAUSE_S)
         print(f"fetching period={period} ...", flush=True)
         rows, total = fetch_leaderboard(f"?period={period}&")
-        held_rows[period] = (rows, total)
         if period == "all":
             all_rows = rows
             all_total = total
-        periods[period] = window_block(rows, period, compiled, total)
+        periods[period] = window_block(
+            rows, period, compiled, total, seed_addresses=seed_addresses
+        )
         print_summary(period, periods[period])
 
     print("fetching points week ...", flush=True)
     week_rows, week_total = fetch_leaderboard(f"?from={week_from}&to={week_to_date}&")
-    held_rows["week"] = (week_rows, week_total)
-    # Keep the full scan. window_block stores only the top rows, and the
-    # per-week file reuses this scan for the in-progress week.
     periods["week"] = window_block(
         week_rows,
         "week",
         compiled,
         week_total,
+        seed_addresses=seed_addresses,
         extra={
             "from": week_from,
             "to": week_to_date,
@@ -3799,35 +3855,7 @@ def main() -> int:
     }
 
     write_json(OUT_PATH, doc)
-    print(f"wrote {OUT_PATH}", flush=True)
-
-    week_index = update_week_history(
-        compiled,
-        now,
-        week_rows,
-        week_total,
-        week_start,
-        week_end,
-    )
-    seed_addresses = {str(addr).lower() for addr in (week_index.get("blitzSeedWallets") or [])}
-    for period, (rows, total) in held_rows.items():
-        extra = {
-            key: value
-            for key, value in periods[period].items()
-            if key not in {"period", "total_traders", "returned", "rows", "aggregate"}
-        }
-        periods[period] = window_block(
-            rows,
-            "week" if period == "week" else period,
-            compiled,
-            total,
-            extra=extra or None,
-            seed_addresses=seed_addresses,
-        )
-        print_summary(period + "+pools", periods[period])
-    doc["periods"] = periods
-    write_json(OUT_PATH, doc)
-    print(f"rewrote {OUT_PATH} with agent and seed excluded from retail and MM", flush=True)
+    print(f"wrote {OUT_PATH} with agent and seed excluded from retail and MM", flush=True)
     build_cumulative(compiled, now, all_rows, all_total, seed_addresses)
     return 0
 

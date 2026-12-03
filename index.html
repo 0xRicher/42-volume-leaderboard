@@ -859,7 +859,7 @@
       页面优先直连 <code>https://rest.ft.42.space</code>（该接口允许跨域）。24 小时、7 日、30 日和进行中的积分周会把交易者分页拉完再合计。
       页面上方可以在「成交量」和「Blitz」之间切换，一次只显示一种，选择会记在地址栏和本地。成交量视图里，进行中的一周大约每 60 秒重拉成交量拆分（普通交易、Blitz 真实玩家、Blitz 42 种子、Agent）。Blitz 视图里，进行中的一周大约每 60 秒只重拉 Blitz 玩家榜。标签页切到后台时暂停。进行中的一周，屏幕上的钱包和搜索框里的地址会另拉 Blitz 成交量，大约每 60 秒更新；还没回到的格子先显示快照，旁边有一个小点。
       「全部」窗口交易者约 6 万，全量合计由 GitHub Actions 写入 <code>data/leaderboard.json</code>，页面读这份快照，表格前 200 名仍走实时接口。
-      已经结束的积分周读 <code>data/weeks/</code>，不再每次重拉。积分接口没有跨域，积分榜也来自这份快照。
+      已经结束、并且快照不早于周末的积分周读 <code>data/weeks/</code>。刚结束、快照仍早于周末的一周会再向接口要一次最终数字。没有本周文件时，排行榜、成交量拆分和 Blitz 玩家也直接向接口要，不退回上一周。积分接口没有跨域，积分榜来自快照。
       GitHub 会拖延定时任务，快照往往几小时才更新一次。
       实时接口失败时，整页回退到快照。
       官方积分页 <a href="https://www.42.space/points" target="_blank" rel="noopener">42.space/points</a> 按积分排名。
@@ -915,6 +915,8 @@
       volumeRows: null,
       pointsRows: null,
       liveSplit: null,
+      heldLive: null,
+      heldBlitz: null,
       refreshPending: false,
       blitzSortKey: "pnl",
       blitzSortDir: "desc",
@@ -1518,19 +1520,41 @@
       }));
     }
 
-    function listedWeeks() {
-      const weeks = state.weekIndex?.weeks;
-      if (weeks && weeks.length) return weeks;
-      if (!state.week) return [];
-      return [{
-        start: state.week.from,
-        end: state.week.to,
+    function clockWeekEntry(clock, weekNumber) {
+      const iso = (date) => date.toISOString().replace(/\.\d{3}Z$/, "Z");
+      return {
+        start: clock.from,
+        end: clock.to,
+        startAt: iso(clock.start),
+        endExclusive: iso(clock.end),
         kind: "thursday",
+        group: "points",
+        weekNumber,
         current: true,
         hasPoints: false,
         pointsStatus: "not_distributed",
-        pointsNote: "",
-      }];
+        pointsNote: "这一周还没有快照。成交量、拆分和 Blitz 玩家直接向 42 接口读取。",
+        missingSnapshot: true,
+      };
+    }
+
+    function listedWeeks() {
+      const clock = state.week;
+      const raw = state.weekIndex?.weeks;
+      if (!raw || !raw.length) {
+        if (!clock) return [];
+        return [clockWeekEntry(clock, null)];
+      }
+      const weeks = raw.map((week) => ({
+        ...week,
+        current: Boolean(clock && week.start === clock.from),
+      }));
+      if (clock && !weeks.some((week) => week.start === clock.from)) {
+        const older = weeks.filter((week) => (week.group || "points") !== "pre" && week.start < clock.from);
+        const prevNumber = older.length ? Number(older[0].weekNumber) || 0 : 0;
+        weeks.unshift(clockWeekEntry(clock, prevNumber + 1));
+      }
+      return weeks;
     }
 
     function selectedWeekMeta() {
@@ -1556,7 +1580,7 @@
     }
 
     function weekOptionLabel(week) {
-      const currentStart = state.weekIndex?.current_start || state.week?.from;
+      const currentStart = state.week?.from || state.weekIndex?.current_start;
       const prevPoints = weeksInGroup("points").find((item) => item.start < currentStart);
       const bits = [];
       if (week.weekNumber) bits.push(`第${week.weekNumber}周`);
@@ -1593,9 +1617,11 @@
       if (blitz && els.poolCard) els.poolCard.hidden = true;
       const refreshPill = document.getElementById("refresh-pill");
       if (refreshPill) {
+        const weekStart = state.selectedWeekStart || state.week?.from;
+        const liveWeek = selectedWeekIsOpen() || shouldLiveFetchWeek(weekStart, state.week);
         const every = blitz
-          ? (selectedWeekIsOpen() ? "60 秒" : "关闭")
-          : (isViewingOpenWeek() ? "60 秒" : (state.period === "week" ? "关闭" : "30 秒"));
+          ? (liveWeek ? "60 秒" : "关闭")
+          : (isViewingOpenWeek() ? "60 秒" : (state.period === "week" ? (liveWeek ? "60 秒" : "关闭") : "30 秒"));
         refreshPill.textContent = "自动刷新：" + every;
       }
     }
@@ -1632,6 +1658,7 @@
         if (period) params.set("period", period);
         if (from) params.set("from", from);
         if (to) params.set("to", to);
+        await paceLiveRequest();
         const res = await fetch(`${API}?${params}`, { cache: "no-store" });
         if (!res.ok) throw new Error("live HTTP " + res.status);
         const json = await res.json();
@@ -1738,6 +1765,60 @@
       return kind !== "distribution";
     }
 
+    function justClosedStart(current) {
+      if (!current?.start) return null;
+      const startMs = current.start.getTime();
+      const weeks = state.weekIndex?.weeks || [];
+      const match = weeks.find((week) => {
+        if (!week?.endExclusive || week.group === "pre") return false;
+        const end = new Date(week.endExclusive).getTime();
+        return Number.isFinite(end) && Math.abs(end - startMs) < 1000;
+      });
+      if (match?.start) return match.start;
+      return new Date(startMs - 7 * 86400000).toISOString().slice(0, 10);
+    }
+
+    function snapshotCoversWeekEnd(doc) {
+      if (!doc) return false;
+      const raw = doc.breakdown?.fetched_at;
+      const endRaw = doc.end_exclusive;
+      if (!raw || !endRaw) return false;
+      const fetched = new Date(raw).getTime();
+      const end = new Date(endRaw).getTime();
+      if (!Number.isFinite(fetched) || !Number.isFinite(end)) return false;
+      return fetched >= end;
+    }
+
+    function weekKindFor(start) {
+      if (state.weekDoc && state.weekDoc.start === start && state.weekDoc.kind) return state.weekDoc.kind;
+      return selectedWeekMeta()?.kind || "thursday";
+    }
+
+    function closedWeekWantsLive(start, current) {
+      if (!start || !current || start === current.from) return false;
+      const kind = weekKindFor(start);
+      if (kind === "pre" || kind === "distribution") return false;
+      if (start !== justClosedStart(current)) return false;
+      const doc = state.weekDoc && state.weekDoc.start === start ? state.weekDoc : null;
+      return !snapshotCoversWeekEnd(doc);
+    }
+
+    function shouldLiveFetchWeek(start, current) {
+      if (!start || !current) return false;
+      const kind = weekKindFor(start);
+      if (kind === "pre" || kind === "distribution") return false;
+      if (start === current.from) return true;
+      if (!closedWeekWantsLive(start, current)) return false;
+      if (!isBlitzView() && state.heldLive?.week === start && state.heldLive.split?.ok) return false;
+      if (
+        isBlitzView()
+        && state.heldBlitz?.week === start
+        && state.heldBlitz.board?.ok
+        && state.heldBlitz.real?.ok
+      ) return false;
+      return true;
+    }
+
     function isViewingOpenWeek() {
       return state.period === "week" && selectedWeekIsOpen();
     }
@@ -1751,6 +1832,7 @@
     }
 
     async function fetchJsonLive(url) {
+      await paceLiveRequest();
       const res = await fetch(url, { cache: "no-store" });
       if (!res.ok) throw new Error("live HTTP " + res.status);
       const json = await res.json();
@@ -1801,7 +1883,13 @@
 
     async function agentWeeklyVolumes(bounds) {
       const ids = agentIds();
-      const cached = state.weekDoc?.breakdown?.agents || {};
+      // Cumulative mining volume minus the week-start baseline is only the
+      // open week. A closed week must use the history window, or the new
+      // week's trades get added on top of the week that just ended.
+      const weekStillOpen = bounds.end.getTime() > Date.now() + 1000;
+      const cached = weekStillOpen && state.weekDoc?.start === bounds.from
+        ? (state.weekDoc?.breakdown?.agents || {})
+        : {};
       const baselines = {};
       let haveBaseline = true;
       for (const id of ids) {
@@ -1862,7 +1950,10 @@
       const regular = total - blitzTotal - agentSum;
       const parts = regular + blitzReal + blitzSeed + agentSum;
       if (Math.abs(parts - total) > 1) throw new Error("split does not add up");
-      let note = "屏幕上的钱包会另拉 Blitz 成交量，没回到之前先显示快照。普通交易 = 本周排行榜总成交量 − Blitz − Agent。";
+      const closed = bounds.end.getTime() <= Date.now();
+      let note = closed
+        ? "这一周已经结束。数字是刚刚向接口要到的最终拆分。普通交易 = 排行榜总成交量 − Blitz − Agent。"
+        : "屏幕上的钱包会另拉 Blitz 成交量，没回到之前先显示快照。普通交易 = 本周排行榜总成交量 − Blitz − Agent。";
       if (regular < -1) note += " 普通交易差额为负：Blitz 与 Agent 之和大于本周排行榜总成交量。";
       return {
         status: "ok",
@@ -1879,24 +1970,41 @@
     }
 
     async function refreshLiveSplit(total, bounds) {
-      if (!isViewingOpenWeek() || document.hidden || isBlitzView()) return;
+      const start = bounds?.from;
+      if (!start || document.hidden || isBlitzView()) {
+        state.splitPending = false;
+        return;
+      }
+      if ((state.selectedWeekStart || state.week?.from) !== start) {
+        state.splitPending = false;
+        return;
+      }
+      if (!shouldLiveFetchWeek(start, state.week)) {
+        state.splitPending = false;
+        return;
+      }
       const seq = loadSeq;
       try {
         const breakdown = await fetchLiveSplit(total, bounds);
-        if (seq !== loadSeq || !isViewingOpenWeek()) return;
-        state.liveSplit = { ok: true, at: new Date(), breakdown };
+        if (seq !== loadSeq || (state.selectedWeekStart || state.week?.from) !== start) return;
+        state.splitPending = false;
+        state.liveSplit = { ok: true, at: new Date(), breakdown, week: start };
       } catch (err) {
         if (seq !== loadSeq) return;
-        state.liveSplit = { ok: false };
+        state.splitPending = false;
+        if (state.liveSplit?.week !== start || !state.liveSplit?.ok) {
+          state.liveSplit = { ok: false, week: start };
+        }
       }
       if (seq === loadSeq && state.period === "week") render();
     }
 
     function activeBreakdown() {
-      if (isViewingOpenWeek() && state.liveSplit?.ok && state.liveSplit.breakdown) {
+      const start = state.selectedWeekStart || state.week?.from;
+      if (state.liveSplit?.ok && state.liveSplit.week === start && state.liveSplit.breakdown) {
         return { breakdown: state.liveSplit.breakdown, live: true, at: state.liveSplit.at };
       }
-      const breakdown = state.weekDoc?.breakdown || null;
+      const breakdown = state.weekDoc && state.weekDoc.start === start ? state.weekDoc.breakdown : null;
       return { breakdown, live: false, at: breakdown?.fetched_at || null };
     }
 
@@ -1939,23 +2047,42 @@
       state.weekDoc = doc && doc.start === start ? doc : null;
       state.weekHasPoints = Boolean(state.weekDoc?.hasPoints);
       state.weekPointsNote = state.weekDoc?.points?.note || selectedWeekMeta()?.pointsNote || "";
+      if (
+        state.heldBlitz?.week === start
+        && start !== current.from
+        && state.heldBlitz.board?.ok
+        && state.heldBlitz.real?.ok
+      ) {
+        state.blitzLive = state.heldBlitz.board;
+        state.blitzRealLive = state.heldBlitz.real;
+        paintWeek();
+        renderBlitz();
+        return;
+      }
       if (!selectedWeekIsOpen()) {
         state.blitzLive = null;
         state.blitzRealLive = null;
       }
       paintWeek();
       renderBlitz();
-      if (selectedWeekIsOpen() && !document.hidden) {
-        const bounds = openBounds || {
-          start: current.start,
-          end: current.end,
-          from: current.from,
-          to: current.to,
-        };
+      if (!document.hidden && (selectedWeekIsOpen() || shouldLiveFetchWeek(start, current))) {
+        const bounds = start === current.from
+          ? (openBounds || { start: current.start, end: current.end, from: current.from, to: current.to })
+          : activeWeekBounds();
         await Promise.all([
           refreshLiveBlitz(bounds),
           realPromise || refreshLiveBlitzReal(bounds),
         ]);
+        if (
+          seq === loadSeq
+          && start !== current.from
+          && state.blitzLive?.ok
+          && state.blitzLive.from === start
+          && state.blitzRealLive?.ok
+          && state.blitzRealLive.week === start
+        ) {
+          state.heldBlitz = { week: start, board: state.blitzLive, real: state.blitzRealLive };
+        }
       }
     }
 
@@ -2149,12 +2276,29 @@
       state.weekHasPoints = Boolean(state.weekDoc?.hasPoints);
       state.weekPointsNote = state.weekDoc?.points?.note || selectedWeekMeta()?.pointsNote || "";
       paintWeek();
-      const isLiveCurrent = start === current.from && (state.weekDoc?.kind || "thursday") !== "distribution";
       const pointRows = pointsBoardRows(state.weekDoc?.points?.rows);
       const map = pointsMap(state.weekDoc?.points?.rows);
+      if (start !== current.from && state.heldLive?.week === start && state.heldLive.split?.ok) {
+        state.liveSplit = state.heldLive.split;
+        rememberWeekRows(state.heldLive.volumeRows, state.heldLive.pointsRows);
+        applyData({
+          rows: state.rows,
+          aggregate: state.heldLive.aggregate,
+          aggregateSource: "live",
+          totalTraders: state.heldLive.totalTraders,
+          updatedAt: state.heldLive.updatedAt,
+          sourceKind: "live",
+          sourceText: "实时最终",
+        });
+        return;
+      }
+      const liveThis = shouldLiveFetchWeek(start, current);
+      const bounds = start === current.from
+        ? { start: current.start, end: current.end, from: current.from, to: current.to, current: true }
+        : activeWeekBounds();
 
-      if (!isLiveCurrent) {
-        state.liveSplit = null;
+      if (!liveThis) {
+        if (state.liveSplit?.week !== start) state.liveSplit = null;
         state.blitzLive = null;
         const block = state.weekDoc?.volume;
         if (!block || !Array.isArray(block.rows)) {
@@ -2189,33 +2333,56 @@
         els.tbody.innerHTML = `<tr><td colspan="${cols}" class="loading">正在分页拉取本周全部交易者… ${formatInt(got)}${totalText}</td></tr>`;
       };
       try {
-        const live = await fetchWindow({ from: current.from, to: current.to, onProgress: progress });
+        const live = await fetchWindow({ from: bounds.from, to: bounds.to, onProgress: progress });
         if (seq !== loadSeq || isBlitzView()) return;
         const volumeRows = attachPool(decorate(attachPoints(live.rows, map), "week"));
         const pointsRows = attachPool(decorate(pointRows, "week"));
         rememberWeekRows(volumeRows, pointsRows);
         const aggregate = aggregateRows(volumeRows, live.totalTraders);
+        const updatedAt = new Date().toISOString();
+        const open = start === current.from;
+        state.splitPending = true;
         applyData({
           rows: state.rows,
           aggregate,
           aggregateSource: "live",
           totalTraders: live.totalTraders,
-          updatedAt: new Date().toISOString(),
+          updatedAt,
           sourceKind: "live",
-          sourceText: state.weekHasPoints ? "实时成交量 · 积分来自快照" : "实时全量",
+          sourceText: open
+            ? (state.weekHasPoints ? "实时成交量 · 积分来自快照" : "实时全量")
+            : "实时最终",
         });
-        if (volumeRows.length) {
-          await refreshLiveSplit(aggregate.total_volume, { start: current.start, end: current.end });
+        if (Number.isFinite(Number(aggregate.total_volume))) {
+          await refreshLiveSplit(aggregate.total_volume, bounds);
         } else if (seq === loadSeq && !isBlitzView()) {
-          state.liveSplit = { ok: false };
+          state.liveSplit = { ok: false, week: start };
           render();
+        }
+        if (
+          seq === loadSeq
+          && !open
+          && state.liveSplit?.ok
+          && state.liveSplit.week === start
+        ) {
+          state.heldLive = {
+            week: start,
+            volumeRows,
+            pointsRows,
+            aggregate,
+            totalTraders: live.totalTraders,
+            updatedAt,
+            split: state.liveSplit,
+          };
         }
       } catch (liveErr) {
         if (liveErr && liveErr.viewChanged) return;
         if (seq !== loadSeq || isBlitzView()) return;
-        state.liveSplit = { ok: false };
+        if (state.liveSplit?.week !== start || !state.liveSplit?.ok) {
+          state.liveSplit = { ok: false, week: start };
+        }
         const block = state.weekDoc?.volume;
-        if (block && Array.isArray(block.rows) && block.from === current.from) {
+        if (block && Array.isArray(block.rows) && block.from === bounds.from) {
           const volumeRows = attachPool(decorate(attachPoints(normalizeApiRows(block.rows), map), "week"));
           const pointsRows = attachPool(decorate(pointRows, "week"));
           rememberWeekRows(volumeRows, pointsRows);
@@ -2571,11 +2738,16 @@
       }
       if (state.period === "week") {
         const bounds = activeWeekBounds();
+        const liveHere = state.liveSplit?.ok && state.liveSplit.week === (state.selectedWeekStart || state.week?.from);
         const when = bounds.current
-          ? (state.liveSplit?.ok
+          ? (liveHere
             ? "本周排行榜和成交量拆分来自刚刚的实时接口。屏幕上的钱包会另拉 Blitz 成交量，没回到之前先显示快照。"
             : "本周排行榜来自刚刚的实时全量分页。成交量拆分暂时用快照。屏幕上的钱包会另拉 Blitz 成交量。")
-          : "这一周已经结束，成交量和上方合计来自快照，例行更新不会重拉。";
+          : (liveHere
+            ? "这一周已经结束。快照早于周末，成交量和拆分是刚刚向接口要到的最终数字。"
+            : (closedWeekWantsLive(state.selectedWeekStart || state.week?.from, state.week)
+              ? "这一周已经结束，快照早于周末。正在向接口要最终数字，还没回到之前先显示快照。"
+              : "这一周已经结束，成交量和上方合计来自快照。"));
         const status = state.weekDoc?.points?.status || selectedWeekMeta()?.pointsStatus || "";
         const points = state.weekHasPoints
           ? "积分榜按钱包地址并上了同一周的成交量，行里有积分排名、积分、成交量和做市徽章。"
@@ -2668,10 +2840,16 @@
         });
       };
       if (live && at) {
+        state.splitPending = false;
         els.poolUpdated.classList.add("live");
         els.poolUpdated.textContent = "实时 · 更新于 " + formatClock(at) + " (东京时间)";
         card.dataset.split = "live";
+      } else if (state.splitPending && !at) {
+        els.poolUpdated.classList.add("snap");
+        els.poolUpdated.textContent = "正在读取";
+        card.dataset.split = "loading";
       } else {
+        state.splitPending = false;
         els.poolUpdated.classList.add("snap");
         els.poolUpdated.textContent = at ? "缓存 · 更新于 " + formatTime(at) : "缓存";
         card.dataset.split = "cache";
@@ -2858,7 +3036,7 @@
       });
     }
 
-    function takeLiveVolumeSlot() {
+    function reserveLiveSlot() {
       const now = Date.now();
       while (liveVolumeStarts.length && now - liveVolumeStarts[0] >= 1000) liveVolumeStarts.shift();
       if (liveVolumeStarts.length >= LIVE_VOL_RATE_PER_SEC) {
@@ -2868,10 +3046,25 @@
       return 0;
     }
 
+    function takeLiveVolumeSlot() {
+      return reserveLiveSlot();
+    }
+
+    async function paceLiveRequest() {
+      for (;;) {
+        const wait = reserveLiveSlot();
+        if (wait <= 0) return;
+        await sleep(wait);
+      }
+    }
+
     function blitzPlayersView() {
       const snap = state.weekDoc?.blitzPlayers;
       const snapPlayers = Array.isArray(snap?.players) ? snap.players : [];
-      const useLive = selectedWeekIsOpen() && state.blitzLive?.ok && Array.isArray(state.blitzLive.players);
+      const selectedStart = state.selectedWeekStart || state.week?.from;
+      const useLive = state.blitzLive?.ok
+        && state.blitzLive.from === selectedStart
+        && Array.isArray(state.blitzLive.players);
       const source = useLive ? state.blitzLive.players : snapPlayers;
       const storedVolume = new Map();
       for (const row of snapPlayers) {
@@ -2955,8 +3148,7 @@
       const week = state.selectedWeekStart || state.week?.from || "";
       const live = state.blitzRealLive;
       if (
-        selectedWeekIsOpen()
-        && live
+        live
         && live.ok
         && live.week === week
         && finiteNumber(live.volume) != null
@@ -2969,9 +3161,10 @@
     }
 
     async function refreshLiveBlitzReal(bounds) {
-      if (!isBlitzView() || !selectedWeekIsOpen() || document.hidden) return;
+      if (!isBlitzView() || document.hidden || !bounds) return;
       const seq = loadSeq;
       const weekFrom = bounds.from;
+      if ((state.selectedWeekStart || state.week?.from) !== weekFrom) return;
       const frm = Math.floor(new Date(bounds.start).getTime() / 1000);
       const to = Math.floor(new Date(bounds.end).getTime() / 1000);
       if (!Number.isFinite(frm) || !Number.isFinite(to) || !(to > frm)) return;
@@ -2979,7 +3172,7 @@
         const payload = await fetchJsonLive(
           `${API_ROOT}/token-races/volume?from=${frm}&to=${to}&excludeSeed=true`,
         );
-        if (seq !== loadSeq || !selectedWeekIsOpen()) return;
+        if (seq !== loadSeq) return;
         if ((state.selectedWeekStart || state.week?.from) !== weekFrom) return;
         const volume = finiteNumber(payload?.data?.totalVolume);
         if (volume == null) throw new Error("missing totalVolume");
@@ -2994,12 +3187,13 @@
     }
 
     async function refreshLiveBlitz(bounds) {
-      if (!isBlitzView() || !selectedWeekIsOpen() || document.hidden) return;
+      if (!isBlitzView() || document.hidden || !bounds) return;
       const seq = loadSeq;
       const weekFrom = bounds.from;
+      if ((state.selectedWeekStart || state.week?.from) !== weekFrom) return;
       try {
         const live = await fetchBlitzLeaderboard(bounds.from, bounds.to);
-        if (seq !== loadSeq || !selectedWeekIsOpen()) return;
+        if (seq !== loadSeq) return;
         if ((state.selectedWeekStart || state.week?.from) !== weekFrom) return;
         state.blitzLive = {
           ok: true,
@@ -3575,7 +3769,7 @@
         <p>起始时刻是配置里的单个值 <code>${escapeHtml(labels.pointsWeekStart)}</code>，一周 7 天，结束于下一周开始前的最后一分钟。成交量直接用排行榜的 <code>from</code> / <code>to</code>（UTC 日历日，含首尾，和 <code>period</code> 互斥）。周四日期到周三日期，正好覆盖文档里的周四 00:00 UTC 至周三 23:59 UTC。官方文档写明这两个参数存在，实时请求也接受尚未结束的 <code>to</code>，返回的是截至目前的本周成交量。因此不需要用全历史成交量去减周初基线。</p>
         <h3>积分周历史</h3>
         <p>第 1 周是积分上线发放窗口（2026-11-04 00:00 UTC 到 2026-11-12 00:00 UTC，8 天）。第 2 周从 2026-11-12 的周四开始，之后每七天一周。「上一周」在积分周之间切换，从本周回到第 1 周。更早的周四只有成交量，收在下拉里的「积分前」，不编号。和上线窗口重叠的 2026-11-05 那一周不单列。</p>
-        <p>选中的一周同时给出成交量排行榜，以及全平台总成交量、交易者人数、做市/机器人占比和散户成交量。积分榜只有积分接口按同一起止时间返回了发放数据时才出现，并按钱包地址并上成交量和做市徽章。对不上的周标成「仅成交量」，不会把别的周的积分填进来。已经结束并且积分状态已经确定的周写在 <code>data/weeks/&lt;开始日期&gt;.json</code>，例行更新发现文件齐全就跳过。进行中的一周在浏览器里刷新成交量和成交量拆分。屏幕上的钱包和搜索框里的地址会另拉 Blitz 成交量；其余钱包先用快照。标签页在后台时不请求。</p>
+        <p>选中的一周同时给出成交量排行榜，以及全平台总成交量、交易者人数、做市/机器人占比和散户成交量。积分榜只有积分接口按同一起止时间返回了发放数据时才出现，并按钱包地址并上成交量和做市徽章。对不上的周标成「仅成交量」，不会把别的周的积分填进来。已经结束并且积分状态已经确定的周写在 <code>data/weeks/&lt;开始日期&gt;.json</code>，例行更新发现文件齐全就跳过。进行中的一周即使还没有周文件，也按时钟（周四 00:00 UTC）在浏览器里刷新成交量、成交量拆分和 Blitz 玩家，不退回上一周的快照。刚结束的一周如果快照早于周末，会再向接口要一次最终数字，成功标「实时」，失败才标「缓存」。屏幕上的钱包和搜索框里的地址会另拉 Blitz 成交量；其余钱包先用快照。标签页在后台时不请求。</p>
         <ul>${sources}</ul>
         <p>站点的积分页没有单独的 epoch 接口。<code>latestWeek</code> 是最近一个已经发放的积分周（结束时刻不含在内），不是正在进行的这一周。第一周从公告日 2026-11-04 00:00 UTC 算到 2026-11-12 00:00 UTC，长 8 天；之后的周期按上面的周四规则。积分接口没有对第三方页面开放 CORS，对照信息由 <code>fetch.py</code> 写入快照。</p>
         <h3>市场列表成交量</h3>
@@ -3609,7 +3803,7 @@
     });
 
     els.weekCurrent.addEventListener("click", () => {
-      const current = state.weekIndex?.current_start || state.week?.from;
+      const current = state.week?.from || state.weekIndex?.current_start;
       if (!current || current === state.selectedWeekStart) return;
       state.selectedWeekStart = current;
       syncWeekQuery();
@@ -3668,22 +3862,38 @@
         return;
       }
       state.cumulative = start === CUMULATIVE_ID;
-      if (!selectedWeekIsOpen()) {
+      const week = state.week;
+      const closedLive = Boolean(week) && shouldLiveFetchWeek(start, week);
+      if (!selectedWeekIsOpen() && !closedLive && !(state.heldBlitz?.week === start && state.heldBlitz.board?.ok)) {
         state.blitzLive = null;
         state.blitzRealLive = null;
+      } else if (state.heldBlitz?.week === start && state.heldBlitz.board?.ok) {
+        state.blitzLive = state.heldBlitz.board;
+        state.blitzRealLive = state.heldBlitz.real;
       }
       paintWeek();
       renderBlitz();
-      if (!selectedWeekIsOpen() || document.hidden) return;
-      const week = state.week;
-      if (!week) return;
-      const bounds = { start: week.start, end: week.end, from: week.from, to: week.to };
+      if (document.hidden || !week || (!selectedWeekIsOpen() && !closedLive)) return;
+      const bounds = start === week.from
+        ? { start: week.start, end: week.end, from: week.from, to: week.to }
+        : activeWeekBounds();
+      if (!bounds?.from) return;
       const at = state.blitzLive?.at;
-      const boardStale = !state.blitzLive?.ok || !at || Date.now() - at.getTime() > OPEN_WEEK_REFRESH_MS;
-      const realAt = state.blitzRealLive?.ok && state.blitzRealLive.week === week.from ? state.blitzRealLive.at : null;
-      const realStale = !realAt || Date.now() - realAt.getTime() > OPEN_WEEK_REFRESH_MS;
-      if (boardStale) refreshLiveBlitz(bounds);
-      if (realStale) refreshLiveBlitzReal(bounds);
+      const boardStale = !state.blitzLive?.ok || state.blitzLive.from !== start || !at || (selectedWeekIsOpen() && Date.now() - at.getTime() > OPEN_WEEK_REFRESH_MS);
+      const realAt = state.blitzRealLive?.ok && state.blitzRealLive.week === start ? state.blitzRealLive.at : null;
+      const realStale = !realAt || (selectedWeekIsOpen() && Date.now() - realAt.getTime() > OPEN_WEEK_REFRESH_MS);
+      const boardJob = boardStale ? refreshLiveBlitz(bounds) : Promise.resolve();
+      const realJob = realStale ? refreshLiveBlitzReal(bounds) : Promise.resolve();
+      if (!selectedWeekIsOpen()) {
+        Promise.all([boardJob, realJob]).then(() => {
+          if (
+            state.blitzLive?.ok && state.blitzLive.from === start
+            && state.blitzRealLive?.ok && state.blitzRealLive.week === start
+          ) {
+            state.heldBlitz = { week: start, board: state.blitzLive, real: state.blitzRealLive };
+          }
+        });
+      }
     }
 
     document.getElementById("view-tabs").addEventListener("click", (ev) => {
@@ -3859,8 +4069,10 @@
       await load(state.period);
       let refreshToken = 0;
       function refreshDelay() {
-        if (isBlitzView()) return OPEN_WEEK_REFRESH_MS;
-        return isViewingOpenWeek() ? OPEN_WEEK_REFRESH_MS : REFRESH_MS;
+        const start = state.selectedWeekStart || state.week?.from;
+        const liveWeek = isViewingOpenWeek() || shouldLiveFetchWeek(start, state.week);
+        if (isBlitzView()) return liveWeek ? OPEN_WEEK_REFRESH_MS : REFRESH_MS;
+        return liveWeek ? OPEN_WEEK_REFRESH_MS : REFRESH_MS;
       }
       async function runScheduledRefresh() {
         if (document.hidden) {
@@ -3869,17 +4081,27 @@
           return;
         }
         if (isBlitzView()) {
-          if (!selectedWeekIsOpen()) {
+          const week = state.week;
+          const start = state.selectedWeekStart || week?.from;
+          if (!week || (!selectedWeekIsOpen() && !shouldLiveFetchWeek(start, week))) {
             queueRefresh();
             return;
           }
-          const week = state.week;
-          if (week) {
-            const bounds = { start: week.start, end: week.end, from: week.from, to: week.to };
+          const bounds = start === week.from
+            ? { start: week.start, end: week.end, from: week.from, to: week.to }
+            : activeWeekBounds();
+          if (bounds?.from) {
             await Promise.all([
               refreshLiveBlitz(bounds),
               refreshLiveBlitzReal(bounds),
             ]);
+            if (
+              !selectedWeekIsOpen()
+              && state.blitzLive?.ok && state.blitzLive.from === start
+              && state.blitzRealLive?.ok && state.blitzRealLive.week === start
+            ) {
+              state.heldBlitz = { week: start, board: state.blitzLive, real: state.blitzRealLive };
+            }
           }
           queueRefresh();
           return;
@@ -3890,6 +4112,7 @@
           && state.selectedWeekStart
           && currentFrom
           && state.selectedWeekStart !== currentFrom
+          && !shouldLiveFetchWeek(state.selectedWeekStart, state.week)
         ) {
           queueRefresh();
           return;
