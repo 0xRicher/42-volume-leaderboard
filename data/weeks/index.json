@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-03T07:55:44Z",
+  "updated_at": "2026-12-03T07:57:10Z",
   "points_week_start": "Thursday 00:00 UTC",
   "points_launch": {
     "from": "2026-11-04T00:00:00.000Z",
@@ -34,12 +34,12 @@
       "pointsNote": "这一周的积分还没发放。页面不会用其他周的积分充数。",
       "totals": {
         "traders": 151,
-        "total_volume": 1998181.0678793844,
-        "mm_share_pct": 76.90932141755057,
-        "mm_volume": 1536787.5,
+        "total_volume": 2010451.3349659005,
+        "mm_share_pct": 77.03867151931185,
+        "mm_volume": 1548825.0,
         "mm_count": 5,
-        "retail_volume": 153029.47790577894,
-        "retail_share_pct": 7.6584389856213075,
+        "retail_volume": 153262.24499229513,
+        "retail_share_pct": 7.623275546477958,
         "retail_count": 143,
         "agent_volume": 308364.08997360617,
         "agent_count": 3,
@@ -51,8 +51,8 @@
       "breakdown": {
         "status": "ok",
         "fetchedAt": "2026-12-03T07:40:39Z",
-        "total": 1998181.0678793844,
-        "regular": 281114.4264784483,
+        "total": 2010451.3349659005,
+        "regular": 293384.69356496446,
         "blitzTotal": 1442437.273976454,
         "blitzReal": 1938.9806265270938,
         "blitzSeed": 1440498.293349927,
@@ -2097,7 +2097,7 @@
     "0x28aedaf59d20903c51989dcc94be57b99b0784b3"
   ],
   "agentsNow": {
-    "fetched_at": "2026-12-03T07:55:45Z",
+    "fetched_at": "2026-12-03T07:57:10Z",
     "agents": [
       {
         "agent": "codex",
