@@ -15,7 +15,7 @@
       "from": "2026-12-03T00:00:00.000Z",
       "to": "2026-12-10T00:00:00.000Z"
     },
-    "fetched_at": "2026-12-06T00:16:33Z",
+    "fetched_at": "2026-12-06T07:51:25Z",
     "snapshot_id": "16",
     "updated_at": "2026-12-03T07:22:14.307083+00:00",
     "period": {
@@ -33,114 +33,114 @@
   },
   "volume": {
     "period": "week",
-    "total_traders": 719,
+    "total_traders": 727,
     "returned": 200,
     "rows": [
       {
         "rank": 1,
         "trader": "0xEaFaF83FA2fBe239bb01962471cBD05789714e09",
-        "volume": 5775997.5,
-        "pnl": -43782.47340264494,
-        "pnl_pct": -0.7580071390724276,
+        "volume": 6433245.0,
+        "pnl": -50105.971026832965,
+        "pnl_pct": -0.7788599847640338,
         "win_rate": 0.0,
-        "trade_count": 4425,
+        "trade_count": 4920,
         "profitable_sells": 0,
         "losing_sells": 0,
-        "winning_predictions": 1475,
-        "losing_predictions": 2950,
+        "winning_predictions": 1640,
+        "losing_predictions": 3280,
         "points_rank": null,
         "points": null,
         "name": null,
         "blitz_volume": 0.0,
-        "regular_volume": 5775997.5,
+        "regular_volume": 6433245.0,
         "pool_role": "trader"
       },
       {
         "rank": 2,
         "trader": "0xD1D6872BD75cFB0C221D69055D67035A627d341C",
-        "volume": 5422095.0,
-        "pnl": -48267.68411012308,
-        "pnl_pct": -0.8902035857011558,
+        "volume": 6084960.0,
+        "pnl": -54697.97624265446,
+        "pnl_pct": -0.8989044503604702,
         "win_rate": 0.0,
-        "trade_count": 4158,
+        "trade_count": 4659,
         "profitable_sells": 0,
         "losing_sells": 0,
-        "winning_predictions": 1386,
-        "losing_predictions": 2772,
+        "winning_predictions": 1553,
+        "losing_predictions": 3106,
         "points_rank": null,
         "points": null,
         "name": null,
         "blitz_volume": 0.0,
-        "regular_volume": 5422095.0,
+        "regular_volume": 6084960.0,
         "pool_role": "trader"
       },
       {
         "rank": 3,
         "trader": "0x28AeDAF59D20903C51989DcC94BE57b99b0784b3",
-        "volume": 5354280.0,
-        "pnl": -45946.91338912466,
-        "pnl_pct": -0.8581343035688208,
+        "volume": 5873497.5,
+        "pnl": -51098.69225878469,
+        "pnl_pct": -0.8699874692852886,
         "win_rate": 0.0,
-        "trade_count": 4083,
+        "trade_count": 4473,
         "profitable_sells": 0,
         "losing_sells": 0,
-        "winning_predictions": 1361,
-        "losing_predictions": 2722,
+        "winning_predictions": 1491,
+        "losing_predictions": 2982,
         "points_rank": null,
         "points": null,
         "name": null,
         "blitz_volume": 0.0,
-        "regular_volume": 5354280.0,
+        "regular_volume": 5873497.5,
         "pool_role": "trader"
       },
       {
         "rank": 4,
         "trader": "0xD620a91E47a31CEfAe93dD761a271Cecbe6eCcD0",
-        "volume": 4429402.5,
-        "pnl": -45699.29076027196,
-        "pnl_pct": -1.031725853775356,
+        "volume": 4983930.0,
+        "pnl": -51239.32593538244,
+        "pnl_pct": -1.028090802547035,
         "win_rate": 0.0,
-        "trade_count": 3360,
+        "trade_count": 3780,
         "profitable_sells": 0,
         "losing_sells": 0,
-        "winning_predictions": 1120,
-        "losing_predictions": 2240,
+        "winning_predictions": 1260,
+        "losing_predictions": 2520,
         "points_rank": null,
         "points": null,
         "name": null,
         "blitz_volume": 0.0,
-        "regular_volume": 4429402.5,
+        "regular_volume": 4983930.0,
         "pool_role": "trader"
       },
       {
         "rank": 5,
         "trader": "0xcfc3e5bA5F8432912A369Dc1e04733e5485Fc7e6",
-        "volume": 4140900.0,
-        "pnl": -41072.10591207595,
-        "pnl_pct": -0.9918642302899358,
+        "volume": 4662525.0,
+        "pnl": -46175.70781782846,
+        "pnl_pct": -0.9903583963159115,
         "win_rate": 0.0,
-        "trade_count": 3123,
+        "trade_count": 3513,
         "profitable_sells": 0,
         "losing_sells": 0,
-        "winning_predictions": 1041,
-        "losing_predictions": 2082,
+        "winning_predictions": 1171,
+        "losing_predictions": 2342,
         "points_rank": null,
         "points": null,
         "name": null,
         "blitz_volume": 0.0,
-        "regular_volume": 4140900.0,
+        "regular_volume": 4662525.0,
         "pool_role": "trader"
       },
       {
         "rank": 6,
         "trader": "0x66544aCf5d062e57f84d3dCb032880F9ACb27718",
-        "volume": 856241.4354922776,
-        "pnl": -31389.12508665353,
-        "pnl_pct": -3.665919889593644,
+        "volume": 947826.9369058531,
+        "pnl": -34754.02399644769,
+        "pnl_pct": -3.6667056656883963,
         "win_rate": 0.0,
-        "trade_count": 321,
+        "trade_count": 340,
         "profitable_sells": 0,
-        "losing_sells": 321,
+        "losing_sells": 340,
         "winning_predictions": 0,
         "losing_predictions": 0,
         "points_rank": null,
@@ -153,13 +153,13 @@
       {
         "rank": 7,
         "trader": "0x7597540e4AdFa8362cDa673B175f8BdBEA3936de",
-        "volume": 850284.2457066299,
-        "pnl": -31126.972937172406,
-        "pnl_pct": -3.6607726291934637,
+        "volume": 937055.8408385238,
+        "pnl": -34308.59922437238,
+        "pnl_pct": -3.6613185393168624,
         "win_rate": 0.0,
-        "trade_count": 313,
+        "trade_count": 331,
         "profitable_sells": 0,
-        "losing_sells": 313,
+        "losing_sells": 331,
         "winning_predictions": 0,
         "losing_predictions": 0,
         "points_rank": null,
@@ -172,13 +172,13 @@
       {
         "rank": 8,
         "trader": "0x583AF2BD8A25B2E5886176B7D5bfA4D209e5b8d4",
-        "volume": 828699.0646067646,
-        "pnl": -30577.750858695777,
-        "pnl_pct": -3.6898498097383006,
+        "volume": 929890.196556869,
+        "pnl": -34332.281028162404,
+        "pnl_pct": -3.692079038502129,
         "win_rate": 0.0,
-        "trade_count": 334,
+        "trade_count": 355,
         "profitable_sells": 0,
-        "losing_sells": 334,
+        "losing_sells": 355,
         "winning_predictions": 0,
         "losing_predictions": 0,
         "points_rank": null,
@@ -209,6 +209,63 @@
       },
       {
         "rank": 10,
+        "trader": "0x3e56a3118493e0433490E6d06190734149Eb99eE",
+        "volume": 31701.353820764256,
+        "pnl": -492.61346731948186,
+        "pnl_pct": -1.5539193376556117,
+        "win_rate": 0.0,
+        "trade_count": 814,
+        "profitable_sells": 0,
+        "losing_sells": 814,
+        "winning_predictions": 0,
+        "losing_predictions": 0,
+        "points_rank": null,
+        "points": null,
+        "name": null,
+        "blitz_volume": 0.0,
+        "regular_volume": 31701.353820764256,
+        "pool_role": "trader"
+      },
+      {
+        "rank": 11,
+        "trader": "0xc322fF4D3AA0516F5Be03e4fE3C5d5F80de1130B",
+        "volume": 30405.53427343642,
+        "pnl": -471.9276893325821,
+        "pnl_pct": -1.552111155451323,
+        "win_rate": 0.0,
+        "trade_count": 783,
+        "profitable_sells": 0,
+        "losing_sells": 783,
+        "winning_predictions": 0,
+        "losing_predictions": 0,
+        "points_rank": null,
+        "points": null,
+        "name": null,
+        "blitz_volume": 0.0,
+        "regular_volume": 30405.53427343642,
+        "pool_role": "trader"
+      },
+      {
+        "rank": 12,
+        "trader": "0x3D3796bF67E0440C635B6f61F44a6a76F8AFd722",
+        "volume": 30123.101983973807,
+        "pnl": -469.4740219425363,
+        "pnl_pct": -1.558518183792318,
+        "win_rate": 0.0,
+        "trade_count": 773,
+        "profitable_sells": 0,
+        "losing_sells": 773,
+        "winning_predictions": 0,
+        "losing_predictions": 0,
+        "points_rank": null,
+        "points": null,
+        "name": null,
+        "blitz_volume": 0.0,
+        "regular_volume": 30123.101983973807,
+        "pool_role": "trader"
+      },
+      {
+        "rank": 13,
         "trader": "0x50a3BC3171521Ce5f51C7Ef7864Fd6b8Bbd160EA",
         "volume": 24967.921026649634,
         "pnl": -389.1359501503268,
@@ -227,7 +284,7 @@
         "pool_role": "trader"
       },
       {
-        "rank": 11,
+        "rank": 14,
         "trader": "0x2Ed2e21C70EAe1375e4E3f609a2FC90AaE582279",
         "volume": 23039.82319567263,
         "pnl": -358.0516950716783,
@@ -246,7 +303,7 @@
         "pool_role": "trader"
       },
       {
-        "rank": 12,
+        "rank": 15,
         "trader": "0x5E887cFAfa2da24E4b4cC3f623E14ba34B2C26Ca",
         "volume": 22329.52952611123,
         "pnl": -347.9668440935119,
@@ -265,7 +322,7 @@
         "pool_role": "trader"
       },
       {
-        "rank": 13,
+        "rank": 16,
         "trader": "0x592C1B902a4A8F03b982f08Ce35A7Bd5dF6E9D8f",
         "volume": 22093.825283203925,
         "pnl": -343.99971649148875,
@@ -284,7 +341,26 @@
         "pool_role": "trader"
       },
       {
-        "rank": 14,
+        "rank": 17,
+        "trader": "0x423cB1b78ff75484A2D1a878AfdEA8273a80eA45",
+        "volume": 21901.458140347087,
+        "pnl": -336.2598490680138,
+        "pnl_pct": -1.5353308757491013,
+        "win_rate": 0.0017605633802816902,
+        "trade_count": 568,
+        "profitable_sells": 1,
+        "losing_sells": 567,
+        "winning_predictions": 0,
+        "losing_predictions": 0,
+        "points_rank": null,
+        "points": null,
+        "name": null,
+        "blitz_volume": 0.0,
+        "regular_volume": 21901.458140347087,
+        "pool_role": "trader"
+      },
+      {
+        "rank": 18,
         "trader": "0xD9f58dDEA0F75046DE1F206F7480d85F7423F89B",
         "volume": 20798.315957602164,
         "pnl": -320.27177628840127,
@@ -303,7 +379,7 @@
         "pool_role": "trader"
       },
       {
-        "rank": 15,
+        "rank": 19,
         "trader": "0x18584F50Fe6F1187C85C5d2B96cfD8e079aC9576",
         "volume": 20275.961688211453,
         "pnl": -315.9154482547556,
@@ -322,7 +398,7 @@
         "pool_role": "trader"
       },
       {
-        "rank": 16,
+        "rank": 20,
         "trader": "0x23D5e1954E0C84B00251D4ecD04675ACCdbc6294",
         "volume": 20124.122801166297,
         "pnl": -314.00804051393163,
@@ -341,7 +417,26 @@
         "pool_role": "trader"
       },
       {
-        "rank": 17,
+        "rank": 21,
+        "trader": "0x44a6d9E4d5FF0081577D1ed2637705Dee57D61dc",
+        "volume": 19752.746339185516,
+        "pnl": -305.5618933742125,
+        "pnl_pct": -1.546933718113104,
+        "win_rate": 0.0,
+        "trade_count": 529,
+        "profitable_sells": 0,
+        "losing_sells": 529,
+        "winning_predictions": 0,
+        "losing_predictions": 0,
+        "points_rank": null,
+        "points": null,
+        "name": null,
+        "blitz_volume": 0.0,
+        "regular_volume": 19752.746339185516,
+        "pool_role": "trader"
+      },
+      {
+        "rank": 22,
         "trader": "0xD4b25265ed006344BC629E965f2b9Fb72f461b68",
         "volume": 19414.795489631153,
         "pnl": -302.56287003104654,
@@ -360,7 +455,7 @@
         "pool_role": "trader"
       },
       {
-        "rank": 18,
+        "rank": 23,
         "trader": "0x0c6e146D8C95a1f1651cf846B6d93283e8BAE3D1",
         "volume": 19336.909801757058,
         "pnl": -301.1336390244332,
@@ -379,7 +474,7 @@
         "pool_role": "trader"
       },
       {
-        "rank": 19,
+        "rank": 24,
         "trader": "0x84f810176fCDa95ECb739e4A8321596563219603",
         "volume": 19257.33826990071,
         "pnl": -299.9626351445818,
@@ -398,7 +493,7 @@
         "pool_role": "trader"
       },
       {
-        "rank": 20,
+        "rank": 25,
         "trader": "0xdF2eed8Bd632FA0680B75C7Cd6A903Cd4CE4dB16",
         "volume": 19060.54119188284,
         "pnl": -297.63556509287525,
@@ -417,7 +512,7 @@
         "pool_role": "trader"
       },
       {
-        "rank": 21,
+        "rank": 26,
         "trader": "0x3919CD76Cf4f61d778399A1893A08156B39F34fb",
         "volume": 19021.318522343077,
         "pnl": -296.7536986448131,
@@ -436,7 +531,26 @@
         "pool_role": "trader"
       },
       {
-        "rank": 22,
+        "rank": 27,
+        "trader": "0xBdC65c45b34347534ac5876564F0d7EFd5e59beB",
+        "volume": 18589.78098755956,
+        "pnl": -288.4438940986129,
+        "pnl_pct": -1.5516261019516153,
+        "win_rate": 0.0,
+        "trade_count": 483,
+        "profitable_sells": 0,
+        "losing_sells": 483,
+        "winning_predictions": 0,
+        "losing_predictions": 0,
+        "points_rank": null,
+        "points": null,
+        "name": null,
+        "blitz_volume": 0.0,
+        "regular_volume": 18589.78098755956,
+        "pool_role": "trader"
+      },
+      {
+        "rank": 28,
         "trader": "0x9b7f43b8FB98e2f5eE1a96812969777b99894ec6",
         "volume": 18469.68544406646,
         "pnl": -287.75778685672134,
@@ -455,26 +569,7 @@
         "pool_role": "trader"
       },
       {
-        "rank": 23,
-        "trader": "0xc322fF4D3AA0516F5Be03e4fE3C5d5F80de1130B",
-        "volume": 18290.851905245974,
-        "pnl": -279.92616071952267,
-        "pnl_pct": -1.5304162002385324,
-        "win_rate": 0.0,
-        "trade_count": 468,
-        "profitable_sells": 0,
-        "losing_sells": 468,
-        "winning_predictions": 0,
-        "losing_predictions": 0,
-        "points_rank": null,
-        "points": null,
-        "name": null,
-        "blitz_volume": 0.0,
-        "regular_volume": 18290.851905245974,
-        "pool_role": "trader"
-      },
-      {
-        "rank": 24,
+        "rank": 29,
         "trader": "0xaDFf1550D91A278E5056781392E0B8A573a8f2b2",
         "volume": 18234.719340778778,
         "pnl": -278.9007541767048,
@@ -493,7 +588,7 @@
         "pool_role": "trader"
       },
       {
-        "rank": 25,
+        "rank": 30,
         "trader": "0xBC948d24D2C43a4467ae882f204430C48C31FB50",
         "volume": 17883.446539965873,
         "pnl": -275.418330538544,
@@ -512,7 +607,7 @@
         "pool_role": "trader"
       },
       {
-        "rank": 26,
+        "rank": 31,
         "trader": "0xB2B8536D92582699bCb8E2B4a4c465762b95c3c2",
         "volume": 17799.984262888964,
         "pnl": -278.0151031882514,
@@ -531,7 +626,7 @@
         "pool_role": "trader"
       },
       {
-        "rank": 27,
+        "rank": 32,
         "trader": "0x0fb1216a5700F2e6B9E11acC51453aD9501970E3",
         "volume": 17728.644408607404,
         "pnl": -270.23632361195484,
@@ -550,7 +645,45 @@
         "pool_role": "trader"
       },
       {
-        "rank": 28,
+        "rank": 33,
+        "trader": "0x742d268e191807BBC5dc613EABB03F362Cb06aE6",
+        "volume": 17449.98956344068,
+        "pnl": -267.9210441879961,
+        "pnl_pct": -1.5353650683511877,
+        "win_rate": 0.0,
+        "trade_count": 454,
+        "profitable_sells": 0,
+        "losing_sells": 454,
+        "winning_predictions": 0,
+        "losing_predictions": 0,
+        "points_rank": null,
+        "points": null,
+        "name": null,
+        "blitz_volume": 0.0,
+        "regular_volume": 17449.98956344068,
+        "pool_role": "trader"
+      },
+      {
+        "rank": 34,
+        "trader": "0x770647d1b63b98eDb7883e5dD915684C7978748a",
+        "volume": 17053.294552781816,
+        "pnl": -264.4897473839181,
+        "pnl_pct": -1.5509598251838863,
+        "win_rate": 0.0,
+        "trade_count": 443,
+        "profitable_sells": 0,
+        "losing_sells": 443,
+        "winning_predictions": 0,
+        "losing_predictions": 0,
+        "points_rank": null,
+        "points": null,
+        "name": null,
+        "blitz_volume": 0.0,
+        "regular_volume": 17053.294552781816,
+        "pool_role": "trader"
+      },
+      {
+        "rank": 35,
         "trader": "0x3BF3AD4768dAEfa5b41f0262010D200F22323EbB",
         "volume": 17013.952430325422,
         "pnl": -264.46777468336273,
@@ -569,7 +702,7 @@
         "pool_role": "trader"
       },
       {
-        "rank": 29,
+        "rank": 36,
         "trader": "0xBb897a2cB951D0afABA6Ac0f1173F1210650B4F2",
         "volume": 16697.537510844093,
         "pnl": -260.1104664821218,
@@ -588,26 +721,7 @@
         "pool_role": "trader"
       },
       {
-        "rank": 30,
-        "trader": "0x423cB1b78ff75484A2D1a878AfdEA8273a80eA45",
-        "volume": 16662.263623395214,
-        "pnl": -254.55033574399403,
-        "pnl_pct": -1.527705607697768,
-        "win_rate": 0.002347417840375587,
-        "trade_count": 426,
-        "profitable_sells": 1,
-        "losing_sells": 425,
-        "winning_predictions": 0,
-        "losing_predictions": 0,
-        "points_rank": null,
-        "points": null,
-        "name": null,
-        "blitz_volume": 0.0,
-        "regular_volume": 16662.263623395214,
-        "pool_role": "trader"
-      },
-      {
-        "rank": 31,
+        "rank": 37,
         "trader": "0x2ee44C28e54e057720f76991E782A79beCEb1B70",
         "volume": 16619.549613631214,
         "pnl": -258.79317896021956,
@@ -626,7 +740,7 @@
         "pool_role": "trader"
       },
       {
-        "rank": 32,
+        "rank": 38,
         "trader": "0xf62c82557473A89ea1fb96167923E4eD2c57742C",
         "volume": 16579.06904685482,
         "pnl": -259.4337381531953,
@@ -645,7 +759,7 @@
         "pool_role": "trader"
       },
       {
-        "rank": 33,
+        "rank": 39,
         "trader": "0x23093aAcbD302D4B67B76fC9cCAFAc603CC9FD17",
         "volume": 16304.081582890645,
         "pnl": -254.27659307301496,
@@ -664,7 +778,7 @@
         "pool_role": "trader"
       },
       {
-        "rank": 34,
+        "rank": 40,
         "trader": "0x6a3D509D240950abc0cA09475BF975EcE8bEa7e5",
         "volume": 16028.348966396277,
         "pnl": -250.02623883617736,
@@ -683,7 +797,7 @@
         "pool_role": "trader"
       },
       {
-        "rank": 35,
+        "rank": 41,
         "trader": "0x86f5Ca1293dE68BdB92CdB0b95DB4C22CBA92428",
         "volume": 15831.746989111953,
         "pnl": -246.77114827999256,
@@ -702,7 +816,7 @@
         "pool_role": "trader"
       },
       {
-        "rank": 36,
+        "rank": 42,
         "trader": "0x63cb5650E7c1632d8b35B3aA2b7bB9297bC3D4bD",
         "volume": 15788.720906770937,
         "pnl": -240.27299502714337,
@@ -721,7 +835,7 @@
         "pool_role": "trader"
       },
       {
-        "rank": 37,
+        "rank": 43,
         "trader": "0x036eAe420fE4fC69e860041FB43e1300ff05D144",
         "volume": 15749.085062430411,
         "pnl": -239.47442236659865,
@@ -740,7 +854,7 @@
         "pool_role": "trader"
       },
       {
-        "rank": 38,
+        "rank": 44,
         "trader": "0x4f028B98359E80b8Aa6c6358A05cf4457E6de779",
         "volume": 15748.96643798943,
         "pnl": -239.70883710236618,
@@ -759,7 +873,7 @@
         "pool_role": "trader"
       },
       {
-        "rank": 39,
+        "rank": 45,
         "trader": "0xDF7f3f10f6131c920cE2ef2d8D77EEFd3c54EC41",
         "volume": 15707.79018423053,
         "pnl": -241.51961294063744,
@@ -778,7 +892,7 @@
         "pool_role": "trader"
       },
       {
-        "rank": 40,
+        "rank": 46,
         "trader": "0xc40aEc5eeE0EEd1e8034E779FA2ba463375Bdd06",
         "volume": 15630.910507642846,
         "pnl": -240.35484913440516,
@@ -797,7 +911,7 @@
         "pool_role": "trader"
       },
       {
-        "rank": 41,
+        "rank": 47,
         "trader": "0xEc09fA9F642f1d5feD820F84d557a7e5A80EbCFd",
         "volume": 15629.337752777763,
         "pnl": -240.0739012937035,
@@ -816,7 +930,26 @@
         "pool_role": "trader"
       },
       {
-        "rank": 42,
+        "rank": 48,
+        "trader": "0x703eDcC530520638c31802E371cb60063D45882B",
+        "volume": 15515.354281923406,
+        "pnl": -242.91365021531655,
+        "pnl_pct": -1.5656339249586446,
+        "win_rate": 0.0,
+        "trade_count": 403,
+        "profitable_sells": 0,
+        "losing_sells": 403,
+        "winning_predictions": 0,
+        "losing_predictions": 0,
+        "points_rank": null,
+        "points": null,
+        "name": null,
+        "blitz_volume": 0.0,
+        "regular_volume": 15515.354281923406,
+        "pool_role": "trader"
+      },
+      {
+        "rank": 49,
         "trader": "0xfb9b2acb19Ffb92E24653833946D16DDB561a7b0",
         "volume": 15430.459555386982,
         "pnl": -240.67996277621504,
@@ -835,7 +968,7 @@
         "pool_role": "trader"
       },
       {
-        "rank": 43,
+        "rank": 50,
         "trader": "0x252a71CdDA7770BDd5ABB8aF904bBd85662feA42",
         "volume": 15267.187229002036,
         "pnl": -234.03748542991116,
@@ -854,7 +987,7 @@
         "pool_role": "trader"
       },
       {
-        "rank": 44,
+        "rank": 51,
         "trader": "0xA2A06Fc55fc4452deae4Bc9F75b8230779339814",
         "volume": 15162.266881862242,
         "pnl": -236.10899258866232,
@@ -873,7 +1006,7 @@
         "pool_role": "trader"
       },
       {
-        "rank": 45,
+        "rank": 52,
         "trader": "0xC7E5e4fB3c71CB643BD4Fa6e784B8bb3e75B7778",
         "volume": 14846.592512750936,
         "pnl": -231.83185598490502,
@@ -892,7 +1025,26 @@
         "pool_role": "trader"
       },
       {
-        "rank": 46,
+        "rank": 53,
+        "trader": "0x48A8c9e0e35a961Bbb37b737027714DCDceC136b",
+        "volume": 14609.873112623967,
+        "pnl": -228.43758874233885,
+        "pnl_pct": -1.563583660045292,
+        "win_rate": 0.0,
+        "trade_count": 382,
+        "profitable_sells": 0,
+        "losing_sells": 382,
+        "winning_predictions": 0,
+        "losing_predictions": 0,
+        "points_rank": null,
+        "points": null,
+        "name": null,
+        "blitz_volume": 0.0,
+        "regular_volume": 14609.873112623967,
+        "pool_role": "trader"
+      },
+      {
+        "rank": 54,
         "trader": "0x7bc8Db7387b0B6960Eb676FA1026103A50dd9c4f",
         "volume": 14099.261361328709,
         "pnl": -219.2745706439168,
@@ -911,7 +1063,7 @@
         "pool_role": "trader"
       },
       {
-        "rank": 47,
+        "rank": 55,
         "trader": "0x0F7c81B7091c83bC9f761756514215C8aE362D87",
         "volume": 13783.979060558586,
         "pnl": -214.5986393887942,
@@ -930,7 +1082,7 @@
         "pool_role": "trader"
       },
       {
-        "rank": 48,
+        "rank": 56,
         "trader": "0x6f2a9aFeA718D00502F1FaFBf226684f20a9504E",
         "volume": 13709.899315110764,
         "pnl": -208.48492041109822,
@@ -949,7 +1101,7 @@
         "pool_role": "trader"
       },
       {
-        "rank": 49,
+        "rank": 57,
         "trader": "0x302Fde6c9b5493B8a7261469B2D14FA06fCB217e",
         "volume": 13704.933850155752,
         "pnl": -213.48580545123352,
@@ -968,7 +1120,7 @@
         "pool_role": "trader"
       },
       {
-        "rank": 50,
+        "rank": 58,
         "trader": "0x46e29a9419694afF18cB3C1d810fdbfD7e126477",
         "volume": 13626.08604766531,
         "pnl": -211.65892522064934,
@@ -987,7 +1139,7 @@
         "pool_role": "trader"
       },
       {
-        "rank": 51,
+        "rank": 59,
         "trader": "0x0953581da9fc2012fDc9174Ad964366dC5d1bdC8",
         "volume": 13592.898428313882,
         "pnl": -204.4490126051506,
@@ -1006,7 +1158,7 @@
         "pool_role": "trader"
       },
       {
-        "rank": 52,
+        "rank": 60,
         "trader": "0x0efAf5eD4eE19A3320514fc76155f4551B397e20",
         "volume": 13592.62505711914,
         "pnl": -205.06443348622253,
@@ -1025,7 +1177,7 @@
         "pool_role": "trader"
       },
       {
-        "rank": 53,
+        "rank": 61,
         "trader": "0x8416fc0e0160CBeb51A7718B0C680a67907B8426",
         "volume": 13592.022624156238,
         "pnl": -207.05195027269068,
@@ -1044,7 +1196,7 @@
         "pool_role": "trader"
       },
       {
-        "rank": 54,
+        "rank": 62,
         "trader": "0xA2AcfcE1b20A3a3AeB17017faBC343356E8Bd097",
         "volume": 13511.64071186716,
         "pnl": -206.7436583119081,
@@ -1063,7 +1215,7 @@
         "pool_role": "trader"
       },
       {
-        "rank": 55,
+        "rank": 63,
         "trader": "0xD63118349e9113024478F871c0bF24EFfce8A1B7",
         "volume": 13468.56872893401,
         "pnl": -209.8023745798923,
@@ -1082,7 +1234,7 @@
         "pool_role": "trader"
       },
       {
-        "rank": 56,
+        "rank": 64,
         "trader": "0xacEEBd3CD7375f2Cab072341341671b11eE6e7C1",
         "volume": 13390.55601488996,
         "pnl": -208.08567944219598,
@@ -1101,7 +1253,7 @@
         "pool_role": "trader"
       },
       {
-        "rank": 57,
+        "rank": 65,
         "trader": "0xb63740d44C444F58a1cF33dc84187EDEa4C61E70",
         "volume": 13390.10984904534,
         "pnl": -208.58379354044015,
@@ -1120,7 +1272,26 @@
         "pool_role": "trader"
       },
       {
-        "rank": 58,
+        "rank": 66,
+        "trader": "0xBcEBf8E5dbEDfB475c197fF45295218d8401c95e",
+        "volume": 13077.315231026314,
+        "pnl": -201.43760119669494,
+        "pnl_pct": -1.5403589929435848,
+        "win_rate": 0.0,
+        "trade_count": 343,
+        "profitable_sells": 0,
+        "losing_sells": 343,
+        "winning_predictions": 0,
+        "losing_predictions": 0,
+        "points_rank": null,
+        "points": null,
+        "name": null,
+        "blitz_volume": 0.0,
+        "regular_volume": 13077.315231026314,
+        "pool_role": "trader"
+      },
+      {
+        "rank": 67,
         "trader": "0x278Bf3E76A66A7F36551Db1F5E64e2AC27C56EC1",
         "volume": 12918.036346454304,
         "pnl": -200.68476049359768,
@@ -1139,7 +1310,7 @@
         "pool_role": "trader"
       },
       {
-        "rank": 59,
+        "rank": 68,
         "trader": "0xa761de5506282b96a51B0dB2DD635b33C7aD94a5",
         "volume": 12917.305013771911,
         "pnl": -201.39578655749654,
@@ -1158,7 +1329,7 @@
         "pool_role": "trader"
       },
       {
-        "rank": 60,
+        "rank": 69,
         "trader": "0xc858d52E7121070870e402Da4FF46FEab98Dc443",
         "volume": 12565.795072022742,
         "pnl": -193.427374302293,
@@ -1177,7 +1348,7 @@
         "pool_role": "trader"
       },
       {
-        "rank": 61,
+        "rank": 70,
         "trader": "0x751c230Fdf732b55EfBeD000231511c04dcfFD91",
         "volume": 11617.428723071103,
         "pnl": -181.23628219939846,
@@ -1196,26 +1367,7 @@
         "pool_role": "trader"
       },
       {
-        "rank": 62,
-        "trader": "0x3e56a3118493e0433490E6d06190734149Eb99eE",
-        "volume": 11497.457344942037,
-        "pnl": -174.04560860788573,
-        "pnl_pct": -1.5137747711188674,
-        "win_rate": 0.0,
-        "trade_count": 295,
-        "profitable_sells": 0,
-        "losing_sells": 295,
-        "winning_predictions": 0,
-        "losing_predictions": 0,
-        "points_rank": null,
-        "points": null,
-        "name": null,
-        "blitz_volume": 0.0,
-        "regular_volume": 11497.457344942037,
-        "pool_role": "trader"
-      },
-      {
-        "rank": 63,
+        "rank": 71,
         "trader": "0xE08b8715893e03536Da06481f15fCAF7eF9c3942",
         "volume": 11457.91275769328,
         "pnl": -174.41541270507642,
@@ -1234,7 +1386,7 @@
         "pool_role": "trader"
       },
       {
-        "rank": 64,
+        "rank": 72,
         "trader": "0x6B82694A7D8f24158FE9De2Ec371f45628832E45",
         "volume": 11420.665239709022,
         "pnl": -178.13999191483737,
@@ -1253,7 +1405,7 @@
         "pool_role": "trader"
       },
       {
-        "rank": 65,
+        "rank": 73,
         "trader": "0x9fCA9d2239A922C3c16239DBACfCC11849Cbd6eb",
         "volume": 11419.708966437203,
         "pnl": -173.24692862787253,
@@ -1272,7 +1424,7 @@
         "pool_role": "trader"
       },
       {
-        "rank": 66,
+        "rank": 74,
         "trader": "0xf56272673615237B18DDb6CAd576B53a336D88ff",
         "volume": 11381.479104286283,
         "pnl": -177.25816587661092,
@@ -1291,26 +1443,7 @@
         "pool_role": "trader"
       },
       {
-        "rank": 67,
-        "trader": "0x44a6d9E4d5FF0081577D1ed2637705Dee57D61dc",
-        "volume": 11380.938781785777,
-        "pnl": -171.62804213854812,
-        "pnl_pct": -1.5080306240924888,
-        "win_rate": 0.0,
-        "trade_count": 292,
-        "profitable_sells": 0,
-        "losing_sells": 292,
-        "winning_predictions": 0,
-        "losing_predictions": 0,
-        "points_rank": null,
-        "points": null,
-        "name": null,
-        "blitz_volume": 0.0,
-        "regular_volume": 11380.938781785777,
-        "pool_role": "trader"
-      },
-      {
-        "rank": 68,
+        "rank": 75,
         "trader": "0xeDa9BBF992a9e1D75E918D3FEF0aeB30287F0506",
         "volume": 11379.732924856857,
         "pnl": -173.57954098563775,
@@ -1329,7 +1462,7 @@
         "pool_role": "trader"
       },
       {
-        "rank": 69,
+        "rank": 76,
         "trader": "0x836FCD2a2Bcc065443ED17F3b01Dc5f0bf7db931",
         "volume": 11302.114888182916,
         "pnl": -175.9588261908815,
@@ -1348,7 +1481,7 @@
         "pool_role": "trader"
       },
       {
-        "rank": 70,
+        "rank": 77,
         "trader": "0xf984A84FcDBe11d25247b09a9b26012c407736E6",
         "volume": 11184.544115719964,
         "pnl": -174.33699200907867,
@@ -1367,7 +1500,7 @@
         "pool_role": "trader"
       },
       {
-        "rank": 71,
+        "rank": 78,
         "trader": "0xC1130009D152A38dAEbb8BBC8CcBB4EDDDb07Ed5",
         "volume": 11145.740203249516,
         "pnl": -171.40434954810826,
@@ -1386,7 +1519,7 @@
         "pool_role": "trader"
       },
       {
-        "rank": 72,
+        "rank": 79,
         "trader": "0x6ACd286b74e94661E244E3565B0FE4f1AD26cC79",
         "volume": 11130.650571155356,
         "pnl": -171.20238986039027,
@@ -1405,7 +1538,7 @@
         "pool_role": "trader"
       },
       {
-        "rank": 73,
+        "rank": 80,
         "trader": "0xd596f87DaF1953E63BF8D51ab6b0F121a8a351f7",
         "volume": 11027.630877031794,
         "pnl": -171.40932554446147,
@@ -1424,7 +1557,26 @@
         "pool_role": "trader"
       },
       {
-        "rank": 74,
+        "rank": 81,
+        "trader": "0xd465b440E285c9DeF4090D9197DdE62b8A6BfD43",
+        "volume": 10948.616800770378,
+        "pnl": -170.19044478323246,
+        "pnl_pct": -1.554446994356925,
+        "win_rate": 0.0,
+        "trade_count": 289,
+        "profitable_sells": 0,
+        "losing_sells": 289,
+        "winning_predictions": 0,
+        "losing_predictions": 0,
+        "points_rank": null,
+        "points": null,
+        "name": null,
+        "blitz_volume": 0.0,
+        "regular_volume": 10948.616800770378,
+        "pool_role": "trader"
+      },
+      {
+        "rank": 82,
         "trader": "0x21B9a69d233Ca7C48fD24ffDC428CC75e717ac5F",
         "volume": 10751.369008496951,
         "pnl": -167.49518077220532,
@@ -1443,7 +1595,7 @@
         "pool_role": "trader"
       },
       {
-        "rank": 75,
+        "rank": 83,
         "trader": "0x9369CE456885B41FBCD431B2a2862B75e2415786",
         "volume": 10672.942324674352,
         "pnl": -165.6425013163882,
@@ -1462,26 +1614,7 @@
         "pool_role": "trader"
       },
       {
-        "rank": 76,
-        "trader": "0x742d268e191807BBC5dc613EABB03F362Cb06aE6",
-        "volume": 10637.424295852567,
-        "pnl": -161.77619834028258,
-        "pnl_pct": -1.5208211484368226,
-        "win_rate": 0.0,
-        "trade_count": 272,
-        "profitable_sells": 0,
-        "losing_sells": 272,
-        "winning_predictions": 0,
-        "losing_predictions": 0,
-        "points_rank": null,
-        "points": null,
-        "name": null,
-        "blitz_volume": 0.0,
-        "regular_volume": 10637.424295852567,
-        "pool_role": "trader"
-      },
-      {
-        "rank": 77,
+        "rank": 84,
         "trader": "0x8ebaFCB20d3657111D965d2CA50F5F66803b1b68",
         "volume": 10594.515941013608,
         "pnl": -164.55746281874627,
@@ -1500,7 +1633,7 @@
         "pool_role": "trader"
       },
       {
-        "rank": 78,
+        "rank": 85,
         "trader": "0x5a4e2229935b2DC5bE4C66Ea11fEaA37341605d3",
         "volume": 10554.032572048902,
         "pnl": -164.26511461729902,
@@ -1519,7 +1652,7 @@
         "pool_role": "trader"
       },
       {
-        "rank": 79,
+        "rank": 86,
         "trader": "0x81c5eC4cb2f37330963Dd5F1235E7e2FafC3B4B0",
         "volume": 10360.333190604288,
         "pnl": -157.64382689317796,
@@ -1538,7 +1671,7 @@
         "pool_role": "trader"
       },
       {
-        "rank": 80,
+        "rank": 87,
         "trader": "0x724dDd89C661cfB156078365B6114f4b720684C2",
         "volume": 10317.540837280318,
         "pnl": -160.5248135947364,
@@ -1557,7 +1690,7 @@
         "pool_role": "trader"
       },
       {
-        "rank": 81,
+        "rank": 88,
         "trader": "0xbD98881fFAf95f9aFAF5CDC547e7456a5cb4b937",
         "volume": 10004.021755626109,
         "pnl": -153.89801233751606,
@@ -1576,7 +1709,7 @@
         "pool_role": "trader"
       },
       {
-        "rank": 82,
+        "rank": 89,
         "trader": "0xa58b5F7762282Bb7E19A3Da0ed32120D5b4890A9",
         "volume": 9987.96256529585,
         "pnl": -153.14589386073476,
@@ -1595,7 +1728,7 @@
         "pool_role": "trader"
       },
       {
-        "rank": 83,
+        "rank": 90,
         "trader": "0xB38BaF8751978eb74F68Bc54c338Ecf7080890A5",
         "volume": 9965.08376228117,
         "pnl": -152.17524788624925,
@@ -1614,7 +1747,7 @@
         "pool_role": "trader"
       },
       {
-        "rank": 84,
+        "rank": 91,
         "trader": "0x25c8429929D7a356b68191Aa7d6aa84c95382c2b",
         "volume": 9871.900859031079,
         "pnl": -149.98874686754584,
@@ -1633,26 +1766,7 @@
         "pool_role": "trader"
       },
       {
-        "rank": 85,
-        "trader": "0xBdC65c45b34347534ac5876564F0d7EFd5e59beB",
-        "volume": 9838.973338255515,
-        "pnl": -150.22787401773795,
-        "pnl_pct": -1.5268653430905006,
-        "win_rate": 0.0,
-        "trade_count": 252,
-        "profitable_sells": 0,
-        "losing_sells": 252,
-        "winning_predictions": 0,
-        "losing_predictions": 0,
-        "points_rank": null,
-        "points": null,
-        "name": null,
-        "blitz_volume": 0.0,
-        "regular_volume": 9838.973338255515,
-        "pool_role": "trader"
-      },
-      {
-        "rank": 86,
+        "rank": 92,
         "trader": "0x9BE110EfFe592b7eaD84CC05E005A7bAc22845fF",
         "volume": 9806.946785304988,
         "pnl": -152.12879459564763,
@@ -1671,7 +1785,7 @@
         "pool_role": "trader"
       },
       {
-        "rank": 87,
+        "rank": 93,
         "trader": "0x4417cFCfDbb46005eCfC6FB66e3578595dB87b06",
         "volume": 9800.507918808426,
         "pnl": -148.4053223058665,
@@ -1690,7 +1804,7 @@
         "pool_role": "trader"
       },
       {
-        "rank": 88,
+        "rank": 94,
         "trader": "0x375c542971bCc374491f5e0eAAF92936668C2F7B",
         "volume": 9761.932894838576,
         "pnl": -146.8303502191204,
@@ -1709,7 +1823,7 @@
         "pool_role": "trader"
       },
       {
-        "rank": 89,
+        "rank": 95,
         "trader": "0x6896c308aB773EE685A29c24926D9F5b29427D61",
         "volume": 9761.64507568024,
         "pnl": -148.1000062392372,
@@ -1728,7 +1842,7 @@
         "pool_role": "trader"
       },
       {
-        "rank": 90,
+        "rank": 96,
         "trader": "0x7Da4ae0BE2AE522eb804A7b3678E9fb976a3976b",
         "volume": 9761.262267000788,
         "pnl": -148.3983471790763,
@@ -1747,7 +1861,7 @@
         "pool_role": "trader"
       },
       {
-        "rank": 91,
+        "rank": 97,
         "trader": "0xD67AAEfa8f9Ee98d2EB2573ED956A7D3672bf431",
         "volume": 9760.18299848607,
         "pnl": -148.82430020787098,
@@ -1766,7 +1880,7 @@
         "pool_role": "trader"
       },
       {
-        "rank": 92,
+        "rank": 98,
         "trader": "0x1c5835b7F84AB219981E2d5059B14c8608A27580",
         "volume": 9722.94399639885,
         "pnl": -146.42661611796655,
@@ -1785,7 +1899,7 @@
         "pool_role": "trader"
       },
       {
-        "rank": 93,
+        "rank": 99,
         "trader": "0x6A4C44dDc11CE46eF1cb460d8aA614cBa5Dc7d0F",
         "volume": 9721.513670669663,
         "pnl": -147.67911038404966,
@@ -1804,7 +1918,7 @@
         "pool_role": "trader"
       },
       {
-        "rank": 94,
+        "rank": 100,
         "trader": "0xbfe76E3083d5765Bd7eee67fB2Ae3240EbF726D8",
         "volume": 9721.45873429265,
         "pnl": -149.05554170113302,
@@ -1823,7 +1937,7 @@
         "pool_role": "trader"
       },
       {
-        "rank": 95,
+        "rank": 101,
         "trader": "0xb1be58b1893421F310f167F0Fdafb8b04DF0F606",
         "volume": 9721.009115428182,
         "pnl": -148.76601912831944,
@@ -1842,7 +1956,7 @@
         "pool_role": "trader"
       },
       {
-        "rank": 96,
+        "rank": 102,
         "trader": "0x7c5631F7c65274499Ba5fC75C210c7E6fE318266",
         "volume": 9683.076642378714,
         "pnl": -147.0986456742277,
@@ -1861,7 +1975,7 @@
         "pool_role": "trader"
       },
       {
-        "rank": 97,
+        "rank": 103,
         "trader": "0xd5De391c4743e56C16d853F8bE892D529219AAbe",
         "volume": 9571.01814033733,
         "pnl": -148.29796169855314,
@@ -1880,7 +1994,7 @@
         "pool_role": "trader"
       },
       {
-        "rank": 98,
+        "rank": 104,
         "trader": "0x215265CCf8e59F172BAE17CCA112dD1c43bA957c",
         "volume": 9491.86923463108,
         "pnl": -147.27660484946756,
@@ -1899,7 +2013,7 @@
         "pool_role": "trader"
       },
       {
-        "rank": 99,
+        "rank": 105,
         "trader": "0xed0be70F9d778Bd485b1771233E9b553612ff448",
         "volume": 9490.846722246108,
         "pnl": -148.11995159034282,
@@ -1918,7 +2032,7 @@
         "pool_role": "trader"
       },
       {
-        "rank": 100,
+        "rank": 106,
         "trader": "0xbc2Bb9Ac9D081accbD1e5287a154387CFcB0613e",
         "volume": 9438.838140571135,
         "pnl": -147.00655407501256,
@@ -1937,7 +2051,7 @@
         "pool_role": "trader"
       },
       {
-        "rank": 101,
+        "rank": 107,
         "trader": "0x47677841B4AAb6122B5F4c8E03a9d80Aff0085e9",
         "volume": 9372.950343668648,
         "pnl": -146.09505003677114,
@@ -1956,7 +2070,7 @@
         "pool_role": "trader"
       },
       {
-        "rank": 102,
+        "rank": 108,
         "trader": "0xa4a18b4CC12a5dD8A74F9C01E1D31eB26D3cAb4C",
         "volume": 9372.447598510984,
         "pnl": -146.30338611708416,
@@ -1975,7 +2089,7 @@
         "pool_role": "trader"
       },
       {
-        "rank": 103,
+        "rank": 109,
         "trader": "0xc9B7660f77cd96923BE4c99C12d529c95A48B52d",
         "volume": 9333.863085148041,
         "pnl": -145.158766267493,
@@ -1994,7 +2108,7 @@
         "pool_role": "trader"
       },
       {
-        "rank": 104,
+        "rank": 110,
         "trader": "0xDa1748eAedb72B0167B9dEA5ab6A929a5a4e04A3",
         "volume": 9294.507705312777,
         "pnl": -144.42516788784025,
@@ -2013,7 +2127,7 @@
         "pool_role": "trader"
       },
       {
-        "rank": 105,
+        "rank": 111,
         "trader": "0x0415F655df07C140d9B847Fed22d7D358C4548e1",
         "volume": 9176.150597035363,
         "pnl": -142.90172225694195,
@@ -2032,7 +2146,26 @@
         "pool_role": "trader"
       },
       {
-        "rank": 106,
+        "rank": 112,
+        "trader": "0x11f93A6ae3f904db5D0540d9aB54B9D0326f5C42",
+        "volume": 8941.223579415975,
+        "pnl": -137.9001301969411,
+        "pnl_pct": -1.5422959617563716,
+        "win_rate": 0.004219409282700422,
+        "trade_count": 237,
+        "profitable_sells": 1,
+        "losing_sells": 236,
+        "winning_predictions": 0,
+        "losing_predictions": 0,
+        "points_rank": null,
+        "points": null,
+        "name": null,
+        "blitz_volume": 0.0,
+        "regular_volume": 8941.223579415975,
+        "pool_role": "trader"
+      },
+      {
+        "rank": 113,
         "trader": "0xB8516041B1D0d2c05508C4CC2451996763d01bbB",
         "volume": 8900.699041326305,
         "pnl": -138.35585038009197,
@@ -2051,7 +2184,7 @@
         "pool_role": "trader"
       },
       {
-        "rank": 107,
+        "rank": 114,
         "trader": "0x6B95bAfea30b257A8ce6361B087f051958Dbc50D",
         "volume": 8814.736839098035,
         "pnl": -137.1262559195104,
@@ -2070,7 +2203,7 @@
         "pool_role": "trader"
       },
       {
-        "rank": 108,
+        "rank": 115,
         "trader": "0x52c4271C8cb88e001fB6b36dD91b0a276EF86495",
         "volume": 8782.142209102807,
         "pnl": -136.8562609628197,
@@ -2089,7 +2222,7 @@
         "pool_role": "trader"
       },
       {
-        "rank": 109,
+        "rank": 116,
         "trader": "0x33DA613ad0AC6Bf396FE1DCb51e8489984c4C394",
         "volume": 8703.71513516051,
         "pnl": -135.3788666636996,
@@ -2108,7 +2241,7 @@
         "pool_role": "trader"
       },
       {
-        "rank": 110,
+        "rank": 117,
         "trader": "0x7fe75e777576948f5f4ffff5F74A0fF306702F9D",
         "volume": 8703.668931486016,
         "pnl": -135.25917120123611,
@@ -2127,26 +2260,7 @@
         "pool_role": "trader"
       },
       {
-        "rank": 111,
-        "trader": "0xBcEBf8E5dbEDfB475c197fF45295218d8401c95e",
-        "volume": 8664.52363965889,
-        "pnl": -132.65319543065849,
-        "pnl_pct": -1.5309923655062108,
-        "win_rate": 0.0,
-        "trade_count": 222,
-        "profitable_sells": 0,
-        "losing_sells": 222,
-        "winning_predictions": 0,
-        "losing_predictions": 0,
-        "points_rank": null,
-        "points": null,
-        "name": null,
-        "blitz_volume": 0.0,
-        "regular_volume": 8664.52363965889,
-        "pool_role": "trader"
-      },
-      {
-        "rank": 112,
+        "rank": 118,
         "trader": "0x1DC1dAb64Cd07Ee6D86355dd31CEe2b294bF9264",
         "volume": 8538.050867142221,
         "pnl": -132.4229863331511,
@@ -2165,7 +2279,7 @@
         "pool_role": "trader"
       },
       {
-        "rank": 113,
+        "rank": 119,
         "trader": "0x29c75E28453e168588fABf5458672C25c584f268",
         "volume": 8466.532457493158,
         "pnl": -131.8410049000332,
@@ -2184,7 +2298,7 @@
         "pool_role": "trader"
       },
       {
-        "rank": 114,
+        "rank": 120,
         "trader": "0xEb21CF54D5a64b6A002736d7b047b91856ed4a61",
         "volume": 8409.200564506604,
         "pnl": -130.70046533775917,
@@ -2203,7 +2317,7 @@
         "pool_role": "trader"
       },
       {
-        "rank": 115,
+        "rank": 121,
         "trader": "0xE98f066c7124AFf754CE13Bfe7c1AeB06B2f61ff",
         "volume": 8409.007751969673,
         "pnl": -130.9314835612894,
@@ -2222,7 +2336,7 @@
         "pool_role": "trader"
       },
       {
-        "rank": 116,
+        "rank": 122,
         "trader": "0x8e1DB838D62922C9F8a334D076E5b4CA231e254d",
         "volume": 8202.174790496327,
         "pnl": -125.54207587690577,
@@ -2241,7 +2355,7 @@
         "pool_role": "trader"
       },
       {
-        "rank": 117,
+        "rank": 123,
         "trader": "0xe294b43b3d2833212F0050C8eB68e59EcEc7d5FC",
         "volume": 8200.950181428574,
         "pnl": -126.10830647450915,
@@ -2260,7 +2374,7 @@
         "pool_role": "trader"
       },
       {
-        "rank": 118,
+        "rank": 124,
         "trader": "0x388dFA9de4576B635a9Ff83AE2695BE3b2eE63a4",
         "volume": 8190.950433730913,
         "pnl": -127.3573642495813,
@@ -2279,7 +2393,7 @@
         "pool_role": "trader"
       },
       {
-        "rank": 119,
+        "rank": 125,
         "trader": "0xa7fD58ADa7CE9aCf113e339Cd4982b6fF9E40803",
         "volume": 8162.709343978495,
         "pnl": -125.0909801525834,
@@ -2298,7 +2412,7 @@
         "pool_role": "trader"
       },
       {
-        "rank": 120,
+        "rank": 126,
         "trader": "0x852c89173f3D331118dD97e0aFE2fa79F959F656",
         "volume": 8162.320313169731,
         "pnl": -124.75561494609063,
@@ -2317,26 +2431,7 @@
         "pool_role": "trader"
       },
       {
-        "rank": 121,
-        "trader": "0x770647d1b63b98eDb7883e5dD915684C7978748a",
-        "volume": 8122.884498215953,
-        "pnl": -124.24048209061671,
-        "pnl_pct": -1.5295118638939642,
-        "win_rate": 0.0,
-        "trade_count": 208,
-        "profitable_sells": 0,
-        "losing_sells": 208,
-        "winning_predictions": 0,
-        "losing_predictions": 0,
-        "points_rank": null,
-        "points": null,
-        "name": null,
-        "blitz_volume": 0.0,
-        "regular_volume": 8122.884498215953,
-        "pool_role": "trader"
-      },
-      {
-        "rank": 122,
+        "rank": 127,
         "trader": "0xf479baEa2CeE88DC80EBd830B19197aD2f7BeCDa",
         "volume": 8044.695673719483,
         "pnl": -123.69880609855944,
@@ -2355,7 +2450,7 @@
         "pool_role": "trader"
       },
       {
-        "rank": 123,
+        "rank": 128,
         "trader": "0xC78c183996b6cFB7e4fC9B818E8644e74830545E",
         "volume": 7877.487634479673,
         "pnl": -120.59740899590226,
@@ -2374,7 +2469,7 @@
         "pool_role": "trader"
       },
       {
-        "rank": 124,
+        "rank": 129,
         "trader": "0x5569979e7251e33d31C85aA53DE536041d214cA0",
         "volume": 7797.940561656399,
         "pnl": -121.12510447855584,
@@ -2393,7 +2488,7 @@
         "pool_role": "trader"
       },
       {
-        "rank": 125,
+        "rank": 130,
         "trader": "0x8F4A778D9298f58b20ABEA08a193545fc097e49f",
         "volume": 7767.635829967368,
         "pnl": -118.08285807873244,
@@ -2412,7 +2507,7 @@
         "pool_role": "trader"
       },
       {
-        "rank": 126,
+        "rank": 131,
         "trader": "0x300dF4Ad11daF37041AD070E6D21d6A9569c561E",
         "volume": 7758.590978425497,
         "pnl": -120.65729751699115,
@@ -2431,7 +2526,7 @@
         "pool_role": "trader"
       },
       {
-        "rank": 127,
+        "rank": 132,
         "trader": "0xf346a679854c7DCf1Dc077f4f18cEef3664058eA",
         "volume": 7325.785839328786,
         "pnl": -112.19816672637043,
@@ -2450,7 +2545,7 @@
         "pool_role": "trader"
       },
       {
-        "rank": 128,
+        "rank": 133,
         "trader": "0xad18B1dC6704944EaEAf3A00F4757eB2afe3023b",
         "volume": 7309.378302002108,
         "pnl": -112.48211431074402,
@@ -2469,7 +2564,7 @@
         "pool_role": "trader"
       },
       {
-        "rank": 129,
+        "rank": 134,
         "trader": "0xFf3B5Dd681313b49eAC62870A581005c6E39a77e",
         "volume": 7206.527619932052,
         "pnl": -112.20456465899515,
@@ -2488,7 +2583,7 @@
         "pool_role": "trader"
       },
       {
-        "rank": 130,
+        "rank": 135,
         "trader": "0x7174d900cdE79C103B01C7bb90B4cb261e65250f",
         "volume": 6970.745796619285,
         "pnl": -108.48318055912071,
@@ -2507,7 +2602,7 @@
         "pool_role": "trader"
       },
       {
-        "rank": 131,
+        "rank": 136,
         "trader": "0x9d45C8E946ED538dcE6135a111ACcd0FDe21dE37",
         "volume": 6891.864824799837,
         "pnl": -107.30174564316623,
@@ -2526,7 +2621,7 @@
         "pool_role": "trader"
       },
       {
-        "rank": 132,
+        "rank": 137,
         "trader": "0xEfd79a17c0752Ad9629eb13Bb7c63b4BD93cb9cE",
         "volume": 6853.207324963069,
         "pnl": -106.0930833567338,
@@ -2545,7 +2640,7 @@
         "pool_role": "trader"
       },
       {
-        "rank": 133,
+        "rank": 138,
         "trader": "0x0CE7a093098dD4D87F10c77FCdd31De44Fdc8ab2",
         "volume": 6833.704158956455,
         "pnl": -106.32187843249153,
@@ -2564,7 +2659,7 @@
         "pool_role": "trader"
       },
       {
-        "rank": 134,
+        "rank": 139,
         "trader": "0x175F69eFb9A1E6eA5362Bf1c6903eedD90BD1898",
         "volume": 6815.159817771625,
         "pnl": -102.70999325015785,
@@ -2583,7 +2678,7 @@
         "pool_role": "trader"
       },
       {
-        "rank": 135,
+        "rank": 140,
         "trader": "0xB990a2511Ff0e24976c7477e434bcb90FAEF1a69",
         "volume": 6815.134479434751,
         "pnl": -104.26578599514356,
@@ -2602,7 +2697,7 @@
         "pool_role": "trader"
       },
       {
-        "rank": 136,
+        "rank": 141,
         "trader": "0x1DA73a110969B615635099e58D13249ef6a522af",
         "volume": 6815.053517232999,
         "pnl": -102.87771059828754,
@@ -2621,7 +2716,7 @@
         "pool_role": "trader"
       },
       {
-        "rank": 137,
+        "rank": 142,
         "trader": "0x1aaDd4b8794639604187a18B7538EAf731FaF64C",
         "volume": 6814.978646390611,
         "pnl": -103.05888022683588,
@@ -2640,7 +2735,7 @@
         "pool_role": "trader"
       },
       {
-        "rank": 138,
+        "rank": 143,
         "trader": "0xB312C59D315152D105bdD93405C8C1CcBEa4d7bf",
         "volume": 6814.258625135416,
         "pnl": -104.49085816552666,
@@ -2659,7 +2754,7 @@
         "pool_role": "trader"
       },
       {
-        "rank": 139,
+        "rank": 144,
         "trader": "0xdA6793eBa4ea0140262b46E9a04bd48EDE9955Ab",
         "volume": 6813.296684914169,
         "pnl": -106.0985665516058,
@@ -2678,7 +2773,7 @@
         "pool_role": "trader"
       },
       {
-        "rank": 140,
+        "rank": 145,
         "trader": "0xfAb76c1481c73eC2Ea9F68cA5a69b2C6d625F905",
         "volume": 6812.8099531415055,
         "pnl": -106.52939981513556,
@@ -2697,7 +2792,7 @@
         "pool_role": "trader"
       },
       {
-        "rank": 141,
+        "rank": 146,
         "trader": "0x4188868c2a1864f7cbdC3Ac6187954fc2775045f",
         "volume": 6776.109081108718,
         "pnl": -102.62658597818773,
@@ -2716,7 +2811,7 @@
         "pool_role": "trader"
       },
       {
-        "rank": 142,
+        "rank": 147,
         "trader": "0xB7D74822f8845ae925d9BD5bDDFd518FF0Bf52F2",
         "volume": 6775.943408361524,
         "pnl": -103.5134574248337,
@@ -2735,7 +2830,7 @@
         "pool_role": "trader"
       },
       {
-        "rank": 143,
+        "rank": 148,
         "trader": "0x816f98e4dD698Dce28EFdCf477cA1BcaA1E118A7",
         "volume": 6775.829592082348,
         "pnl": -102.9574684392822,
@@ -2754,7 +2849,7 @@
         "pool_role": "trader"
       },
       {
-        "rank": 144,
+        "rank": 149,
         "trader": "0x0D77092EcFE36513fBc181ffB3eB67FF9dCa8E31",
         "volume": 6775.772141021418,
         "pnl": -101.59802635505145,
@@ -2773,7 +2868,7 @@
         "pool_role": "trader"
       },
       {
-        "rank": 145,
+        "rank": 150,
         "trader": "0x317a051042842F91bef63C9966cF531361d4A3f7",
         "volume": 6775.499481180245,
         "pnl": -102.4890054809777,
@@ -2792,7 +2887,7 @@
         "pool_role": "trader"
       },
       {
-        "rank": 146,
+        "rank": 151,
         "trader": "0xE6C111f308fC0f40772c2B909E53e51E7bE6d0B4",
         "volume": 6774.697276096589,
         "pnl": -104.67395009014139,
@@ -2811,7 +2906,7 @@
         "pool_role": "trader"
       },
       {
-        "rank": 147,
+        "rank": 152,
         "trader": "0xc624AcA3F23D48000012117007e18E41a6CBf693",
         "volume": 6734.982041719475,
         "pnl": -104.41816889588657,
@@ -2830,7 +2925,7 @@
         "pool_role": "trader"
       },
       {
-        "rank": 148,
+        "rank": 153,
         "trader": "0xBd2a51e9a424094512ef49804202a5FFf94a07d4",
         "volume": 6696.275535501605,
         "pnl": -103.1219084740213,
@@ -2849,7 +2944,7 @@
         "pool_role": "trader"
       },
       {
-        "rank": 149,
+        "rank": 154,
         "trader": "0xa34B9027b32c62e002AA5a6920BE3ea62f3ece57",
         "volume": 6655.764333827003,
         "pnl": -103.40706846093612,
@@ -2868,7 +2963,7 @@
         "pool_role": "trader"
       },
       {
-        "rank": 150,
+        "rank": 155,
         "trader": "0xba452500500505fC16Fe3346D2E4e44E4d894274",
         "volume": 6655.167188108003,
         "pnl": -102.83504899368853,
@@ -2887,7 +2982,7 @@
         "pool_role": "trader"
       },
       {
-        "rank": 151,
+        "rank": 156,
         "trader": "0x45c1271Cd7503B120B8C884bC500338d180cA086",
         "volume": 6615.701615812541,
         "pnl": -102.91945494747226,
@@ -2906,7 +3001,7 @@
         "pool_role": "trader"
       },
       {
-        "rank": 152,
+        "rank": 157,
         "trader": "0xcb094a95d5B3d86813A208f9c2059A675E9d6644",
         "volume": 6585.061169954978,
         "pnl": -101.45979062985256,
@@ -2925,7 +3020,7 @@
         "pool_role": "trader"
       },
       {
-        "rank": 153,
+        "rank": 158,
         "trader": "0x5cB7F03d13CCfD8a2E651C9eDe2Af2175FfaE6E3",
         "volume": 6518.778983719863,
         "pnl": -101.31250489046694,
@@ -2944,7 +3039,7 @@
         "pool_role": "trader"
       },
       {
-        "rank": 154,
+        "rank": 159,
         "trader": "0x6b6b91e9135b9e556bb83442994480f0A4563416",
         "volume": 6403.527922680039,
         "pnl": -99.5722995229253,
@@ -2963,7 +3058,7 @@
         "pool_role": "trader"
       },
       {
-        "rank": 155,
+        "rank": 160,
         "trader": "0x3DF14a21Dfa1EDEDe003139b6A34DB4fa0E1C4aA",
         "volume": 6325.16980818255,
         "pnl": -96.5272110090659,
@@ -2982,7 +3077,7 @@
         "pool_role": "trader"
       },
       {
-        "rank": 156,
+        "rank": 161,
         "trader": "0x5b1A8B0B4dD7C9906Fc84f0cD3028068F43f8868",
         "volume": 6301.233489764915,
         "pnl": -98.03589850000195,
@@ -3001,7 +3096,7 @@
         "pool_role": "trader"
       },
       {
-        "rank": 157,
+        "rank": 162,
         "trader": "0xb731757890f109F912Be001350D1AFf6B12BA152",
         "volume": 6222.39250807759,
         "pnl": -96.84938353339511,
@@ -3020,7 +3115,7 @@
         "pool_role": "trader"
       },
       {
-        "rank": 158,
+        "rank": 163,
         "trader": "0x1132950F4738Cd459aC6b42003490cC7e539Bc43",
         "volume": 6147.249707593811,
         "pnl": -92.16966771120133,
@@ -3039,7 +3134,7 @@
         "pool_role": "trader"
       },
       {
-        "rank": 159,
+        "rank": 164,
         "trader": "0xB317678C7a9AE450690a6177979017cc0884Cd37",
         "volume": 6142.906515412491,
         "pnl": -95.7310172894854,
@@ -3058,7 +3153,7 @@
         "pool_role": "trader"
       },
       {
-        "rank": 160,
+        "rank": 165,
         "trader": "0x68238831e14fc8D3F9eE28F40cc9c56309De32eB",
         "volume": 6104.382846755831,
         "pnl": -94.9577023080484,
@@ -3077,7 +3172,7 @@
         "pool_role": "trader"
       },
       {
-        "rank": 161,
+        "rank": 166,
         "trader": "0x21F78bF5e5E439b72df2e7d72a1fe9Ceb12bb45A",
         "volume": 6064.896891513039,
         "pnl": -94.44075480640362,
@@ -3096,7 +3191,7 @@
         "pool_role": "trader"
       },
       {
-        "rank": 162,
+        "rank": 167,
         "trader": "0x0ceecA8d139fBe38D925d72c082267b87C89c1F0",
         "volume": 6064.4434742303665,
         "pnl": -94.37281024737442,
@@ -3115,7 +3210,7 @@
         "pool_role": "trader"
       },
       {
-        "rank": 163,
+        "rank": 168,
         "trader": "0x981525D3be0455232E64679a76A7139fAf4858F3",
         "volume": 5948.1299905904,
         "pnl": -91.35693572635407,
@@ -3134,7 +3229,7 @@
         "pool_role": "trader"
       },
       {
-        "rank": 164,
+        "rank": 169,
         "trader": "0xe14b5aB8a3Ec444621041142dAf74668B844dc17",
         "volume": 5868.231532409762,
         "pnl": -91.20837011175149,
@@ -3153,7 +3248,7 @@
         "pool_role": "trader"
       },
       {
-        "rank": 165,
+        "rank": 170,
         "trader": "0xc1D4E74f7a27F76307b0DbB7aC81919159cfa7f0",
         "volume": 5857.939362753937,
         "pnl": -90.63455040941332,
@@ -3172,7 +3267,7 @@
         "pool_role": "trader"
       },
       {
-        "rank": 166,
+        "rank": 171,
         "trader": "0xa5b23c4F451aa54ed1AF1FEfDa6618c2be12560E",
         "volume": 5828.576270127377,
         "pnl": -90.77913199823841,
@@ -3191,7 +3286,7 @@
         "pool_role": "trader"
       },
       {
-        "rank": 167,
+        "rank": 172,
         "trader": "0xa85458048c0759947e08D3D9Bbaa63eDC5179185",
         "volume": 5775.183592396656,
         "pnl": -89.84197184871356,
@@ -3210,7 +3305,7 @@
         "pool_role": "trader"
       },
       {
-        "rank": 168,
+        "rank": 173,
         "trader": "0x09BDa6B0a6dAdC4a930aEA33AddeAacB9888C36f",
         "volume": 5710.579242971734,
         "pnl": -88.87334174435884,
@@ -3229,7 +3324,7 @@
         "pool_role": "trader"
       },
       {
-        "rank": 169,
+        "rank": 174,
         "trader": "0x815A61f3c8Ea2e92838404068499CBAE219D8934",
         "volume": 5710.326634298661,
         "pnl": -88.88879732210198,
@@ -3248,7 +3343,7 @@
         "pool_role": "trader"
       },
       {
-        "rank": 170,
+        "rank": 175,
         "trader": "0x5A15531F6CEfA195Fe1Cc686eb44D3697dE9DE5e",
         "volume": 5671.664424598624,
         "pnl": -85.78880896230669,
@@ -3267,7 +3362,7 @@
         "pool_role": "trader"
       },
       {
-        "rank": 171,
+        "rank": 176,
         "trader": "0xD4B486733b9dA0730026B0a933d7D1B820e7ce44",
         "volume": 5631.62919675056,
         "pnl": -87.74489584558859,
@@ -3286,26 +3381,7 @@
         "pool_role": "trader"
       },
       {
-        "rank": 172,
-        "trader": "0xd465b440E285c9DeF4090D9197DdE62b8A6BfD43",
-        "volume": 5616.021887048412,
-        "pnl": -86.51104297777214,
-        "pnl_pct": -1.5404327959846922,
-        "win_rate": 0.0,
-        "trade_count": 144,
-        "profitable_sells": 0,
-        "losing_sells": 144,
-        "winning_predictions": 0,
-        "losing_predictions": 0,
-        "points_rank": null,
-        "points": null,
-        "name": null,
-        "blitz_volume": 0.0,
-        "regular_volume": 5616.021887048412,
-        "pool_role": "trader"
-      },
-      {
-        "rank": 173,
+        "rank": 177,
         "trader": "0x7F6a251D1566eC4EA4267f4a926FFDd336DBae23",
         "volume": 5592.145399481561,
         "pnl": -87.13552327271623,
@@ -3324,7 +3400,7 @@
         "pool_role": "trader"
       },
       {
-        "rank": 174,
+        "rank": 178,
         "trader": "0x88b4f856E10F98B294B9E99F6355E030cFD919C3",
         "volume": 5552.395897305229,
         "pnl": -86.28538515835113,
@@ -3343,7 +3419,7 @@
         "pool_role": "trader"
       },
       {
-        "rank": 175,
+        "rank": 179,
         "trader": "0xd3B3B703A0a564bc203c3f60E72c984194B1ecfc",
         "volume": 5508.6172364571885,
         "pnl": -82.94913047544685,
@@ -3362,7 +3438,7 @@
         "pool_role": "trader"
       },
       {
-        "rank": 176,
+        "rank": 180,
         "trader": "0x985a0F059f87b2D0138A170FEAD6Dd244a5dCf59",
         "volume": 5498.54618426505,
         "pnl": -83.85488070851626,
@@ -3381,7 +3457,7 @@
         "pool_role": "trader"
       },
       {
-        "rank": 177,
+        "rank": 181,
         "trader": "0x332fb50642e0B48460F08e79bCE76B535Ee24653",
         "volume": 5469.95225006583,
         "pnl": -82.35705546973333,
@@ -3400,7 +3476,7 @@
         "pool_role": "trader"
       },
       {
-        "rank": 178,
+        "rank": 182,
         "trader": "0xAb3504f85f5226f40520cE5379Bb9Ac44fded6a0",
         "volume": 5469.781715771247,
         "pnl": -82.36424316473985,
@@ -3419,7 +3495,7 @@
         "pool_role": "trader"
       },
       {
-        "rank": 179,
+        "rank": 183,
         "trader": "0x166A5fF45E41a624020e876023408f2525173527",
         "volume": 5469.4627730890215,
         "pnl": -82.09820476710489,
@@ -3438,7 +3514,7 @@
         "pool_role": "trader"
       },
       {
-        "rank": 180,
+        "rank": 184,
         "trader": "0xAd1134DC4B7bc3D8E8Ed31061777529190A6d857",
         "volume": 5431.1534943644565,
         "pnl": -81.77426498139774,
@@ -3457,7 +3533,7 @@
         "pool_role": "trader"
       },
       {
-        "rank": 181,
+        "rank": 185,
         "trader": "0xc8953573b742D884Ad6A6B28594727Af25CDA883",
         "volume": 5431.052183109818,
         "pnl": -81.759103179062,
@@ -3476,7 +3552,7 @@
         "pool_role": "trader"
       },
       {
-        "rank": 182,
+        "rank": 186,
         "trader": "0x521c15AED6089EcD8Bb80BC51B7381FEfc68dA8a",
         "volume": 5430.929712896245,
         "pnl": -81.5063904068608,
@@ -3495,7 +3571,7 @@
         "pool_role": "trader"
       },
       {
-        "rank": 183,
+        "rank": 187,
         "trader": "0x58DD931B6E76A230cd1Be52AA4A1D64De090F7aD",
         "volume": 5418.909804395879,
         "pnl": -83.01001741173971,
@@ -3514,26 +3590,7 @@
         "pool_role": "trader"
       },
       {
-        "rank": 184,
-        "trader": "0x3D3796bF67E0440C635B6f61F44a6a76F8AFd722",
-        "volume": 5392.8100603450885,
-        "pnl": -80.97268723116586,
-        "pnl_pct": -1.5014934018644888,
-        "win_rate": 0.0,
-        "trade_count": 139,
-        "profitable_sells": 0,
-        "losing_sells": 139,
-        "winning_predictions": 0,
-        "losing_predictions": 0,
-        "points_rank": null,
-        "points": null,
-        "name": null,
-        "blitz_volume": 0.0,
-        "regular_volume": 5392.8100603450885,
-        "pool_role": "trader"
-      },
-      {
-        "rank": 185,
+        "rank": 188,
         "trader": "0x7f8689eF6d34D55dFa8BCD7f675c2fD7a05100a7",
         "volume": 5392.391219836406,
         "pnl": -80.94760160756239,
@@ -3552,7 +3609,7 @@
         "pool_role": "trader"
       },
       {
-        "rank": 186,
+        "rank": 189,
         "trader": "0x34D64517bE607BfA19666cc3fCBf746b722D5b7d",
         "volume": 5237.9565939490485,
         "pnl": -81.31420279913023,
@@ -3571,7 +3628,7 @@
         "pool_role": "trader"
       },
       {
-        "rank": 187,
+        "rank": 190,
         "trader": "0x59bB3779eA523fd26487EB3F14c4e365510286d9",
         "volume": 5183.239387362042,
         "pnl": -79.27308076311944,
@@ -3590,7 +3647,7 @@
         "pool_role": "trader"
       },
       {
-        "rank": 188,
+        "rank": 191,
         "trader": "0x720d75F54E6662B89E8F7F40BE4d18196c0b47ca",
         "volume": 5170.749064178849,
         "pnl": -78.19227308247144,
@@ -3609,7 +3666,7 @@
         "pool_role": "trader"
       },
       {
-        "rank": 189,
+        "rank": 192,
         "trader": "0xa8527014208d86a4E60feC76390B78a2F53BcB5f",
         "volume": 5159.142181927671,
         "pnl": -80.24911082871068,
@@ -3628,7 +3685,7 @@
         "pool_role": "trader"
       },
       {
-        "rank": 190,
+        "rank": 193,
         "trader": "0x9B63B571944b4ad3Cc849eE73b67bC90E3daE858",
         "volume": 5040.288311986,
         "pnl": -78.44841589698048,
@@ -3647,7 +3704,7 @@
         "pool_role": "trader"
       },
       {
-        "rank": 191,
+        "rank": 194,
         "trader": "0xf7AaE3F466E54bBB5FD09C6A528054ae3871E1Df",
         "volume": 5001.37659068572,
         "pnl": -78.09752108454681,
@@ -3666,7 +3723,7 @@
         "pool_role": "trader"
       },
       {
-        "rank": 192,
+        "rank": 195,
         "trader": "0xCFeF9421661D56cF4E5F99298Cc6195B31E7359f",
         "volume": 4975.031930289194,
         "pnl": -75.20723430993442,
@@ -3685,7 +3742,7 @@
         "pool_role": "trader"
       },
       {
-        "rank": 193,
+        "rank": 196,
         "trader": "0xA68be089339700794250D19BeB3e879996694E11",
         "volume": 4922.957608199577,
         "pnl": -76.52567147636942,
@@ -3704,7 +3761,7 @@
         "pool_role": "trader"
       },
       {
-        "rank": 194,
+        "rank": 197,
         "trader": "0xB7dc60D8116c19c88D21DE83eD36165A25262d93",
         "volume": 4920.447579531212,
         "pnl": -76.45672698218672,
@@ -3723,7 +3780,7 @@
         "pool_role": "trader"
       },
       {
-        "rank": 195,
+        "rank": 198,
         "trader": "0x3b52bDe7748BaC3622AF448f3504e99d927e18cA",
         "volume": 4883.3845618498235,
         "pnl": -76.01498870622507,
@@ -3742,7 +3799,7 @@
         "pool_role": "trader"
       },
       {
-        "rank": 196,
+        "rank": 199,
         "trader": "0xF6bD426E10130B13eA1aF468E507970551a610BF",
         "volume": 4727.869022041626,
         "pnl": -71.78367961602096,
@@ -3761,7 +3818,7 @@
         "pool_role": "trader"
       },
       {
-        "rank": 197,
+        "rank": 200,
         "trader": "0x8B020B49Bc98Bd519a8fCB07C92529fEBC9297Ec",
         "volume": 4450.1680729149,
         "pnl": -69.39040157906469,
@@ -3778,74 +3835,17 @@
         "blitz_volume": 0.0,
         "regular_volume": 4450.1680729149,
         "pool_role": "trader"
-      },
-      {
-        "rank": 198,
-        "trader": "0x48A8c9e0e35a961Bbb37b737027714DCDceC136b",
-        "volume": 4383.670252859052,
-        "pnl": -66.50482880494486,
-        "pnl_pct": -1.5171038186909718,
-        "win_rate": 0.0,
-        "trade_count": 113,
-        "profitable_sells": 0,
-        "losing_sells": 113,
-        "winning_predictions": 0,
-        "losing_predictions": 0,
-        "points_rank": null,
-        "points": null,
-        "name": null,
-        "blitz_volume": 0.0,
-        "regular_volume": 4383.670252859052,
-        "pool_role": "trader"
-      },
-      {
-        "rank": 199,
-        "trader": "0xB8595960315C158c62fAa1AE4c2059fc5DF5BDF9",
-        "volume": 4370.787686971664,
-        "pnl": -67.94142882105096,
-        "pnl_pct": -1.5544435851590115,
-        "win_rate": 0.0,
-        "trade_count": 119,
-        "profitable_sells": 0,
-        "losing_sells": 119,
-        "winning_predictions": 0,
-        "losing_predictions": 0,
-        "points_rank": null,
-        "points": null,
-        "name": null,
-        "blitz_volume": 0.0,
-        "regular_volume": 4370.787686971664,
-        "pool_role": "trader"
-      },
-      {
-        "rank": 200,
-        "trader": "0xA387f75d0Bb2669b865ED1BE99Aa18fcbC71B8bE",
-        "volume": 4345.061336051091,
-        "pnl": -65.84290178273697,
-        "pnl_pct": -1.5153503412353848,
-        "win_rate": 0.0,
-        "trade_count": 112,
-        "profitable_sells": 0,
-        "losing_sells": 112,
-        "winning_predictions": 0,
-        "losing_predictions": 0,
-        "points_rank": null,
-        "points": null,
-        "name": null,
-        "blitz_volume": 0.0,
-        "regular_volume": 4345.061336051091,
-        "pool_role": "trader"
       }
     ],
     "aggregate": {
       "complete": true,
-      "scanned_traders": 719,
-      "total_traders": 719,
-      "total_volume": 30066015.771650713,
+      "scanned_traders": 727,
+      "total_traders": 727,
+      "total_volume": 33399161.166475274,
       "mm": {
         "count": 5,
-        "volume": 25122675.0,
-        "share_pct": 83.55837764073884,
+        "volume": 28038157.5,
+        "share_pct": 83.94868769382019,
         "tiers": {
           "A": {
             "count": 0,
@@ -3854,8 +3854,8 @@
           },
           "B": {
             "count": 5,
-            "volume": 25122675.0,
-            "share_pct": 83.55837764073884
+            "volume": 28038157.5,
+            "share_pct": 83.94868769382019
           },
           "C": {
             "count": 0,
@@ -3866,9 +3866,9 @@
         }
       },
       "retail": {
-        "count": 711,
-        "volume": 2408116.0258450108,
-        "share_pct": 8.009428466127616,
+        "count": 719,
+        "volume": 2546230.6921739993,
+        "share_pct": 7.623636652077964,
         "top": {
           "trader": "0xdF381e53D6B9b0a0B6ae38919a99cC3FA6570b8e",
           "volume": 38526.57578796831,
@@ -3877,28 +3877,28 @@
       },
       "agent": {
         "count": 3,
-        "volume": 2535224.7458056724,
-        "share_pct": 8.432193893133453,
+        "volume": 2814772.974301246,
+        "share_pct": 8.42767565410176,
         "addresses": [
           {
             "address": "0x66544aCf5d062e57f84d3dCb032880F9ACb27718",
             "id": "codex",
             "label": "codex",
-            "volume": 856241.435492,
+            "volume": 947826.936906,
             "rank": 6
           },
           {
             "address": "0x7597540e4AdFa8362cDa673B175f8BdBEA3936de",
             "id": "claude",
             "label": "claude",
-            "volume": 850284.245707,
+            "volume": 937055.840839,
             "rank": 7
           },
           {
             "address": "0x583AF2BD8A25B2E5886176B7D5bfA4D209e5b8d4",
             "id": "grok",
             "label": "grok",
-            "volume": 828699.064607,
+            "volume": 929890.196557,
             "rank": 8
           }
         ]
@@ -3920,18 +3920,18 @@
   },
   "breakdown": {
     "status": "ok",
-    "fetched_at": "2026-12-06T00:16:34Z",
+    "fetched_at": "2026-12-06T07:51:26Z",
     "formula": "regular = total - blitz_total - agents; blitz_seed = blitz_total - blitz_real",
-    "total": 30066015.771650713,
-    "blitz_total": 25189000.849412825,
-    "blitz_real": 66325.84941282653,
-    "blitz_seed": 25122675.0,
+    "total": 33399161.166475274,
+    "blitz_total": 28102697.57836269,
+    "blitz_real": 68552.57836268944,
+    "blitz_seed": 28034145.0,
     "agents": {
-      "sum": 2506292.630503327,
+      "sum": 2781030.4981486737,
       "codex": {
         "address": "0x66544aCf5d062e57f84d3dCb032880F9ACb27718",
         "label": "codex",
-        "volume": 846595.6063775946,
+        "volume": 933363.4140692218,
         "leaderboard_volume": 28912.103728319235,
         "baseline_volume": 3924004.9227196113,
         "end_volume": 3943275.751083572,
@@ -3942,7 +3942,7 @@
       "claude": {
         "address": "0x7597540e4AdFa8362cDa673B175f8BdBEA3936de",
         "label": "claude",
-        "volume": 835821.8162268493,
+        "volume": 927410.0148274638,
         "leaderboard_volume": 28912.103728319235,
         "baseline_volume": 3981821.028646756,
         "end_volume": 4001091.8570107166,
@@ -3953,7 +3953,7 @@
       "grok": {
         "address": "0x583AF2BD8A25B2E5886176B7D5bfA4D209e5b8d4",
         "label": "grok",
-        "volume": 823875.2078988831,
+        "volume": 920257.0692519881,
         "leaderboard_volume": 33725.30494141233,
         "baseline_volume": 3954210.370953493,
         "end_volume": 3968671.34149543,
@@ -3962,10 +3962,10 @@
         "match": false
       }
     },
-    "regular": 2370722.291734561,
+    "regular": 2515433.0899639116,
     "reconciled": true,
     "residual": 0.0,
-    "race_count": 6708,
+    "race_count": 7444,
     "seed_addresses": [],
     "gaps_closed": true,
     "note": "codex 的挖矿成交量与排行榜成交量不一致（挖矿 19270.82836396061，排行榜 28912.103728319235）。拆分使用挖矿差额。 claude 的挖矿成交量与排行榜成交量不一致（挖矿 19270.82836396061，排行榜 28912.103728319235）。拆分使用挖矿差额。 grok 的挖矿成交量与排行榜成交量不一致（挖矿 14460.970541937277，排行榜 33725.30494141233）。拆分使用挖矿差额。 全平台拆分已更新；每钱包数字沿用已查到的结果。 Blitz 与 Agent 沿用一小时内的结果；普通交易按最新总成交量重算。",
@@ -4013,11 +4013,11 @@
   },
   "blitzPlayers": {
     "status": "ok",
-    "fetched_at": "2026-12-06T00:16:52Z",
+    "fetched_at": "2026-12-06T07:51:42Z",
     "from": "2026-12-03",
     "to": "2026-12-09",
     "sort_by": "pnl",
-    "total": 263,
+    "total": 269,
     "volume_missing": 0,
     "players": [
       {
@@ -4031,7 +4031,7 @@
         "best_streak": 3,
         "longest_loss_streak": 2,
         "volume": 1035.187308540962,
-        "volume_at": "2026-12-06T00:16:50Z",
+        "volume_at": "2026-12-06T07:51:40Z",
         "leaderboard": 1035.187308540962,
         "points": null,
         "points_rank": null
@@ -4047,7 +4047,7 @@
         "best_streak": 2,
         "longest_loss_streak": 3,
         "volume": 533.784320798709,
-        "volume_at": "2026-12-06T00:16:50Z",
+        "volume_at": "2026-12-06T07:51:40Z",
         "leaderboard": 533.784320798709,
         "points": null,
         "points_rank": null
@@ -4063,7 +4063,7 @@
         "best_streak": 1,
         "longest_loss_streak": 3,
         "volume": 426.83196087692943,
-        "volume_at": "2026-12-06T00:16:50Z",
+        "volume_at": "2026-12-06T07:51:40Z",
         "leaderboard": 426.83196087692943,
         "points": null,
         "points_rank": null
@@ -4079,7 +4079,7 @@
         "best_streak": 3,
         "longest_loss_streak": 0,
         "volume": 34.445544554455445,
-        "volume_at": "2026-12-06T00:16:50Z",
+        "volume_at": "2026-12-06T07:51:40Z",
         "leaderboard": 34.445544554455445,
         "points": null,
         "points_rank": null
@@ -4095,7 +4095,7 @@
         "best_streak": 1,
         "longest_loss_streak": 0,
         "volume": 58.87329162356732,
-        "volume_at": "2026-12-06T00:16:50Z",
+        "volume_at": "2026-12-06T07:51:40Z",
         "leaderboard": 58.87329162356732,
         "points": null,
         "points_rank": null
@@ -4111,7 +4111,7 @@
         "best_streak": 6,
         "longest_loss_streak": 6,
         "volume": 719.2372457281406,
-        "volume_at": "2026-12-06T00:16:50Z",
+        "volume_at": "2026-12-06T07:51:40Z",
         "leaderboard": 719.2372457281406,
         "points": null,
         "points_rank": null
@@ -4119,32 +4119,32 @@
       {
         "address": "0x41c44237c88548B66Bc5c3e07134F7e0a3B367f5",
         "rank": 7,
-        "pnl": 75.4836312982525,
-        "races": 44,
-        "wins": 20,
-        "losses": 24,
-        "win_rate": 0.45454545454545453,
+        "pnl": 77.82301684693937,
+        "races": 49,
+        "wins": 23,
+        "losses": 26,
+        "win_rate": 0.46938775510204084,
         "best_streak": 7,
-        "longest_loss_streak": 7,
-        "volume": 174.25742574257427,
-        "volume_at": "2026-12-06T00:16:50Z",
-        "leaderboard": 174.25742574257427,
+        "longest_loss_streak": 8,
+        "volume": 179.20792079207922,
+        "volume_at": "2026-12-06T07:51:38Z",
+        "leaderboard": 179.20792079207922,
         "points": null,
         "points_rank": null
       },
       {
         "address": "0x19543dd795789c28Fc5e68081ba8e1880bD6dC78",
         "rank": 8,
-        "pnl": 69.94811198093626,
-        "races": 24,
-        "wins": 12,
-        "losses": 12,
-        "win_rate": 0.5,
+        "pnl": 77.68854380845376,
+        "races": 27,
+        "wins": 14,
+        "losses": 13,
+        "win_rate": 0.5185185185185185,
         "best_streak": 3,
         "longest_loss_streak": 3,
-        "volume": 103.96039603960396,
-        "volume_at": "2026-12-06T00:16:49Z",
-        "leaderboard": 103.96039603960396,
+        "volume": 110.89108910891089,
+        "volume_at": "2026-12-06T07:51:38Z",
+        "leaderboard": 110.89108910891089,
         "points": null,
         "points_rank": null
       },
@@ -4159,110 +4159,126 @@
         "best_streak": 2,
         "longest_loss_streak": 2,
         "volume": 111.85896678682265,
-        "volume_at": "2026-12-06T00:16:50Z",
+        "volume_at": "2026-12-06T07:51:41Z",
         "leaderboard": 111.85896678682265,
         "points": null,
         "points_rank": null
       },
       {
-        "address": "0x3290C209bBbdbED06C3b974D3869F7477e1bAAed",
+        "address": "0xD8cA5869a172481B8C01D017DD93b68E274e7421",
         "rank": 10,
-        "pnl": 34.55001482256735,
-        "races": 21,
-        "wins": 6,
-        "losses": 15,
-        "win_rate": 0.2857142857142857,
-        "best_streak": 1,
-        "longest_loss_streak": 6,
-        "volume": 247.26869771365656,
-        "volume_at": "2026-12-06T00:16:51Z",
-        "leaderboard": 247.26869771365656,
+        "pnl": 48.41428253924775,
+        "races": 40,
+        "wins": 16,
+        "losses": 24,
+        "win_rate": 0.4,
+        "best_streak": 4,
+        "longest_loss_streak": 7,
+        "volume": 143.02970297029702,
+        "volume_at": "2026-12-06T07:51:36Z",
+        "leaderboard": 143.02970297029702,
         "points": null,
         "points_rank": null
       },
       {
-        "address": "0xD8cA5869a172481B8C01D017DD93b68E274e7421",
+        "address": "0x237a226526B0B619DE66168fa7bB1826B7d14769",
         "rank": 11,
-        "pnl": 33.34236194261841,
-        "races": 36,
-        "wins": 13,
-        "losses": 23,
-        "win_rate": 0.3611111111111111,
+        "pnl": 42.44706457429813,
+        "races": 12,
+        "wins": 8,
+        "losses": 4,
+        "win_rate": 0.6666666666666666,
         "best_streak": 4,
-        "longest_loss_streak": 6,
-        "volume": 131.14851485148515,
-        "volume_at": "2026-12-06T00:16:49Z",
-        "leaderboard": 131.14851485148515,
+        "longest_loss_streak": 3,
+        "volume": 44.45544554455446,
+        "volume_at": "2026-12-06T07:51:35Z",
+        "leaderboard": 44.45544554455446,
         "points": null,
         "points_rank": null
       },
       {
         "address": "0xbd4320116D97e21A6BCaD7789530a7511235F252",
         "rank": 12,
-        "pnl": 31.724115404398532,
-        "races": 26,
-        "wins": 9,
+        "pnl": 40.4328754678961,
+        "races": 28,
+        "wins": 11,
         "losses": 17,
-        "win_rate": 0.34615384615384615,
+        "win_rate": 0.39285714285714285,
         "best_streak": 3,
         "longest_loss_streak": 9,
-        "volume": 101.98019801980197,
-        "volume_at": "2026-12-06T00:16:49Z",
-        "leaderboard": 101.98019801980197,
-        "points": null,
-        "points_rank": null
-      },
-      {
-        "address": "0x88e5E119e9916B32e68A18fd9AB96274d71749C9",
-        "rank": 13,
-        "pnl": 31.64123986694649,
-        "races": 14,
-        "wins": 11,
-        "losses": 3,
-        "win_rate": 0.7857142857142857,
-        "best_streak": 4,
-        "longest_loss_streak": 1,
-        "volume": 41.584158415841586,
-        "volume_at": "2026-12-06T00:16:47Z",
-        "leaderboard": 737.0806652431669,
+        "volume": 107.92079207920793,
+        "volume_at": "2026-12-06T07:51:38Z",
+        "leaderboard": 107.92079207920793,
         "points": null,
         "points_rank": null
       },
       {
         "address": "0xe1Dc7d4E4E6eb64BfD8D52E1D762F1F1d8FF4239",
-        "rank": 14,
-        "pnl": 31.560578378207474,
-        "races": 24,
-        "wins": 10,
-        "losses": 14,
-        "win_rate": 0.4166666666666667,
+        "rank": 13,
+        "pnl": 39.340422846881225,
+        "races": 27,
+        "wins": 12,
+        "losses": 15,
+        "win_rate": 0.4444444444444444,
         "best_streak": 2,
         "longest_loss_streak": 4,
-        "volume": 103.96039603960396,
-        "volume_at": "2026-12-06T00:16:51Z",
-        "leaderboard": 103.96039603960396,
+        "volume": 110.89108910891089,
+        "volume_at": "2026-12-06T07:51:38Z",
+        "leaderboard": 110.89108910891089,
         "points": null,
         "points_rank": null
       },
       {
         "address": "0x0c1fCC1522350210f0BdDDbf8f27bD816B66EfaD",
-        "rank": 15,
-        "pnl": 27.87474729513226,
-        "races": 17,
-        "wins": 12,
-        "losses": 5,
-        "win_rate": 0.7058823529411765,
+        "rank": 14,
+        "pnl": 26.7682429809646,
+        "races": 26,
+        "wins": 16,
+        "losses": 10,
+        "win_rate": 0.6153846153846154,
         "best_streak": 5,
         "longest_loss_streak": 2,
-        "volume": 56.43564356435643,
-        "volume_at": "2026-12-06T00:16:47Z",
-        "leaderboard": 56.43564356435643,
+        "volume": 100.99009900990099,
+        "volume_at": "2026-12-06T07:51:35Z",
+        "leaderboard": 100.99009900990099,
+        "points": null,
+        "points_rank": null
+      },
+      {
+        "address": "0x9deD080D857928f99781E77f663038D7696b2c11",
+        "rank": 15,
+        "pnl": 26.18432653759962,
+        "races": 49,
+        "wins": 19,
+        "losses": 30,
+        "win_rate": 0.3877551020408163,
+        "best_streak": 3,
+        "longest_loss_streak": 7,
+        "volume": 165.34653465346534,
+        "volume_at": "2026-12-06T07:51:38Z",
+        "leaderboard": 165.34653465346534,
+        "points": null,
+        "points_rank": null
+      },
+      {
+        "address": "0x3eE0E293f1Fa1eb8C41fa60888D7F7bf2D6D81F5",
+        "rank": 16,
+        "pnl": 25.398911447166583,
+        "races": 34,
+        "wins": 12,
+        "losses": 22,
+        "win_rate": 0.35294117647058826,
+        "best_streak": 2,
+        "longest_loss_streak": 6,
+        "volume": 113.98019801980197,
+        "volume_at": "2026-12-06T07:51:36Z",
+        "leaderboard": 113.98019801980197,
         "points": null,
         "points_rank": null
       },
       {
         "address": "0x908a5202383d19aE6fF089E21626bDfC584498CA",
-        "rank": 16,
+        "rank": 17,
         "pnl": 25.0454848187692,
         "races": 1,
         "wins": 1,
@@ -4271,30 +4287,46 @@
         "best_streak": 1,
         "longest_loss_streak": 0,
         "volume": 19.62433110893803,
-        "volume_at": "2026-12-06T00:16:51Z",
+        "volume_at": "2026-12-06T07:51:41Z",
         "leaderboard": 19.62433110893803,
         "points": null,
         "points_rank": null
       },
       {
-        "address": "0x3eE0E293f1Fa1eb8C41fa60888D7F7bf2D6D81F5",
-        "rank": 17,
-        "pnl": 22.61906697849283,
-        "races": 30,
-        "wins": 10,
-        "losses": 20,
-        "win_rate": 0.3333333333333333,
-        "best_streak": 2,
+        "address": "0xd813Bc31657E064a99546383c8181daca3Ca93FF",
+        "rank": 18,
+        "pnl": 24.222984181308632,
+        "races": 43,
+        "wins": 19,
+        "losses": 24,
+        "win_rate": 0.4418604651162791,
+        "best_streak": 4,
+        "longest_loss_streak": 10,
+        "volume": 124.85148514851485,
+        "volume_at": "2026-12-06T07:51:38Z",
+        "leaderboard": 124.85148514851485,
+        "points": null,
+        "points_rank": null
+      },
+      {
+        "address": "0x8fFc52F13639772D92E572E87BB74EcFc32C5aa3",
+        "rank": 19,
+        "pnl": 22.846344834247965,
+        "races": 38,
+        "wins": 14,
+        "losses": 24,
+        "win_rate": 0.3684210526315789,
+        "best_streak": 3,
         "longest_loss_streak": 5,
-        "volume": 102.0990099009901,
-        "volume_at": "2026-12-06T00:16:49Z",
-        "leaderboard": 102.0990099009901,
+        "volume": 103.61386138613861,
+        "volume_at": "2026-12-06T07:51:39Z",
+        "leaderboard": 103.61386138613861,
         "points": null,
         "points_rank": null
       },
       {
         "address": "0x2F6DF581226E963D34AcC3c7c72D3db82ABE2186",
-        "rank": 18,
+        "rank": 20,
         "pnl": 22.216837949882052,
         "races": 34,
         "wins": 9,
@@ -4303,88 +4335,56 @@
         "best_streak": 3,
         "longest_loss_streak": 8,
         "volume": 301.58415841584156,
-        "volume_at": "2026-12-06T00:16:48Z",
+        "volume_at": "2026-12-06T07:51:41Z",
         "leaderboard": 301.58415841584156,
         "points": null,
         "points_rank": null
       },
       {
         "address": "0x131E0255527249A61e20E9c32c1e03DD00c1212C",
-        "rank": 19,
-        "pnl": 19.272430449646464,
-        "races": 33,
-        "wins": 12,
-        "losses": 21,
-        "win_rate": 0.36363636363636365,
-        "best_streak": 3,
-        "longest_loss_streak": 5,
-        "volume": 82.17821782178218,
-        "volume_at": "2026-12-06T00:16:51Z",
-        "leaderboard": 82.17821782178218,
-        "points": null,
-        "points_rank": null
-      },
-      {
-        "address": "0x019A3242c3976aDE79e7E2aBF8BC3021c0a347B9",
-        "rank": 20,
-        "pnl": 18.72442883530349,
-        "races": 6,
-        "wins": 3,
-        "losses": 3,
-        "win_rate": 0.5,
-        "best_streak": 2,
-        "longest_loss_streak": 2,
-        "volume": 19.625084700735908,
-        "volume_at": "2026-12-06T00:16:41Z",
-        "leaderboard": 19.625084700735908,
-        "points": null,
-        "points_rank": null
-      },
-      {
-        "address": "0x8fFc52F13639772D92E572E87BB74EcFc32C5aa3",
         "rank": 21,
-        "pnl": 18.50319954355746,
-        "races": 37,
-        "wins": 13,
-        "losses": 24,
-        "win_rate": 0.35135135135135137,
+        "pnl": 21.581027813252817,
+        "races": 38,
+        "wins": 15,
+        "losses": 23,
+        "win_rate": 0.39473684210526316,
         "best_streak": 3,
         "longest_loss_streak": 5,
-        "volume": 100.64356435643565,
-        "volume_at": "2026-12-06T00:16:49Z",
-        "leaderboard": 100.64356435643565,
+        "volume": 87.12871287128714,
+        "volume_at": "2026-12-06T07:51:38Z",
+        "leaderboard": 87.12871287128714,
         "points": null,
         "points_rank": null
       },
       {
-        "address": "0xd813Bc31657E064a99546383c8181daca3Ca93FF",
+        "address": "0x88e5E119e9916B32e68A18fd9AB96274d71749C9",
         "rank": 22,
-        "pnl": 18.40967223448731,
-        "races": 41,
-        "wins": 17,
-        "losses": 24,
-        "win_rate": 0.4146341463414634,
+        "pnl": 17.618565095868806,
+        "races": 19,
+        "wins": 12,
+        "losses": 7,
+        "win_rate": 0.631578947368421,
         "best_streak": 4,
-        "longest_loss_streak": 10,
-        "volume": 120.89108910891089,
-        "volume_at": "2026-12-06T00:16:49Z",
-        "leaderboard": 120.89108910891089,
+        "longest_loss_streak": 3,
+        "volume": 66.33663366336634,
+        "volume_at": "2026-12-06T07:51:35Z",
+        "leaderboard": 761.8331404906917,
         "points": null,
         "points_rank": null
       },
       {
-        "address": "0x9deD080D857928f99781E77f663038D7696b2c11",
+        "address": "0x92a40Cf5aF69bf8c9d448B695578d6C4379792f2",
         "rank": 23,
-        "pnl": 18.40448206892587,
-        "races": 46,
-        "wins": 17,
-        "losses": 29,
-        "win_rate": 0.3695652173913043,
+        "pnl": 16.30219024183717,
+        "races": 35,
+        "wins": 13,
+        "losses": 22,
+        "win_rate": 0.37142857142857144,
         "best_streak": 3,
-        "longest_loss_streak": 7,
-        "volume": 158.41584158415841,
-        "volume_at": "2026-12-06T00:16:49Z",
-        "leaderboard": 158.41584158415841,
+        "longest_loss_streak": 8,
+        "volume": 90.5940594059406,
+        "volume_at": "2026-12-06T07:51:39Z",
+        "leaderboard": 90.5940594059406,
         "points": null,
         "points_rank": null
       },
@@ -4399,7 +4399,7 @@
         "best_streak": 3,
         "longest_loss_streak": 4,
         "volume": 122.66040989349183,
-        "volume_at": "2026-12-06T00:16:52Z",
+        "volume_at": "2026-12-06T07:51:42Z",
         "leaderboard": 122.66040989349183,
         "points": null,
         "points_rank": null
@@ -4415,7 +4415,7 @@
         "best_streak": 3,
         "longest_loss_streak": 5,
         "volume": 422.8264428830205,
-        "volume_at": "2026-12-06T00:16:51Z",
+        "volume_at": "2026-12-06T07:51:42Z",
         "leaderboard": 439.96548698772534,
         "points": null,
         "points_rank": null
@@ -4437,18 +4437,18 @@
         "points_rank": null
       },
       {
-        "address": "0x92a40Cf5aF69bf8c9d448B695578d6C4379792f2",
+        "address": "0x6dDe788c0017059308B4C8c5dbA38964AB3e0dd5",
         "rank": 27,
-        "pnl": 11.959044951146664,
-        "races": 34,
-        "wins": 12,
-        "losses": 22,
-        "win_rate": 0.35294117647058826,
-        "best_streak": 3,
-        "longest_loss_streak": 8,
-        "volume": 87.62376237623762,
-        "volume_at": "2026-12-06T00:16:49Z",
-        "leaderboard": 87.62376237623762,
+        "pnl": 13.943815301275094,
+        "races": 62,
+        "wins": 28,
+        "losses": 34,
+        "win_rate": 0.45161290322580644,
+        "best_streak": 7,
+        "longest_loss_streak": 9,
+        "volume": 64.45544554455445,
+        "volume_at": "2026-12-06T07:51:37Z",
+        "leaderboard": 64.45544554455445,
         "points": null,
         "points_rank": null
       },
@@ -4469,8 +4469,40 @@
         "points_rank": null
       },
       {
-        "address": "0x3dB0ced07DA57A0344BDf1c22cF895607d7C7061",
+        "address": "0xd3A657cD3465E2985ee6a1794122f5bFfc6220C6",
         "rank": 29,
+        "pnl": 11.456996025030806,
+        "races": 21,
+        "wins": 13,
+        "losses": 8,
+        "win_rate": 0.6190476190476191,
+        "best_streak": 6,
+        "longest_loss_streak": 3,
+        "volume": 20.663366336633665,
+        "volume_at": "2026-12-06T07:51:36Z",
+        "leaderboard": 20.663366336633665,
+        "points": null,
+        "points_rank": null
+      },
+      {
+        "address": "0x3e15aeCD5DC386F4d2d71d5Bfa9e9Cf2623BFD96",
+        "rank": 30,
+        "pnl": 10.09318239048868,
+        "races": 68,
+        "wins": 25,
+        "losses": 43,
+        "win_rate": 0.36764705882352944,
+        "best_streak": 5,
+        "longest_loss_streak": 10,
+        "volume": 195.04950495049505,
+        "volume_at": "2026-12-06T07:51:36Z",
+        "leaderboard": 195.04950495049505,
+        "points": null,
+        "points_rank": null
+      },
+      {
+        "address": "0x3dB0ced07DA57A0344BDf1c22cF895607d7C7061",
+        "rank": 31,
         "pnl": 9.484921692999563,
         "races": 13,
         "wins": 6,
@@ -4485,8 +4517,24 @@
         "points_rank": null
       },
       {
+        "address": "0x5F56d2942D6bB367eEcf22df557f821bF91D867F",
+        "rank": 32,
+        "pnl": 9.229089921989848,
+        "races": 47,
+        "wins": 23,
+        "losses": 24,
+        "win_rate": 0.48936170212765956,
+        "best_streak": 4,
+        "longest_loss_streak": 7,
+        "volume": 45.26732673267327,
+        "volume_at": "2026-12-06T07:51:37Z",
+        "leaderboard": 45.26732673267327,
+        "points": null,
+        "points_rank": null
+      },
+      {
         "address": "0x000A755c485d04E750de455D4E7f4978EDf186f7",
-        "rank": 30,
+        "rank": 33,
         "pnl": 9.070476643164332,
         "races": 28,
         "wins": 15,
@@ -4502,7 +4550,7 @@
       },
       {
         "address": "0x0F1BB39A729A95966C1c0d4AC3e1C0B42B2b86F1",
-        "rank": 31,
+        "rank": 34,
         "pnl": 9.070476643164332,
         "races": 28,
         "wins": 15,
@@ -4518,7 +4566,7 @@
       },
       {
         "address": "0x17231FF3C462A19A63A4eE0438284e1Eb60d2191",
-        "rank": 32,
+        "rank": 35,
         "pnl": 9.070476643164332,
         "races": 28,
         "wins": 15,
@@ -4534,7 +4582,7 @@
       },
       {
         "address": "0x18b63Aa1B65159382e371B2cB4a3A530a6A06BbE",
-        "rank": 33,
+        "rank": 36,
         "pnl": 9.070476643164332,
         "races": 28,
         "wins": 15,
@@ -4550,7 +4598,7 @@
       },
       {
         "address": "0x227542f15E2F40637A016d9a09b029faFdBFAD87",
-        "rank": 34,
+        "rank": 37,
         "pnl": 9.070476643164332,
         "races": 28,
         "wins": 15,
@@ -4566,7 +4614,7 @@
       },
       {
         "address": "0x24e595859c2285B94C6e6418EDdf568457862828",
-        "rank": 35,
+        "rank": 38,
         "pnl": 9.070476643164332,
         "races": 28,
         "wins": 15,
@@ -4582,7 +4630,7 @@
       },
       {
         "address": "0x2F477e5eD15A3FE004ef14695F2188f7bba6BA5c",
-        "rank": 36,
+        "rank": 39,
         "pnl": 9.070476643164332,
         "races": 28,
         "wins": 15,
@@ -4598,7 +4646,7 @@
       },
       {
         "address": "0x42d0F0dc447544695656493FC0dfAEf83c845f3e",
-        "rank": 37,
+        "rank": 40,
         "pnl": 9.070476643164332,
         "races": 28,
         "wins": 15,
@@ -4614,7 +4662,7 @@
       },
       {
         "address": "0x4367b0340537B06d4f5158B393Ee93a1389088E3",
-        "rank": 38,
+        "rank": 41,
         "pnl": 9.070476643164332,
         "races": 28,
         "wins": 15,
@@ -4630,7 +4678,7 @@
       },
       {
         "address": "0x499aed8f6183e2e9D642dC9bF33d5dc892729EFB",
-        "rank": 39,
+        "rank": 42,
         "pnl": 9.070476643164332,
         "races": 28,
         "wins": 15,
@@ -4646,7 +4694,7 @@
       },
       {
         "address": "0x5083D0774c4A1d607F9B3D9ed00AD4cE84969Ab0",
-        "rank": 40,
+        "rank": 43,
         "pnl": 9.070476643164332,
         "races": 28,
         "wins": 15,
@@ -4662,7 +4710,7 @@
       },
       {
         "address": "0x76936bf24615373d7D45a913149Ec1E2DFCd0Cd5",
-        "rank": 41,
+        "rank": 44,
         "pnl": 9.070476643164332,
         "races": 28,
         "wins": 15,
@@ -4678,7 +4726,7 @@
       },
       {
         "address": "0x7A1F18b02F8E86f446420c8D0dD4A7fE9F9cD343",
-        "rank": 42,
+        "rank": 45,
         "pnl": 9.070476643164332,
         "races": 28,
         "wins": 15,
@@ -4694,7 +4742,7 @@
       },
       {
         "address": "0x80FDE172083F33Cd514B49e57FB6A7c151756165",
-        "rank": 43,
+        "rank": 46,
         "pnl": 9.070476643164332,
         "races": 28,
         "wins": 15,
@@ -4710,7 +4758,7 @@
       },
       {
         "address": "0xA783684BbF740D73C7CE4992145e68C7B28f95A5",
-        "rank": 44,
+        "rank": 47,
         "pnl": 9.070476643164332,
         "races": 28,
         "wins": 15,
@@ -4726,7 +4774,7 @@
       },
       {
         "address": "0xB1335BF31c7f2A18ceA037427Bf366B6a1DEed45",
-        "rank": 45,
+        "rank": 48,
         "pnl": 9.070476643164332,
         "races": 28,
         "wins": 15,
@@ -4742,7 +4790,7 @@
       },
       {
         "address": "0xa698D5A4dCE43937b260Ef449bec294461c2De73",
-        "rank": 46,
+        "rank": 49,
         "pnl": 9.070476643164332,
         "races": 28,
         "wins": 15,
@@ -4758,7 +4806,7 @@
       },
       {
         "address": "0xc26b46c929b37418F42629B7494335Df261F06f8",
-        "rank": 47,
+        "rank": 50,
         "pnl": 9.070476643164332,
         "races": 28,
         "wins": 15,
@@ -4774,7 +4822,7 @@
       },
       {
         "address": "0xc41f35a8739e1Dd695EeC986c263443884A93243",
-        "rank": 48,
+        "rank": 51,
         "pnl": 9.070476643164332,
         "races": 28,
         "wins": 15,
@@ -4790,7 +4838,7 @@
       },
       {
         "address": "0xdBaaa9ca0DF62d2ea5C6E4C51F60975E1d8C17a7",
-        "rank": 49,
+        "rank": 52,
         "pnl": 9.070476643164332,
         "races": 28,
         "wins": 15,
@@ -4805,8 +4853,40 @@
         "points_rank": null
       },
       {
+        "address": "0x51caEb376ff4D58b35D1f57bD34Ee89641d5b040",
+        "rank": 53,
+        "pnl": 8.573178157135521,
+        "races": 35,
+        "wins": 14,
+        "losses": 21,
+        "win_rate": 0.4,
+        "best_streak": 3,
+        "longest_loss_streak": 5,
+        "volume": 95.72277227722772,
+        "volume_at": "2026-12-06T07:51:39Z",
+        "leaderboard": 95.72277227722772,
+        "points": null,
+        "points_rank": null
+      },
+      {
+        "address": "0x2EB5b4BD8afdCfD85DCA0317B092525B3034F9c8",
+        "rank": 54,
+        "pnl": 8.122653712834373,
+        "races": 15,
+        "wins": 3,
+        "losses": 12,
+        "win_rate": 0.2,
+        "best_streak": 1,
+        "longest_loss_streak": 9,
+        "volume": 133.66336633663366,
+        "volume_at": "2026-12-06T07:51:34Z",
+        "leaderboard": 133.66336633663366,
+        "points": null,
+        "points_rank": null
+      },
+      {
         "address": "0xe7110F461C0Cbf6D6F1fA44B4E52e35B1E702bC4",
-        "rank": 50,
+        "rank": 55,
         "pnl": 7.9440434219890586,
         "races": 1,
         "wins": 1,
@@ -4821,56 +4901,24 @@
         "points_rank": null
       },
       {
-        "address": "0x5F56d2942D6bB367eEcf22df557f821bF91D867F",
-        "rank": 51,
-        "pnl": 7.654551587371105,
-        "races": 36,
-        "wins": 18,
-        "losses": 18,
-        "win_rate": 0.5,
-        "best_streak": 4,
-        "longest_loss_streak": 7,
-        "volume": 34.44158415841584,
-        "volume_at": "2026-12-05T09:15:23Z",
-        "leaderboard": 34.44158415841584,
-        "points": null,
-        "points_rank": null
-      },
-      {
-        "address": "0x237a226526B0B619DE66168fa7bB1826B7d14769",
-        "rank": 52,
-        "pnl": 7.315625534098617,
-        "races": 11,
-        "wins": 7,
-        "losses": 4,
-        "win_rate": 0.6363636363636364,
-        "best_streak": 3,
-        "longest_loss_streak": 3,
-        "volume": 14.752475247524753,
-        "volume_at": "2026-12-06T00:16:41Z",
-        "leaderboard": 14.752475247524753,
-        "points": null,
-        "points_rank": null
-      },
-      {
-        "address": "0x6dDe788c0017059308B4C8c5dbA38964AB3e0dd5",
-        "rank": 53,
-        "pnl": 6.792408585974232,
-        "races": 54,
-        "wins": 22,
-        "losses": 32,
-        "win_rate": 0.4074074074074074,
-        "best_streak": 7,
-        "longest_loss_streak": 9,
-        "volume": 56.13861386138614,
-        "volume_at": "2026-12-06T00:16:48Z",
-        "leaderboard": 56.13861386138614,
+        "address": "0xeD758c28fBF480c75b7c95C712F27b5B5454a9Da",
+        "rank": 56,
+        "pnl": 7.051141103186543,
+        "races": 1,
+        "wins": 1,
+        "losses": 0,
+        "win_rate": 1.0,
+        "best_streak": 1,
+        "longest_loss_streak": 0,
+        "volume": 4.906055303538322,
+        "volume_at": "2026-12-06T07:51:33Z",
+        "leaderboard": 4.906055303538322,
         "points": null,
         "points_rank": null
       },
       {
         "address": "0xdDd3157557a2F8597AEE291cEd1dc8EdeED1f925",
-        "rank": 54,
+        "rank": 57,
         "pnl": 6.455889769694939,
         "races": 15,
         "wins": 7,
@@ -4886,7 +4934,7 @@
       },
       {
         "address": "0x8fc920533C2BCc2B28Bb5491F0A84AD26D01Dd49",
-        "rank": 55,
+        "rank": 58,
         "pnl": 5.654371021581339,
         "races": 9,
         "wins": 5,
@@ -4902,7 +4950,7 @@
       },
       {
         "address": "0xa976A5A608E07d4bD0Ed7D7028af6Bb2b477DB7D",
-        "rank": 56,
+        "rank": 59,
         "pnl": 4.718942346329872,
         "races": 30,
         "wins": 15,
@@ -4918,54 +4966,6 @@
       },
       {
         "address": "0x1394362eeFe1d412e6F4426c7803E3948E35824d",
-        "rank": 57,
-        "pnl": 4.569764079647541,
-        "races": 15,
-        "wins": 5,
-        "losses": 10,
-        "win_rate": 0.3333333333333333,
-        "best_streak": 2,
-        "longest_loss_streak": 4,
-        "volume": 15.594059405940595,
-        "volume_at": "2026-12-05T01:15:49Z",
-        "leaderboard": 15.594059405940595,
-        "points": null,
-        "points_rank": null
-      },
-      {
-        "address": "0x1a07c8b5509737F34A03121c03DD2434F064366e",
-        "rank": 58,
-        "pnl": 4.569764079647541,
-        "races": 15,
-        "wins": 5,
-        "losses": 10,
-        "win_rate": 0.3333333333333333,
-        "best_streak": 2,
-        "longest_loss_streak": 4,
-        "volume": 15.594059405940595,
-        "volume_at": "2026-12-06T00:16:45Z",
-        "leaderboard": 1075.5775178713332,
-        "points": null,
-        "points_rank": null
-      },
-      {
-        "address": "0x204a5242322a319631cCE5e57629201f424F2c26",
-        "rank": 59,
-        "pnl": 4.569764079647541,
-        "races": 15,
-        "wins": 5,
-        "losses": 10,
-        "win_rate": 0.3333333333333333,
-        "best_streak": 2,
-        "longest_loss_streak": 4,
-        "volume": 15.594059405940595,
-        "volume_at": "2026-12-05T01:15:49Z",
-        "leaderboard": 15.594059405940595,
-        "points": null,
-        "points_rank": null
-      },
-      {
-        "address": "0x3bDb4743E017fD21D478eE26Db37C615739278EC",
         "rank": 60,
         "pnl": 4.569764079647541,
         "races": 15,
@@ -4981,7 +4981,7 @@
         "points_rank": null
       },
       {
-        "address": "0x43A350b1a16C9e53B97abd4944Dc1B093d85e875",
+        "address": "0x1a07c8b5509737F34A03121c03DD2434F064366e",
         "rank": 61,
         "pnl": 4.569764079647541,
         "races": 15,
@@ -4991,13 +4991,13 @@
         "best_streak": 2,
         "longest_loss_streak": 4,
         "volume": 15.594059405940595,
-        "volume_at": "2026-12-05T01:15:49Z",
-        "leaderboard": 15.594059405940595,
+        "volume_at": "2026-12-06T00:16:45Z",
+        "leaderboard": 1075.5775178713332,
         "points": null,
         "points_rank": null
       },
       {
-        "address": "0xF2390E3c92CA5d09511FE65cb3C9b03822a09C7c",
+        "address": "0x204a5242322a319631cCE5e57629201f424F2c26",
         "rank": 62,
         "pnl": 4.569764079647541,
         "races": 15,
@@ -5013,7 +5013,7 @@
         "points_rank": null
       },
       {
-        "address": "0xe5791c93331682f28a4a69a8dDa7f6cE39b59349",
+        "address": "0x3bDb4743E017fD21D478eE26Db37C615739278EC",
         "rank": 63,
         "pnl": 4.569764079647541,
         "races": 15,
@@ -5023,13 +5023,13 @@
         "best_streak": 2,
         "longest_loss_streak": 4,
         "volume": 15.594059405940595,
-        "volume_at": "2026-12-06T00:16:44Z",
-        "leaderboard": 1075.5779948241016,
+        "volume_at": "2026-12-05T01:15:49Z",
+        "leaderboard": 15.594059405940595,
         "points": null,
         "points_rank": null
       },
       {
-        "address": "0xf3Fc701B8664F5517f87B2388Ef24e5e201Cd107",
+        "address": "0x43A350b1a16C9e53B97abd4944Dc1B093d85e875",
         "rank": 64,
         "pnl": 4.569764079647541,
         "races": 15,
@@ -5045,40 +5045,72 @@
         "points_rank": null
       },
       {
-        "address": "0x0C29e516CE1804963c5Cfa00499e4BA930e81Ad1",
+        "address": "0xF2390E3c92CA5d09511FE65cb3C9b03822a09C7c",
         "rank": 65,
-        "pnl": 4.289743173650874,
-        "races": 11,
-        "wins": 6,
-        "losses": 5,
-        "win_rate": 0.5454545454545454,
-        "best_streak": 3,
+        "pnl": 4.569764079647541,
+        "races": 15,
+        "wins": 5,
+        "losses": 10,
+        "win_rate": 0.3333333333333333,
+        "best_streak": 2,
         "longest_loss_streak": 4,
-        "volume": 15.247524752475247,
-        "volume_at": "2026-12-06T00:16:41Z",
-        "leaderboard": 15.247524752475247,
+        "volume": 15.594059405940595,
+        "volume_at": "2026-12-05T01:15:49Z",
+        "leaderboard": 15.594059405940595,
         "points": null,
         "points_rank": null
       },
       {
-        "address": "0x51caEb376ff4D58b35D1f57bD34Ee89641d5b040",
+        "address": "0xe5791c93331682f28a4a69a8dDa7f6cE39b59349",
         "rank": 66,
-        "pnl": 4.230032866445014,
-        "races": 34,
-        "wins": 13,
-        "losses": 21,
-        "win_rate": 0.38235294117647056,
+        "pnl": 4.569764079647541,
+        "races": 15,
+        "wins": 5,
+        "losses": 10,
+        "win_rate": 0.3333333333333333,
+        "best_streak": 2,
+        "longest_loss_streak": 4,
+        "volume": 15.594059405940595,
+        "volume_at": "2026-12-06T00:16:44Z",
+        "leaderboard": 1075.5779948241016,
+        "points": null,
+        "points_rank": null
+      },
+      {
+        "address": "0xf3Fc701B8664F5517f87B2388Ef24e5e201Cd107",
+        "rank": 67,
+        "pnl": 4.569764079647541,
+        "races": 15,
+        "wins": 5,
+        "losses": 10,
+        "win_rate": 0.3333333333333333,
+        "best_streak": 2,
+        "longest_loss_streak": 4,
+        "volume": 15.594059405940595,
+        "volume_at": "2026-12-05T01:15:49Z",
+        "leaderboard": 15.594059405940595,
+        "points": null,
+        "points_rank": null
+      },
+      {
+        "address": "0xEb64F8e6618CB67Fc5000797BDc0634aEAD0F6Ad",
+        "rank": 68,
+        "pnl": 4.404640357239763,
+        "races": 9,
+        "wins": 6,
+        "losses": 3,
+        "win_rate": 0.6666666666666666,
         "best_streak": 3,
-        "longest_loss_streak": 5,
-        "volume": 92.75247524752476,
-        "volume_at": "2026-12-05T09:15:21Z",
-        "leaderboard": 92.75247524752476,
+        "longest_loss_streak": 2,
+        "volume": 8.910891089108912,
+        "volume_at": "2026-12-06T07:51:40Z",
+        "leaderboard": 8.910891089108912,
         "points": null,
         "points_rank": null
       },
       {
         "address": "0xe041dbe17347443105A7f3cEd17E4b8C0FA374DA",
-        "rank": 67,
+        "rank": 69,
         "pnl": 3.7655778893923313,
         "races": 3,
         "wins": 3,
@@ -5093,24 +5125,8 @@
         "points_rank": null
       },
       {
-        "address": "0xEb64F8e6618CB67Fc5000797BDc0634aEAD0F6Ad",
-        "rank": 68,
-        "pnl": 3.2091753114553,
-        "races": 8,
-        "wins": 5,
-        "losses": 3,
-        "win_rate": 0.625,
-        "best_streak": 3,
-        "longest_loss_streak": 2,
-        "volume": 7.920792079207921,
-        "volume_at": "2026-12-06T00:16:49Z",
-        "leaderboard": 7.920792079207921,
-        "points": null,
-        "points_rank": null
-      },
-      {
         "address": "0xc4B990B43DDb8D22D96037FaB84f879393c1d391",
-        "rank": 69,
+        "rank": 70,
         "pnl": 2.95133138454651,
         "races": 4,
         "wins": 2,
@@ -5125,24 +5141,24 @@
         "points_rank": null
       },
       {
-        "address": "0xd3A657cD3465E2985ee6a1794122f5bFfc6220C6",
-        "rank": 70,
-        "pnl": 2.4391576293567727,
-        "races": 10,
+        "address": "0xA94D534Ad7b21dA924f8BE0bDF9295AdBc24e45D",
+        "rank": 71,
+        "pnl": 2.8427527229055656,
+        "races": 13,
         "wins": 5,
-        "losses": 5,
-        "win_rate": 0.5,
+        "losses": 8,
+        "win_rate": 0.38461538461538464,
         "best_streak": 2,
-        "longest_loss_streak": 3,
-        "volume": 9.837623762376237,
-        "volume_at": "2026-12-05T09:15:17Z",
-        "leaderboard": 9.837623762376237,
+        "longest_loss_streak": 4,
+        "volume": 74.45544554455445,
+        "volume_at": "2026-12-06T07:51:35Z",
+        "leaderboard": 74.45544554455445,
         "points": null,
         "points_rank": null
       },
       {
         "address": "0x0644B96BCdA6f7316e97F94F4190004d3E06ABE2",
-        "rank": 71,
+        "rank": 72,
         "pnl": 2.1935090612052677,
         "races": 15,
         "wins": 4,
@@ -5158,7 +5174,7 @@
       },
       {
         "address": "0x0C2f181e850423E15A9d3aeCE311006cde76C67E",
-        "rank": 72,
+        "rank": 73,
         "pnl": 2.1935090612052677,
         "races": 15,
         "wins": 4,
@@ -5174,7 +5190,7 @@
       },
       {
         "address": "0x12EC39acA27b1cf6757D99dDC351E21D20684234",
-        "rank": 73,
+        "rank": 74,
         "pnl": 2.1935090612052677,
         "races": 15,
         "wins": 4,
@@ -5190,7 +5206,7 @@
       },
       {
         "address": "0x218d67Ea523afFcc9D643b2BA57b0f5cF883E879",
-        "rank": 74,
+        "rank": 75,
         "pnl": 2.1935090612052677,
         "races": 15,
         "wins": 4,
@@ -5206,7 +5222,7 @@
       },
       {
         "address": "0x290eF9b03cFfB7d5fA8Cf2EF694a79FcD8E1A1f5",
-        "rank": 75,
+        "rank": 76,
         "pnl": 2.1935090612052677,
         "races": 15,
         "wins": 4,
@@ -5222,7 +5238,7 @@
       },
       {
         "address": "0x4dD0aDBEF351Df1a59A8409825eaF10B486525BD",
-        "rank": 76,
+        "rank": 77,
         "pnl": 2.1935090612052677,
         "races": 15,
         "wins": 4,
@@ -5238,7 +5254,7 @@
       },
       {
         "address": "0x612853d22443BE42eF4ff7556edf8fE27e5FE499",
-        "rank": 77,
+        "rank": 78,
         "pnl": 2.1935090612052677,
         "races": 15,
         "wins": 4,
@@ -5254,7 +5270,7 @@
       },
       {
         "address": "0x6414D3d5542ce4E87848A87fF3Cd7eC9837Ac4Fb",
-        "rank": 78,
+        "rank": 79,
         "pnl": 2.1935090612052677,
         "races": 15,
         "wins": 4,
@@ -5270,7 +5286,7 @@
       },
       {
         "address": "0x6c8D7276d83Cc0feA8e8E8114a69b2a609b4fE37",
-        "rank": 79,
+        "rank": 80,
         "pnl": 2.1935090612052677,
         "races": 15,
         "wins": 4,
@@ -5286,7 +5302,7 @@
       },
       {
         "address": "0x9839C1740bbbD9B78f595e5051f6E5243d625627",
-        "rank": 80,
+        "rank": 81,
         "pnl": 2.1935090612052677,
         "races": 15,
         "wins": 4,
@@ -5302,7 +5318,7 @@
       },
       {
         "address": "0x9F9b3928e1E01267181cF5Bc894C082f997dD486",
-        "rank": 81,
+        "rank": 82,
         "pnl": 2.1935090612052677,
         "races": 15,
         "wins": 4,
@@ -5318,7 +5334,7 @@
       },
       {
         "address": "0xf743e0853B914c27Fec6FcADD147dF13Ac4F9918",
-        "rank": 82,
+        "rank": 83,
         "pnl": 2.1935090612052677,
         "races": 15,
         "wins": 4,
@@ -5329,22 +5345,6 @@
         "volume": 15.594059405940595,
         "volume_at": "2026-12-06T00:16:43Z",
         "leaderboard": 1075.579774592391,
-        "points": null,
-        "points_rank": null
-      },
-      {
-        "address": "0x850bB7598d7bEb5b9Ed344A692E816d5c012f999",
-        "rank": 83,
-        "pnl": 2.0818247399253265,
-        "races": 41,
-        "wins": 12,
-        "losses": 29,
-        "win_rate": 0.2926829268292683,
-        "best_streak": 2,
-        "longest_loss_streak": 6,
-        "volume": 563.2177888577081,
-        "volume_at": "2026-12-05T09:15:21Z",
-        "leaderboard": 563.2177888577081,
         "points": null,
         "points_rank": null
       },
@@ -5493,23 +5493,23 @@
         "points_rank": null
       },
       {
-        "address": "0x2eca735b859431DC18a1682c9d6e8881DD71f552",
+        "address": "0xC2C9C4D0042e174A816FE2Eca94A23284e84007B",
         "rank": 93,
-        "pnl": -0.499982,
-        "races": 1,
-        "wins": 0,
-        "losses": 1,
-        "win_rate": 0.0,
-        "best_streak": 0,
-        "longest_loss_streak": 1,
-        "volume": 0.49207920792079207,
-        "volume_at": "2026-12-03T18:06:52Z",
-        "leaderboard": 0.49207920792079207,
+        "pnl": -0.25672927342265517,
+        "races": 7,
+        "wins": 3,
+        "losses": 4,
+        "win_rate": 0.42857142857142855,
+        "best_streak": 2,
+        "longest_loss_streak": 2,
+        "volume": 7.850040159221191,
+        "volume_at": "2026-12-06T07:51:39Z",
+        "leaderboard": 7.850040159221191,
         "points": null,
         "points_rank": null
       },
       {
-        "address": "0x3589d33CE96650Dab5AB4CC5cf5251D6ccBA724A",
+        "address": "0x2eca735b859431DC18a1682c9d6e8881DD71f552",
         "rank": 94,
         "pnl": -0.499982,
         "races": 1,
@@ -5525,8 +5525,24 @@
         "points_rank": null
       },
       {
-        "address": "0x98e0aDe91D8aaBA571B5262BA78731a3E67A4152",
+        "address": "0x3589d33CE96650Dab5AB4CC5cf5251D6ccBA724A",
         "rank": 95,
+        "pnl": -0.499982,
+        "races": 1,
+        "wins": 0,
+        "losses": 1,
+        "win_rate": 0.0,
+        "best_streak": 0,
+        "longest_loss_streak": 1,
+        "volume": 0.49207920792079207,
+        "volume_at": "2026-12-03T18:06:52Z",
+        "leaderboard": 0.49207920792079207,
+        "points": null,
+        "points_rank": null
+      },
+      {
+        "address": "0x98e0aDe91D8aaBA571B5262BA78731a3E67A4152",
+        "rank": 96,
         "pnl": -0.499982,
         "races": 1,
         "wins": 0,
@@ -5542,7 +5558,7 @@
       },
       {
         "address": "0x9996Be8B42bccC76018E2853025824658B2e592E",
-        "rank": 96,
+        "rank": 97,
         "pnl": -0.499982,
         "races": 1,
         "wins": 0,
@@ -5557,24 +5573,24 @@
         "points_rank": null
       },
       {
-        "address": "0xC2C9C4D0042e174A816FE2Eca94A23284e84007B",
-        "rank": 97,
-        "pnl": -0.7415513953721473,
-        "races": 5,
-        "wins": 2,
-        "losses": 3,
-        "win_rate": 0.4,
+        "address": "0x742557b23FFd98Cab5495F9305F9Eb7C63279768",
+        "rank": 98,
+        "pnl": -0.7415239582427242,
+        "races": 3,
+        "wins": 1,
+        "losses": 2,
+        "win_rate": 0.3333333333333333,
         "best_streak": 1,
         "longest_loss_streak": 2,
-        "volume": 5.887530119164704,
-        "volume_at": "2026-12-05T09:15:26Z",
-        "leaderboard": 5.887530119164704,
+        "volume": 1.9683168316831683,
+        "volume_at": "2026-12-06T07:51:33Z",
+        "leaderboard": 1.9683168316831683,
         "points": null,
         "points_rank": null
       },
       {
         "address": "0xfffbF8959bC56096177d3FDc1bD220F2B33C7492",
-        "rank": 98,
+        "rank": 99,
         "pnl": -0.7648412955155164,
         "races": 8,
         "wins": 3,
@@ -5590,7 +5606,7 @@
       },
       {
         "address": "0xeBED1B277b24436419C02F863418C231CADB6F2d",
-        "rank": 99,
+        "rank": 100,
         "pnl": -0.8374886966588907,
         "races": 6,
         "wins": 2,
@@ -5606,7 +5622,7 @@
       },
       {
         "address": "0x2747ad71ff7532c9a6d66f51C7490f8505Da5a1d",
-        "rank": 100,
+        "rank": 101,
         "pnl": -0.9268155206456253,
         "races": 1,
         "wins": 0,
@@ -5622,7 +5638,7 @@
       },
       {
         "address": "0x4856f543C3cb1aC7cd08BaEcE8234366C5a0AA91",
-        "rank": 101,
+        "rank": 102,
         "pnl": -1.0000000022924433,
         "races": 1,
         "wins": 0,
@@ -5638,7 +5654,7 @@
       },
       {
         "address": "0x4C81d8f9011a36C7af88316ee5d03312905D0aF9",
-        "rank": 102,
+        "rank": 103,
         "pnl": -1.00001591974528,
         "races": 1,
         "wins": 0,
@@ -5654,7 +5670,7 @@
       },
       {
         "address": "0x06afd265E72bDcaD736A8C4df3766459CAAa07c6",
-        "rank": 103,
+        "rank": 104,
         "pnl": -1.05,
         "races": 1,
         "wins": 0,
@@ -5670,22 +5686,6 @@
       },
       {
         "address": "0x1545207E4bb56eB0Ec5384089429415A9C2E812E",
-        "rank": 104,
-        "pnl": -1.05,
-        "races": 1,
-        "wins": 0,
-        "losses": 1,
-        "win_rate": 0.0,
-        "best_streak": 0,
-        "longest_loss_streak": 1,
-        "volume": 1.0396039603960396,
-        "volume_at": "2026-12-05T01:15:44Z",
-        "leaderboard": 1.0396039603960396,
-        "points": null,
-        "points_rank": null
-      },
-      {
-        "address": "0x160847C93f9C1e5cEBb0144c78E83B11A2D554f4",
         "rank": 105,
         "pnl": -1.05,
         "races": 1,
@@ -5701,7 +5701,7 @@
         "points_rank": null
       },
       {
-        "address": "0x56d053496271EF5181664a9e68FaB2EDa9c5Be6A",
+        "address": "0x160847C93f9C1e5cEBb0144c78E83B11A2D554f4",
         "rank": 106,
         "pnl": -1.05,
         "races": 1,
@@ -5717,7 +5717,7 @@
         "points_rank": null
       },
       {
-        "address": "0x5BA134C0cEd590446B128c4BeF51BBD79A30Ef98",
+        "address": "0x56d053496271EF5181664a9e68FaB2EDa9c5Be6A",
         "rank": 107,
         "pnl": -1.05,
         "races": 1,
@@ -5733,7 +5733,7 @@
         "points_rank": null
       },
       {
-        "address": "0x5b13721Fd4567f99C666fBDfbFC8662e1eCBd0E1",
+        "address": "0x5BA134C0cEd590446B128c4BeF51BBD79A30Ef98",
         "rank": 108,
         "pnl": -1.05,
         "races": 1,
@@ -5749,7 +5749,7 @@
         "points_rank": null
       },
       {
-        "address": "0x6001F39c85FaE105b25bF7F3DE9A1449AD572A6f",
+        "address": "0x5b13721Fd4567f99C666fBDfbFC8662e1eCBd0E1",
         "rank": 109,
         "pnl": -1.05,
         "races": 1,
@@ -5765,7 +5765,7 @@
         "points_rank": null
       },
       {
-        "address": "0x6013b01893da72167054C99d45560B528a92DAC5",
+        "address": "0x6001F39c85FaE105b25bF7F3DE9A1449AD572A6f",
         "rank": 110,
         "pnl": -1.05,
         "races": 1,
@@ -5781,7 +5781,7 @@
         "points_rank": null
       },
       {
-        "address": "0x6fD3311a0dE85540c08B392c5BBde55937e7f054",
+        "address": "0x6013b01893da72167054C99d45560B528a92DAC5",
         "rank": 111,
         "pnl": -1.05,
         "races": 1,
@@ -5797,7 +5797,7 @@
         "points_rank": null
       },
       {
-        "address": "0x73854f9e72d5467EEE39afa293626835Be51396F",
+        "address": "0x6fD3311a0dE85540c08B392c5BBde55937e7f054",
         "rank": 112,
         "pnl": -1.05,
         "races": 1,
@@ -5807,13 +5807,13 @@
         "best_streak": 0,
         "longest_loss_streak": 1,
         "volume": 1.0396039603960396,
-        "volume_at": "2026-12-05T01:15:45Z",
+        "volume_at": "2026-12-05T01:15:44Z",
         "leaderboard": 1.0396039603960396,
         "points": null,
         "points_rank": null
       },
       {
-        "address": "0x9329FD2D46A02c1062Fd80bA6D9656a21d4DC400",
+        "address": "0x73854f9e72d5467EEE39afa293626835Be51396F",
         "rank": 113,
         "pnl": -1.05,
         "races": 1,
@@ -5829,7 +5829,7 @@
         "points_rank": null
       },
       {
-        "address": "0xA6Ae6Fd1f075229fa9A666520E2C7eBf414243C2",
+        "address": "0x9329FD2D46A02c1062Fd80bA6D9656a21d4DC400",
         "rank": 114,
         "pnl": -1.05,
         "races": 1,
@@ -5845,7 +5845,7 @@
         "points_rank": null
       },
       {
-        "address": "0xDA5432D88512a07f5dCD982F75325B61aF88d348",
+        "address": "0xA6Ae6Fd1f075229fa9A666520E2C7eBf414243C2",
         "rank": 115,
         "pnl": -1.05,
         "races": 1,
@@ -5861,7 +5861,7 @@
         "points_rank": null
       },
       {
-        "address": "0xFD8B7db2a2a10fdD6371E1067030656BF9e104f7",
+        "address": "0xDA5432D88512a07f5dCD982F75325B61aF88d348",
         "rank": 116,
         "pnl": -1.05,
         "races": 1,
@@ -5877,7 +5877,7 @@
         "points_rank": null
       },
       {
-        "address": "0xbF348C07B87fb3d42F0F0Af6A0bB360db381b343",
+        "address": "0xFD8B7db2a2a10fdD6371E1067030656BF9e104f7",
         "rank": 117,
         "pnl": -1.05,
         "races": 1,
@@ -5893,7 +5893,7 @@
         "points_rank": null
       },
       {
-        "address": "0xcA56d26Efbc51611BAf8dB64745921E3700e28F8",
+        "address": "0xbF348C07B87fb3d42F0F0Af6A0bB360db381b343",
         "rank": 118,
         "pnl": -1.05,
         "races": 1,
@@ -5909,7 +5909,7 @@
         "points_rank": null
       },
       {
-        "address": "0xca6aa231ddCE05e2aB8Eda20cA3C9Dc8a32C3A7f",
+        "address": "0xcA56d26Efbc51611BAf8dB64745921E3700e28F8",
         "rank": 119,
         "pnl": -1.05,
         "races": 1,
@@ -5925,7 +5925,7 @@
         "points_rank": null
       },
       {
-        "address": "0xd15E18a4Dca8DC9200a32F2159Aa126f079A1Bc4",
+        "address": "0xca6aa231ddCE05e2aB8Eda20cA3C9Dc8a32C3A7f",
         "rank": 120,
         "pnl": -1.05,
         "races": 1,
@@ -5941,7 +5941,7 @@
         "points_rank": null
       },
       {
-        "address": "0xd516CB95d5ac8B12b44aDe11287FF04Dc9CDAb1D",
+        "address": "0xd15E18a4Dca8DC9200a32F2159Aa126f079A1Bc4",
         "rank": 121,
         "pnl": -1.05,
         "races": 1,
@@ -5957,7 +5957,7 @@
         "points_rank": null
       },
       {
-        "address": "0xd77508751c54060B4A802deC7d50aF6B32CF2a83",
+        "address": "0xd516CB95d5ac8B12b44aDe11287FF04Dc9CDAb1D",
         "rank": 122,
         "pnl": -1.05,
         "races": 1,
@@ -5973,50 +5973,50 @@
         "points_rank": null
       },
       {
-        "address": "0xab01EaFE4860d4D3f1EAB8de65895Cd35FaB6fcE",
+        "address": "0xd77508751c54060B4A802deC7d50aF6B32CF2a83",
         "rank": 123,
-        "pnl": -1.357598409299637,
-        "races": 36,
-        "wins": 15,
-        "losses": 21,
-        "win_rate": 0.4166666666666667,
-        "best_streak": 3,
-        "longest_loss_streak": 5,
-        "volume": 34.93762376237624,
-        "volume_at": "2026-12-05T09:15:24Z",
-        "leaderboard": 34.93762376237624,
+        "pnl": -1.05,
+        "races": 1,
+        "wins": 0,
+        "losses": 1,
+        "win_rate": 0.0,
+        "best_streak": 0,
+        "longest_loss_streak": 1,
+        "volume": 1.0396039603960396,
+        "volume_at": "2026-12-05T01:15:45Z",
+        "leaderboard": 1.0396039603960396,
         "points": null,
         "points_rank": null
       },
       {
-        "address": "0x4eC0DcBD902e5d764dA5c8aA96c732726Bd50c75",
+        "address": "0xA517A7b11B53C200a19C805EA60Fb043e5E07F91",
         "rank": 124,
-        "pnl": -1.9299625469633404,
-        "races": 10,
-        "wins": 3,
-        "losses": 7,
-        "win_rate": 0.3,
-        "best_streak": 1,
-        "longest_loss_streak": 3,
-        "volume": 9.34950495049505,
-        "volume_at": "2026-12-05T09:15:18Z",
-        "leaderboard": 9.34950495049505,
+        "pnl": -1.727037972320391,
+        "races": 29,
+        "wins": 13,
+        "losses": 16,
+        "win_rate": 0.4482758620689655,
+        "best_streak": 5,
+        "longest_loss_streak": 5,
+        "volume": 29.436708620896727,
+        "volume_at": "2026-12-06T07:51:33Z",
+        "leaderboard": 29.436708620896727,
         "points": null,
         "points_rank": null
       },
       {
-        "address": "0x4eAB2a9D4e80e068b28387D81D41a9780FE3f4fb",
+        "address": "0x54734b16110b813aee211c8BE1DB89D28286a7Bb",
         "rank": 125,
-        "pnl": -1.9821162901769538,
-        "races": 20,
-        "wins": 7,
-        "losses": 13,
-        "win_rate": 0.35,
-        "best_streak": 3,
-        "longest_loss_streak": 3,
-        "volume": 19.603960396039604,
-        "volume_at": "2026-12-04T18:25:12Z",
-        "leaderboard": 19.603960396039604,
+        "pnl": -1.9060428323815446,
+        "races": 58,
+        "wins": 22,
+        "losses": 36,
+        "win_rate": 0.3793103448275862,
+        "best_streak": 4,
+        "longest_loss_streak": 10,
+        "volume": 166.83168316831683,
+        "volume_at": "2026-12-06T07:51:39Z",
+        "leaderboard": 166.83168316831683,
         "points": null,
         "points_rank": null
       },
@@ -6053,8 +6053,24 @@
         "points_rank": null
       },
       {
-        "address": "0x065Cf8798fBa7a8A56c5a3daEA3fF9938a9Fe556",
+        "address": "0x4eC0DcBD902e5d764dA5c8aA96c732726Bd50c75",
         "rank": 128,
+        "pnl": -2.0025501960083085,
+        "races": 21,
+        "wins": 8,
+        "losses": 13,
+        "win_rate": 0.38095238095238093,
+        "best_streak": 4,
+        "longest_loss_streak": 4,
+        "volume": 20.175247524752475,
+        "volume_at": "2026-12-06T07:51:37Z",
+        "leaderboard": 20.175247524752475,
+        "points": null,
+        "points_rank": null
+      },
+      {
+        "address": "0x065Cf8798fBa7a8A56c5a3daEA3fF9938a9Fe556",
+        "rank": 129,
         "pnl": -2.015733584158416,
         "races": 5,
         "wins": 0,
@@ -6070,7 +6086,7 @@
       },
       {
         "address": "0xb82D53166AE4e705DB33D7264F40EE79f5a97c79",
-        "rank": 129,
+        "rank": 130,
         "pnl": -2.2468199054142017,
         "races": 4,
         "wins": 1,
@@ -6086,7 +6102,7 @@
       },
       {
         "address": "0xD75beC354A848e9AaB3c83b15B73ee7e6dd039BB",
-        "rank": 130,
+        "rank": 131,
         "pnl": -2.3751532701136235,
         "races": 21,
         "wins": 5,
@@ -6097,22 +6113,6 @@
         "volume": 5.0495049504950495,
         "volume_at": "2026-12-03T18:06:57Z",
         "leaderboard": 5.0495049504950495,
-        "points": null,
-        "points_rank": null
-      },
-      {
-        "address": "0xA94D534Ad7b21dA924f8BE0bDF9295AdBc24e45D",
-        "rank": 131,
-        "pnl": -2.420736383660761,
-        "races": 11,
-        "wins": 4,
-        "losses": 7,
-        "win_rate": 0.36363636363636365,
-        "best_streak": 2,
-        "longest_loss_streak": 4,
-        "volume": 15.049504950495049,
-        "volume_at": "2026-12-06T00:16:41Z",
-        "leaderboard": 15.049504950495049,
         "points": null,
         "points_rank": null
       },
@@ -6133,24 +6133,8 @@
         "points_rank": null
       },
       {
-        "address": "0x3e15aeCD5DC386F4d2d71d5Bfa9e9Cf2623BFD96",
-        "rank": 133,
-        "pnl": -2.675869903410128,
-        "races": 63,
-        "wins": 21,
-        "losses": 42,
-        "win_rate": 0.3333333333333333,
-        "best_streak": 3,
-        "longest_loss_streak": 10,
-        "volume": 178.21782178217822,
-        "volume_at": "2026-12-06T00:16:51Z",
-        "leaderboard": 178.21782178217822,
-        "points": null,
-        "points_rank": null
-      },
-      {
         "address": "0x48564C555c995bC95ED1411fd5b79fe34770a5EA",
-        "rank": 134,
+        "rank": 133,
         "pnl": -2.9105255632420914,
         "races": 40,
         "wins": 17,
@@ -6166,7 +6150,7 @@
       },
       {
         "address": "0x3E6CE0f6AFf51E0e8a2e840A2faAe58Db36a6982",
-        "rank": 135,
+        "rank": 134,
         "pnl": -3.0,
         "races": 2,
         "wins": 0,
@@ -6182,7 +6166,7 @@
       },
       {
         "address": "0x9dC7df1C8035E89dA92a032821DA0B5Ba1c7A8e4",
-        "rank": 136,
+        "rank": 135,
         "pnl": -3.0,
         "races": 2,
         "wins": 0,
@@ -6198,7 +6182,7 @@
       },
       {
         "address": "0xb237f95D257945D4A264A4A97652e0D9eB0267DF",
-        "rank": 137,
+        "rank": 136,
         "pnl": -3.000143281018896,
         "races": 1,
         "wins": 0,
@@ -6213,24 +6197,8 @@
         "points_rank": null
       },
       {
-        "address": "0x9e6b9Cc64ec96E68fB50A27d48A5B94E42947B30",
-        "rank": 138,
-        "pnl": -3.5638480182400927,
-        "races": 8,
-        "wins": 5,
-        "losses": 3,
-        "win_rate": 0.625,
-        "best_streak": 5,
-        "longest_loss_streak": 2,
-        "volume": 16.68153574185438,
-        "volume_at": "2026-12-05T18:11:54Z",
-        "leaderboard": 16.68153574185438,
-        "points": null,
-        "points_rank": null
-      },
-      {
         "address": "0xB6376749265c3b3C9f83cC542303B26ad2374037",
-        "rank": 139,
+        "rank": 137,
         "pnl": -4.00006368,
         "races": 3,
         "wins": 0,
@@ -6246,7 +6214,7 @@
       },
       {
         "address": "0x53d4D8B8B765e74b9EbDB84c51667c5F9Cae6893",
-        "rank": 140,
+        "rank": 138,
         "pnl": -4.2173621784902595,
         "races": 12,
         "wins": 4,
@@ -6262,7 +6230,7 @@
       },
       {
         "address": "0xC83fe9441B583C11e6dB2B8A337fD313b3CBD84B",
-        "rank": 141,
+        "rank": 139,
         "pnl": -4.252389059564955,
         "races": 12,
         "wins": 8,
@@ -6278,7 +6246,7 @@
       },
       {
         "address": "0x294690c1C74D3111FDDEdb4601f8e98974f3842b",
-        "rank": 142,
+        "rank": 140,
         "pnl": -4.272142626701841,
         "races": 30,
         "wins": 22,
@@ -6293,24 +6261,8 @@
         "points_rank": null
       },
       {
-        "address": "0xb2245C10DDD513044bF6ebFF4A09fF83361cA719",
-        "rank": 143,
-        "pnl": -4.470752301414906,
-        "races": 33,
-        "wins": 12,
-        "losses": 21,
-        "win_rate": 0.36363636363636365,
-        "best_streak": 3,
-        "longest_loss_streak": 5,
-        "volume": 32.473267326732675,
-        "volume_at": "2026-12-05T09:15:23Z",
-        "leaderboard": 32.473267326732675,
-        "points": null,
-        "points_rank": null
-      },
-      {
         "address": "0x44A7D6Df037D995d968b1E5aC96961507FB18b4B",
-        "rank": 144,
+        "rank": 141,
         "pnl": -4.808924374563261,
         "races": 10,
         "wins": 2,
@@ -6326,7 +6278,7 @@
       },
       {
         "address": "0xA993cE8CA52f2279EC81b0dEA9058be134f66795",
-        "rank": 145,
+        "rank": 142,
         "pnl": -4.808924374563261,
         "races": 10,
         "wins": 2,
@@ -6342,7 +6294,7 @@
       },
       {
         "address": "0xf721F37FE79521566bA41810744EA65b8aC0b838",
-        "rank": 146,
+        "rank": 143,
         "pnl": -4.915321855835456,
         "races": 8,
         "wins": 2,
@@ -6357,8 +6309,24 @@
         "points_rank": null
       },
       {
+        "address": "0x986C6e25aba50f23132Ea5D97d06facD01B65328",
+        "rank": 144,
+        "pnl": -4.99993632,
+        "races": 1,
+        "wins": 0,
+        "losses": 1,
+        "win_rate": 0.0,
+        "best_streak": 0,
+        "longest_loss_streak": 1,
+        "volume": 4.906055303538322,
+        "volume_at": "2026-12-06T07:51:33Z",
+        "leaderboard": 4.906055303538322,
+        "points": null,
+        "points_rank": null
+      },
+      {
         "address": "0x2cAFcBFB09749A5D59d09c32f1b715bbD815aF27",
-        "rank": 147,
+        "rank": 145,
         "pnl": -5.0,
         "races": 5,
         "wins": 0,
@@ -6374,7 +6342,7 @@
       },
       {
         "address": "0x9d0D5db97560D779eFE30E7a788b58819b63816a",
-        "rank": 148,
+        "rank": 146,
         "pnl": -5.000143282292517,
         "races": 3,
         "wins": 0,
@@ -6390,7 +6358,7 @@
       },
       {
         "address": "0xae4B95aE69786455d45edcfe857235E824e27643",
-        "rank": 149,
+        "rank": 147,
         "pnl": -5.000275411593442,
         "races": 1,
         "wins": 0,
@@ -6406,7 +6374,7 @@
       },
       {
         "address": "0x3963DF08e847728026232c15B67776E883C7789e",
-        "rank": 150,
+        "rank": 148,
         "pnl": -5.00042984,
         "races": 2,
         "wins": 0,
@@ -6421,8 +6389,24 @@
         "points_rank": null
       },
       {
+        "address": "0x3290C209bBbdbED06C3b974D3869F7477e1bAAed",
+        "rank": 149,
+        "pnl": -5.00772017006798,
+        "races": 30,
+        "wins": 7,
+        "losses": 23,
+        "win_rate": 0.23333333333333334,
+        "best_streak": 1,
+        "longest_loss_streak": 6,
+        "volume": 311.0495832102001,
+        "volume_at": "2026-12-06T07:51:35Z",
+        "leaderboard": 311.0495832102001,
+        "points": null,
+        "points_rank": null
+      },
+      {
         "address": "0x9547dD342c18Ca0735C1088C9E78744B91512ED4",
-        "rank": 151,
+        "rank": 150,
         "pnl": -5.284151695125145,
         "races": 18,
         "wins": 6,
@@ -6437,18 +6421,34 @@
         "points_rank": null
       },
       {
-        "address": "0xEf32738186a1CE4bD179AF3B1306bb5e6051c2e1",
+        "address": "0x9e6b9Cc64ec96E68fB50A27d48A5B94E42947B30",
+        "rank": 151,
+        "pnl": -5.563848018240109,
+        "races": 9,
+        "wins": 5,
+        "losses": 4,
+        "win_rate": 0.5555555555555556,
+        "best_streak": 5,
+        "longest_loss_streak": 3,
+        "volume": 18.643982982594405,
+        "volume_at": "2026-12-06T07:51:39Z",
+        "leaderboard": 18.643982982594405,
+        "points": null,
+        "points_rank": null
+      },
+      {
+        "address": "0x0eCAC276f5e583ec639F262A05c784Ed1dEF5115",
         "rank": 152,
-        "pnl": -5.675014636691135,
-        "races": 24,
-        "wins": 8,
-        "losses": 16,
-        "win_rate": 0.3333333333333333,
-        "best_streak": 4,
-        "longest_loss_streak": 9,
-        "volume": 23.762376237623762,
-        "volume_at": "2026-12-05T09:15:23Z",
-        "leaderboard": 23.762376237623762,
+        "pnl": -5.999784,
+        "races": 1,
+        "wins": 0,
+        "losses": 1,
+        "win_rate": 0.0,
+        "best_streak": 0,
+        "longest_loss_streak": 1,
+        "volume": 5.904950495049505,
+        "volume_at": "2026-12-06T07:51:34Z",
+        "leaderboard": 5.904950495049505,
         "points": null,
         "points_rank": null
       },
@@ -6485,24 +6485,8 @@
         "points_rank": null
       },
       {
-        "address": "0x54734b16110b813aee211c8BE1DB89D28286a7Bb",
-        "rank": 155,
-        "pnl": -6.249188123072051,
-        "races": 57,
-        "wins": 21,
-        "losses": 36,
-        "win_rate": 0.3684210526315789,
-        "best_streak": 4,
-        "longest_loss_streak": 10,
-        "volume": 163.86138613861385,
-        "volume_at": "2026-12-06T00:16:49Z",
-        "leaderboard": 163.86138613861385,
-        "points": null,
-        "points_rank": null
-      },
-      {
         "address": "0x9Dfd540510A21d4b5678c66a916068e63b4EA120",
-        "rank": 156,
+        "rank": 155,
         "pnl": -6.2843175644199185,
         "races": 20,
         "wins": 6,
@@ -6518,7 +6502,7 @@
       },
       {
         "address": "0x81d48d2c5D0744e8eF7A5c35cDceB0A27A1c707B",
-        "rank": 157,
+        "rank": 156,
         "pnl": -6.357022201546589,
         "races": 30,
         "wins": 11,
@@ -6527,14 +6511,14 @@
         "best_streak": 3,
         "longest_loss_streak": 10,
         "volume": 30.297029702970296,
-        "volume_at": "2026-12-05T18:11:53Z",
-        "leaderboard": 1226.4378373579075,
+        "volume_at": "2026-12-06T07:51:35Z",
+        "leaderboard": 1246.412506541632,
         "points": null,
         "points_rank": null
       },
       {
         "address": "0xDa3cfbC80E3Fe3aFDCCa41f7a6e4d7f359733654",
-        "rank": 158,
+        "rank": 157,
         "pnl": -6.428726230727849,
         "races": 4,
         "wins": 1,
@@ -6550,7 +6534,7 @@
       },
       {
         "address": "0xE44aC9cf670dD6EbC3a1c9B96ff4746D3E49b2B7",
-        "rank": 159,
+        "rank": 158,
         "pnl": -6.441408621143869,
         "races": 20,
         "wins": 6,
@@ -6566,7 +6550,7 @@
       },
       {
         "address": "0x1fFFea7593736b82554E67E8b68BEA4e388e3Cdb",
-        "rank": 160,
+        "rank": 159,
         "pnl": -6.824362881943156,
         "races": 33,
         "wins": 13,
@@ -6582,7 +6566,7 @@
       },
       {
         "address": "0xc1541BAF1D7807A9155D82E36b49A53EF601a117",
-        "rank": 161,
+        "rank": 160,
         "pnl": -6.886906707697305,
         "races": 11,
         "wins": 2,
@@ -6598,7 +6582,7 @@
       },
       {
         "address": "0x7177897ECBA532EAf73734d13405f2eF1ec45dA5",
-        "rank": 162,
+        "rank": 161,
         "pnl": -6.902438916558313,
         "races": 8,
         "wins": 2,
@@ -6614,7 +6598,7 @@
       },
       {
         "address": "0xE4EF584EB114335aD6DeedF89d845527A06e1d28",
-        "rank": 163,
+        "rank": 162,
         "pnl": -7.000063688765542,
         "races": 2,
         "wins": 0,
@@ -6630,7 +6614,7 @@
       },
       {
         "address": "0xBFb64D5735C3e3753EF8BaF484d866679C61cD9E",
-        "rank": 164,
+        "rank": 163,
         "pnl": -7.000859675415113,
         "races": 7,
         "wins": 0,
@@ -6646,7 +6630,7 @@
       },
       {
         "address": "0x9f5e423858165129AeFD0dA4Dbf1eA38BF3a96a6",
-        "rank": 165,
+        "rank": 164,
         "pnl": -7.043338374365797,
         "races": 11,
         "wins": 6,
@@ -6662,7 +6646,7 @@
       },
       {
         "address": "0xD41f2a0724992F7CE5A6f634856ed904C62848a9",
-        "rank": 166,
+        "rank": 165,
         "pnl": -7.061809231288744,
         "races": 8,
         "wins": 3,
@@ -6678,7 +6662,7 @@
       },
       {
         "address": "0x6eEb84Df6b87F6F53B1602Ae04F182058B97bd59",
-        "rank": 167,
+        "rank": 166,
         "pnl": -7.361559827564003,
         "races": 12,
         "wins": 2,
@@ -6694,7 +6678,7 @@
       },
       {
         "address": "0x0460B4dd8922057DbEB58616C45e13Ea2Cd2B14C",
-        "rank": 168,
+        "rank": 167,
         "pnl": -7.643041065534586,
         "races": 21,
         "wins": 7,
@@ -6710,7 +6694,7 @@
       },
       {
         "address": "0xA47abBAB0AC4b9A407a84F99BDAb6dC805d68d5D",
-        "rank": 169,
+        "rank": 168,
         "pnl": -7.848211771199716,
         "races": 87,
         "wins": 64,
@@ -6719,62 +6703,14 @@
         "best_streak": 15,
         "longest_loss_streak": 4,
         "volume": 84.14554455445544,
-        "volume_at": "2026-12-06T00:16:51Z",
+        "volume_at": "2026-12-06T07:51:41Z",
         "leaderboard": 84.14554455445544,
         "points": null,
         "points_rank": null
       },
       {
-        "address": "0x937807a7F2522a81aa607992a876B107b54e8e2F",
-        "rank": 170,
-        "pnl": -8.304658226918985,
-        "races": 11,
-        "wins": 2,
-        "losses": 9,
-        "win_rate": 0.18181818181818182,
-        "best_streak": 2,
-        "longest_loss_streak": 9,
-        "volume": 15.346534653465346,
-        "volume_at": "2026-12-06T00:16:42Z",
-        "leaderboard": 15.346534653465346,
-        "points": null,
-        "points_rank": null
-      },
-      {
-        "address": "0x5Fad91aC56Fab7CA01aD22b2930eA388aB6c019f",
-        "rank": 171,
-        "pnl": -8.650058951590365,
-        "races": 11,
-        "wins": 2,
-        "losses": 9,
-        "win_rate": 0.18181818181818182,
-        "best_streak": 1,
-        "longest_loss_streak": 6,
-        "volume": 14.752475247524753,
-        "volume_at": "2026-12-06T00:16:42Z",
-        "leaderboard": 14.752475247524753,
-        "points": null,
-        "points_rank": null
-      },
-      {
-        "address": "0x0fea224582d75e4d3A2888F67cD8668814cC4027",
-        "rank": 172,
-        "pnl": -8.739176680427693,
-        "races": 19,
-        "wins": 4,
-        "losses": 15,
-        "win_rate": 0.21052631578947367,
-        "best_streak": 2,
-        "longest_loss_streak": 7,
-        "volume": 18.623762376237625,
-        "volume_at": "2026-12-05T18:11:53Z",
-        "leaderboard": 18.623762376237625,
-        "points": null,
-        "points_rank": null
-      },
-      {
         "address": "0x92BE15BC35B650Cc2bc4B9Bd61d35275F7cE376D",
-        "rank": 173,
+        "rank": 169,
         "pnl": -8.926691573639147,
         "races": 3,
         "wins": 1,
@@ -6789,24 +6725,40 @@
         "points_rank": null
       },
       {
+        "address": "0xab01EaFE4860d4D3f1EAB8de65895Cd35FaB6fcE",
+        "rank": 170,
+        "pnl": -9.181181160107766,
+        "races": 46,
+        "wins": 16,
+        "losses": 30,
+        "win_rate": 0.34782608695652173,
+        "best_streak": 3,
+        "longest_loss_streak": 6,
+        "volume": 44.77920792079208,
+        "volume_at": "2026-12-06T07:51:37Z",
+        "leaderboard": 44.77920792079208,
+        "points": null,
+        "points_rank": null
+      },
+      {
         "address": "0xd9C33EaB949435D53842D6da20a00840Fb6f9Be5",
-        "rank": 174,
-        "pnl": -9.858248778791912,
-        "races": 61,
-        "wins": 24,
-        "losses": 37,
-        "win_rate": 0.39344262295081966,
-        "best_streak": 4,
+        "rank": 171,
+        "pnl": -9.339580612086312,
+        "races": 74,
+        "wins": 30,
+        "losses": 44,
+        "win_rate": 0.40540540540540543,
+        "best_streak": 5,
         "longest_loss_streak": 8,
-        "volume": 61.578217821782175,
-        "volume_at": "2026-12-06T00:16:46Z",
-        "leaderboard": 61.578217821782175,
+        "volume": 73.6970297029703,
+        "volume_at": "2026-12-06T07:51:36Z",
+        "leaderboard": 73.6970297029703,
         "points": null,
         "points_rank": null
       },
       {
         "address": "0x0D299a7FA09e096f25A0bf25C042BD3c3BdE0AA4",
-        "rank": 175,
+        "rank": 172,
         "pnl": -9.99964,
         "races": 10,
         "wins": 0,
@@ -6822,7 +6774,7 @@
       },
       {
         "address": "0xE9831BeF39F0aF67384732E362A201284C9cb42F",
-        "rank": 176,
+        "rank": 173,
         "pnl": -9.99993631898112,
         "races": 1,
         "wins": 0,
@@ -6838,7 +6790,7 @@
       },
       {
         "address": "0xA57946DfdcbbA0a7f0ffAeA09C2dd3B375799e28",
-        "rank": 177,
+        "rank": 174,
         "pnl": -10.000318405221813,
         "races": 2,
         "wins": 0,
@@ -6854,7 +6806,7 @@
       },
       {
         "address": "0x6B8d47E253a73A6C0397F8c16D6BCc97ac0129db",
-        "rank": 178,
+        "rank": 175,
         "pnl": -10.250686095210627,
         "races": 12,
         "wins": 2,
@@ -6870,7 +6822,7 @@
       },
       {
         "address": "0x3bE6c5b24107dB798251138B3e3834B3e5C53DCD",
-        "rank": 179,
+        "rank": 176,
         "pnl": -10.351518529186848,
         "races": 50,
         "wins": 19,
@@ -6886,7 +6838,7 @@
       },
       {
         "address": "0x716dC53f9754bC5B262B99fe9F73e0c4dd699afF",
-        "rank": 180,
+        "rank": 177,
         "pnl": -11.108511850703408,
         "races": 13,
         "wins": 5,
@@ -6901,8 +6853,24 @@
         "points_rank": null
       },
       {
+        "address": "0xb2245C10DDD513044bF6ebFF4A09fF83361cA719",
+        "rank": 178,
+        "pnl": -11.518241159194694,
+        "races": 45,
+        "wins": 14,
+        "losses": 31,
+        "win_rate": 0.3111111111111111,
+        "best_streak": 3,
+        "longest_loss_streak": 6,
+        "volume": 44.283168316831684,
+        "volume_at": "2026-12-06T07:51:36Z",
+        "leaderboard": 44.283168316831684,
+        "points": null,
+        "points_rank": null
+      },
+      {
         "address": "0xc381Db27e12a39BB3B19A0c7cA55617F4A084577",
-        "rank": 181,
+        "rank": 179,
         "pnl": -11.73631473538696,
         "races": 13,
         "wins": 6,
@@ -6917,24 +6885,24 @@
         "points_rank": null
       },
       {
-        "address": "0x2EB5b4BD8afdCfD85DCA0317B092525B3034F9c8",
-        "rank": 182,
-        "pnl": -11.966814402217848,
-        "races": 11,
-        "wins": 1,
-        "losses": 10,
-        "win_rate": 0.09090909090909091,
-        "best_streak": 1,
-        "longest_loss_streak": 9,
-        "volume": 14.851485148514852,
-        "volume_at": "2026-12-06T00:16:42Z",
-        "leaderboard": 14.851485148514852,
+        "address": "0x4492e9C668052f1568B9069e9530a546AD62a82c",
+        "rank": 180,
+        "pnl": -12.001719361783069,
+        "races": 4,
+        "wins": 0,
+        "losses": 4,
+        "win_rate": 0.0,
+        "best_streak": 0,
+        "longest_loss_streak": 4,
+        "volume": 11.776379000614442,
+        "volume_at": "2026-12-06T07:51:33Z",
+        "leaderboard": 11.776379000614442,
         "points": null,
         "points_rank": null
       },
       {
         "address": "0x948836Fd9C4E9d71D2523a8CB806a75cb446EaFb",
-        "rank": 183,
+        "rank": 181,
         "pnl": -12.871508042762361,
         "races": 22,
         "wins": 5,
@@ -6949,8 +6917,24 @@
         "points_rank": null
       },
       {
+        "address": "0x0fea224582d75e4d3A2888F67cD8668814cC4027",
+        "rank": 182,
+        "pnl": -13.77043970417258,
+        "races": 29,
+        "wins": 6,
+        "losses": 23,
+        "win_rate": 0.20689655172413793,
+        "best_streak": 2,
+        "longest_loss_streak": 11,
+        "volume": 28.425742574257427,
+        "volume_at": "2026-12-06T07:51:37Z",
+        "leaderboard": 28.425742574257427,
+        "points": null,
+        "points_rank": null
+      },
+      {
         "address": "0x12E597bbEb2173A0eced969Aec6D998C8A781386",
-        "rank": 184,
+        "rank": 183,
         "pnl": -13.7757287974422,
         "races": 42,
         "wins": 15,
@@ -6966,7 +6950,7 @@
       },
       {
         "address": "0x369A90011194b5Ec501F1381dB57f2009e5c60C7",
-        "rank": 185,
+        "rank": 184,
         "pnl": -14.352174046361412,
         "races": 13,
         "wins": 3,
@@ -6982,7 +6966,7 @@
       },
       {
         "address": "0x177f505B852A5B37ac857960FD3636f72A2ba393",
-        "rank": 186,
+        "rank": 185,
         "pnl": -14.717731590063577,
         "races": 21,
         "wins": 7,
@@ -6998,7 +6982,7 @@
       },
       {
         "address": "0xaFD7dEA07eDa3852aC4ceB66F9B1DC0AA0fDC80E",
-        "rank": 187,
+        "rank": 186,
         "pnl": -14.999936319999984,
         "races": 2,
         "wins": 0,
@@ -7009,6 +6993,22 @@
         "volume": 14.718291507238357,
         "volume_at": "2026-12-04T18:25:15Z",
         "leaderboard": 14.718291507238357,
+        "points": null,
+        "points_rank": null
+      },
+      {
+        "address": "0xEf32738186a1CE4bD179AF3B1306bb5e6051c2e1",
+        "rank": 187,
+        "pnl": -15.220037962124223,
+        "races": 36,
+        "wins": 9,
+        "losses": 27,
+        "win_rate": 0.25,
+        "best_streak": 4,
+        "longest_loss_streak": 11,
+        "volume": 35.64356435643565,
+        "volume_at": "2026-12-06T07:51:36Z",
+        "leaderboard": 35.64356435643565,
         "points": null,
         "points_rank": null
       },
@@ -7029,24 +7029,8 @@
         "points_rank": null
       },
       {
-        "address": "0x0feC7C50938ACE9B6d093718B7696F851ACCC4E9",
-        "rank": 189,
-        "pnl": -15.724295967218973,
-        "races": 302,
-        "wins": 121,
-        "losses": 181,
-        "win_rate": 0.40066225165562913,
-        "best_streak": 6,
-        "longest_loss_streak": 8,
-        "volume": 299.009900990099,
-        "volume_at": "2026-12-06T00:16:50Z",
-        "leaderboard": 299.009900990099,
-        "points": null,
-        "points_rank": null
-      },
-      {
         "address": "0x2Ff7016Ac60be2A60f4A5D1F913de7d6D3c99EA3",
-        "rank": 190,
+        "rank": 189,
         "pnl": -15.899936319770752,
         "races": 3,
         "wins": 0,
@@ -7057,6 +7041,22 @@
         "volume": 15.601392765345304,
         "volume_at": "2026-12-05T18:11:54Z",
         "leaderboard": 15.601392765345304,
+        "points": null,
+        "points_rank": null
+      },
+      {
+        "address": "0x4eAB2a9D4e80e068b28387D81D41a9780FE3f4fb",
+        "rank": 190,
+        "pnl": -16.991607506281632,
+        "races": 40,
+        "wins": 9,
+        "losses": 31,
+        "win_rate": 0.225,
+        "best_streak": 3,
+        "longest_loss_streak": 14,
+        "volume": 39.20792079207921,
+        "volume_at": "2026-12-06T07:51:35Z",
+        "leaderboard": 39.20792079207921,
         "points": null,
         "points_rank": null
       },
@@ -7141,8 +7141,24 @@
         "points_rank": null
       },
       {
-        "address": "0xa5E6b1158300183DFdFE9871e214EcFF68280d04",
+        "address": "0x3833F73CB8705C7c86ff30B0a3547FA92daB7566",
         "rank": 196,
+        "pnl": -21.50198732264616,
+        "races": 54,
+        "wins": 17,
+        "losses": 37,
+        "win_rate": 0.3148148148148148,
+        "best_streak": 3,
+        "longest_loss_streak": 8,
+        "volume": 150.990099009901,
+        "volume_at": "2026-12-06T07:51:39Z",
+        "leaderboard": 150.990099009901,
+        "points": null,
+        "points_rank": null
+      },
+      {
+        "address": "0xa5E6b1158300183DFdFE9871e214EcFF68280d04",
+        "rank": 197,
         "pnl": -22.811290117168003,
         "races": 12,
         "wins": 5,
@@ -7158,7 +7174,7 @@
       },
       {
         "address": "0x9cF832b55bd97e59e782421715fc12dBD48C92a2",
-        "rank": 197,
+        "rank": 198,
         "pnl": -22.913991721653456,
         "races": 7,
         "wins": 2,
@@ -7169,22 +7185,6 @@
         "volume": 44.155062919162205,
         "volume_at": "2026-12-04T18:25:15Z",
         "leaderboard": 44.155062919162205,
-        "points": null,
-        "points_rank": null
-      },
-      {
-        "address": "0xb449F0A5541c8eFF7126Aa5FD6BD5d280E305243",
-        "rank": 198,
-        "pnl": -24.200975146716296,
-        "races": 7,
-        "wins": 2,
-        "losses": 5,
-        "win_rate": 0.2857142857142857,
-        "best_streak": 1,
-        "longest_loss_streak": 3,
-        "volume": 91.42574257425743,
-        "volume_at": "2026-12-06T00:16:50Z",
-        "leaderboard": 91.42574257425743,
         "points": null,
         "points_rank": null
       },
@@ -7221,24 +7221,8 @@
         "points_rank": null
       },
       {
-        "address": "0x3833F73CB8705C7c86ff30B0a3547FA92daB7566",
-        "rank": 201,
-        "pnl": -24.454665810268057,
-        "races": 52,
-        "wins": 15,
-        "losses": 37,
-        "win_rate": 0.28846153846153844,
-        "best_streak": 3,
-        "longest_loss_streak": 8,
-        "volume": 149.009900990099,
-        "volume_at": "2026-12-05T18:11:53Z",
-        "leaderboard": 149.009900990099,
-        "points": null,
-        "points_rank": null
-      },
-      {
         "address": "0x394360133e8B945e71a2C78AD548C448E941cEc4",
-        "rank": 202,
+        "rank": 201,
         "pnl": -24.748112746485006,
         "races": 26,
         "wins": 10,
@@ -7254,7 +7238,7 @@
       },
       {
         "address": "0x67ed2a68cE6b32c965F6238365E5f3499CcC8988",
-        "rank": 203,
+        "rank": 202,
         "pnl": -24.999936317707483,
         "races": 2,
         "wins": 0,
@@ -7265,6 +7249,22 @@
         "volume": 24.53052770867765,
         "volume_at": "2026-12-03T18:06:53Z",
         "leaderboard": 24.53052770867765,
+        "points": null,
+        "points_rank": null
+      },
+      {
+        "address": "0xb449F0A5541c8eFF7126Aa5FD6BD5d280E305243",
+        "rank": 203,
+        "pnl": -25.722121744927477,
+        "races": 16,
+        "wins": 5,
+        "losses": 11,
+        "win_rate": 0.3125,
+        "best_streak": 1,
+        "longest_loss_streak": 3,
+        "volume": 100.24752475247524,
+        "volume_at": "2026-12-06T07:51:37Z",
+        "leaderboard": 100.24752475247524,
         "points": null,
         "points_rank": null
       },
@@ -7333,8 +7333,24 @@
         "points_rank": null
       },
       {
-        "address": "0xfcA65cea202D52a20d2AdF6F0a99FcAaCC8410ff",
+        "address": "0x3C3060e0a6F50D6e2814D20D5e4e4d273b31263A",
         "rank": 208,
+        "pnl": -27.783086059553163,
+        "races": 43,
+        "wins": 11,
+        "losses": 32,
+        "win_rate": 0.2558139534883721,
+        "best_streak": 2,
+        "longest_loss_streak": 11,
+        "volume": 99.00990099009901,
+        "volume_at": "2026-12-06T07:51:38Z",
+        "leaderboard": 99.00990099009901,
+        "points": null,
+        "points_rank": null
+      },
+      {
+        "address": "0xfcA65cea202D52a20d2AdF6F0a99FcAaCC8410ff",
+        "rank": 209,
         "pnl": -28.02015973337348,
         "races": 9,
         "wins": 4,
@@ -7350,7 +7366,7 @@
       },
       {
         "address": "0xEfAAcF0D494fB1f40b7D1feA1587b756b5A674BB",
-        "rank": 209,
+        "rank": 210,
         "pnl": -29.340199315171834,
         "races": 34,
         "wins": 13,
@@ -7366,7 +7382,7 @@
       },
       {
         "address": "0xf13363F36D14E821148647a71dA6AF7717cb5a19",
-        "rank": 210,
+        "rank": 211,
         "pnl": -29.999856717707484,
         "races": 2,
         "wins": 0,
@@ -7382,7 +7398,7 @@
       },
       {
         "address": "0xfb10E1130EE124FdE4fD81cc8cD396E60696cEf1",
-        "rank": 211,
+        "rank": 212,
         "pnl": -30.00063681018896,
         "races": 1,
         "wins": 0,
@@ -7398,7 +7414,7 @@
       },
       {
         "address": "0x55d0a8F259aA88060Ac1a1c8D2fc75758cacfb13",
-        "rank": 212,
+        "rank": 213,
         "pnl": -32.60243978236976,
         "races": 25,
         "wins": 5,
@@ -7414,7 +7430,7 @@
       },
       {
         "address": "0xaAaf123C520aFB7c23c53D2976B562Fe55F0d979",
-        "rank": 213,
+        "rank": 214,
         "pnl": -33.00706623412744,
         "races": 13,
         "wins": 3,
@@ -7429,24 +7445,24 @@
         "points_rank": null
       },
       {
-        "address": "0x3C3060e0a6F50D6e2814D20D5e4e4d273b31263A",
-        "rank": 214,
-        "pnl": -33.61295049558708,
-        "races": 41,
-        "wins": 9,
-        "losses": 32,
-        "win_rate": 0.21951219512195122,
-        "best_streak": 2,
-        "longest_loss_streak": 11,
-        "volume": 95.04950495049505,
-        "volume_at": "2026-12-06T00:16:49Z",
-        "leaderboard": 95.04950495049505,
+        "address": "0x5Fad91aC56Fab7CA01aD22b2930eA388aB6c019f",
+        "rank": 215,
+        "pnl": -33.38656984502404,
+        "races": 14,
+        "wins": 3,
+        "losses": 11,
+        "win_rate": 0.21428571428571427,
+        "best_streak": 1,
+        "longest_loss_streak": 7,
+        "volume": 103.86138613861387,
+        "volume_at": "2026-12-06T07:51:35Z",
+        "leaderboard": 103.86138613861387,
         "points": null,
         "points_rank": null
       },
       {
         "address": "0x04C04D62F270FD1AE5e6Fce1E67Be72b95C61385",
-        "rank": 215,
+        "rank": 216,
         "pnl": -33.70240067630128,
         "races": 62,
         "wins": 22,
@@ -7455,14 +7471,14 @@
         "best_streak": 3,
         "longest_loss_streak": 5,
         "volume": 169.84560703987023,
-        "volume_at": "2026-12-06T00:16:51Z",
+        "volume_at": "2026-12-06T07:51:41Z",
         "leaderboard": 169.84560703987023,
         "points": null,
         "points_rank": null
       },
       {
         "address": "0x56e1F55B017cfc5b648dab53B4598d1D36f0c1F0",
-        "rank": 216,
+        "rank": 217,
         "pnl": -33.96494116204152,
         "races": 4,
         "wins": 1,
@@ -7477,22 +7493,6 @@
         "points_rank": null
       },
       {
-        "address": "0xE2bF0B19a564F01c3DcBe6B82D266E1F974E7983",
-        "rank": 217,
-        "pnl": -37.293236637351846,
-        "races": 19,
-        "wins": 5,
-        "losses": 14,
-        "win_rate": 0.2631578947368421,
-        "best_streak": 2,
-        "longest_loss_streak": 5,
-        "volume": 90.2728870686138,
-        "volume_at": "2026-12-05T18:11:52Z",
-        "leaderboard": 90.2728870686138,
-        "points": null,
-        "points_rank": null
-      },
-      {
         "address": "0xefAc6D451768239fD8fc2D3F1559cd8908D746bf",
         "rank": 218,
         "pnl": -38.13093633239477,
@@ -7503,14 +7503,30 @@
         "best_streak": 6,
         "longest_loss_streak": 13,
         "volume": 247.85148514851485,
-        "volume_at": "2026-12-06T00:16:50Z",
+        "volume_at": "2026-12-06T07:51:41Z",
         "leaderboard": 247.85148514851485,
         "points": null,
         "points_rank": null
       },
       {
-        "address": "0x83755913b416161E20fF6e4591C89F8951b3c3ce",
+        "address": "0xCaCaF278e351c1931134b0012b75c537bcCaA537",
         "rank": 219,
+        "pnl": -38.834934196319,
+        "races": 68,
+        "wins": 25,
+        "losses": 43,
+        "win_rate": 0.36764705882352944,
+        "best_streak": 3,
+        "longest_loss_streak": 8,
+        "volume": 227.22772277227722,
+        "volume_at": "2026-12-06T07:51:36Z",
+        "leaderboard": 227.22772277227722,
+        "points": null,
+        "points_rank": null
+      },
+      {
+        "address": "0x83755913b416161E20fF6e4591C89F8951b3c3ce",
+        "rank": 220,
         "pnl": -39.00076576282563,
         "races": 6,
         "wins": 0,
@@ -7526,7 +7542,7 @@
       },
       {
         "address": "0xa3f27FAdadD454221B431198Fc70dE0c4B3822Ba",
-        "rank": 220,
+        "rank": 221,
         "pnl": -42.339416447492205,
         "races": 13,
         "wins": 4,
@@ -7542,7 +7558,7 @@
       },
       {
         "address": "0x47F5B97e48d348643c8D0fF5Fe4982542aEae2D5",
-        "rank": 221,
+        "rank": 222,
         "pnl": -43.03510518652039,
         "races": 29,
         "wins": 6,
@@ -7557,8 +7573,56 @@
         "points_rank": null
       },
       {
+        "address": "0x0feC7C50938ACE9B6d093718B7696F851ACCC4E9",
+        "rank": 223,
+        "pnl": -46.8884588354035,
+        "races": 454,
+        "wins": 171,
+        "losses": 283,
+        "win_rate": 0.3766519823788546,
+        "best_streak": 6,
+        "longest_loss_streak": 10,
+        "volume": 450.4950495049505,
+        "volume_at": "2026-12-06T07:51:34Z",
+        "leaderboard": 449.5049504950495,
+        "points": null,
+        "points_rank": null
+      },
+      {
+        "address": "0xE2bF0B19a564F01c3DcBe6B82D266E1F974E7983",
+        "rank": 224,
+        "pnl": -47.293236636332956,
+        "races": 21,
+        "wins": 5,
+        "losses": 16,
+        "win_rate": 0.23809523809523808,
+        "best_streak": 2,
+        "longest_loss_streak": 7,
+        "volume": 100.08512327130906,
+        "volume_at": "2026-12-06T07:51:37Z",
+        "leaderboard": 100.08512327130906,
+        "points": null,
+        "points_rank": null
+      },
+      {
+        "address": "0x019A3242c3976aDE79e7E2aBF8BC3021c0a347B9",
+        "rank": 225,
+        "pnl": -47.54976698505089,
+        "races": 33,
+        "wins": 12,
+        "losses": 21,
+        "win_rate": 0.36363636363636365,
+        "best_streak": 5,
+        "longest_loss_streak": 11,
+        "volume": 127.56067201836257,
+        "volume_at": "2026-12-06T07:51:34Z",
+        "leaderboard": 127.56067201836257,
+        "points": null,
+        "points_rank": null
+      },
+      {
         "address": "0xde542d11b8C5250C08C60C33b436890ffADf7C29",
-        "rank": 222,
+        "rank": 226,
         "pnl": -49.017598761527836,
         "races": 11,
         "wins": 4,
@@ -7574,7 +7638,7 @@
       },
       {
         "address": "0xCA0A01e4B296eFeE35Ca03aE76632f8B2AB9f614",
-        "rank": 223,
+        "rank": 227,
         "pnl": -49.04530882716211,
         "races": 12,
         "wins": 3,
@@ -7589,24 +7653,8 @@
         "points_rank": null
       },
       {
-        "address": "0xf9697b30533EB0D887C16bc8141639e4b1f259d0",
-        "rank": 224,
-        "pnl": -49.16257546520274,
-        "races": 52,
-        "wins": 18,
-        "losses": 34,
-        "win_rate": 0.34615384615384615,
-        "best_streak": 4,
-        "longest_loss_streak": 9,
-        "volume": 131.48472969877452,
-        "volume_at": "2026-12-05T18:11:54Z",
-        "leaderboard": 131.48472969877452,
-        "points": null,
-        "points_rank": null
-      },
-      {
         "address": "0x5e010C5FFd64D1F7a995994E6A32cAB90Fd6683b",
-        "rank": 225,
+        "rank": 228,
         "pnl": -49.99984079235844,
         "races": 1,
         "wins": 0,
@@ -7621,8 +7669,24 @@
         "points_rank": null
       },
       {
+        "address": "0xf9697b30533EB0D887C16bc8141639e4b1f259d0",
+        "rank": 229,
+        "pnl": -50.163196337561146,
+        "races": 53,
+        "wins": 18,
+        "losses": 35,
+        "win_rate": 0.33962264150943394,
+        "best_streak": 4,
+        "longest_loss_streak": 9,
+        "volume": 132.46656559514784,
+        "volume_at": "2026-12-06T07:51:40Z",
+        "leaderboard": 132.46656559514784,
+        "points": null,
+        "points_rank": null
+      },
+      {
         "address": "0xAfcE1981fF1db3882E7cA9819b59d01262D87C38",
-        "rank": 226,
+        "rank": 230,
         "pnl": -50.36429939734826,
         "races": 6,
         "wins": 1,
@@ -7638,7 +7702,7 @@
       },
       {
         "address": "0x8F766FC4F5919cE443D3937b4898e26a92245Ca8",
-        "rank": 227,
+        "rank": 231,
         "pnl": -54.93011538132936,
         "races": 166,
         "wins": 88,
@@ -7647,14 +7711,14 @@
         "best_streak": 9,
         "longest_loss_streak": 5,
         "volume": 221.30770297029704,
-        "volume_at": "2026-12-06T00:16:51Z",
+        "volume_at": "2026-12-06T07:51:41Z",
         "leaderboard": 221.30770297029704,
         "points": null,
         "points_rank": null
       },
       {
         "address": "0x5cb41DC9825F0dB10873e8e1d0A5f7E6eC63890F",
-        "rank": 228,
+        "rank": 232,
         "pnl": -55.368908261554346,
         "races": 6,
         "wins": 1,
@@ -7670,7 +7734,7 @@
       },
       {
         "address": "0x0ae2b357afe94AC1490774001CD6f1a12f847F8e",
-        "rank": 229,
+        "rank": 233,
         "pnl": -56.94745107009726,
         "races": 8,
         "wins": 1,
@@ -7686,7 +7750,7 @@
       },
       {
         "address": "0x2c966347eD9d2fd930A828C188052835d2Ae1FBA",
-        "rank": 230,
+        "rank": 234,
         "pnl": -58.49805598589556,
         "races": 58,
         "wins": 19,
@@ -7695,30 +7759,30 @@
         "best_streak": 4,
         "longest_loss_streak": 7,
         "volume": 372.8636569770609,
-        "volume_at": "2026-12-06T00:16:52Z",
+        "volume_at": "2026-12-06T07:51:42Z",
         "leaderboard": 372.8636569770609,
         "points": null,
         "points_rank": null
       },
       {
-        "address": "0xCaCaF278e351c1931134b0012b75c537bcCaA537",
-        "rank": 231,
-        "pnl": -58.87731316732247,
-        "races": 59,
-        "wins": 18,
-        "losses": 41,
-        "win_rate": 0.3050847457627119,
-        "best_streak": 3,
-        "longest_loss_streak": 8,
-        "volume": 207.92079207920793,
-        "volume_at": "2026-12-06T00:16:48Z",
-        "leaderboard": 207.92079207920793,
+        "address": "0x937807a7F2522a81aa607992a876B107b54e8e2F",
+        "rank": 235,
+        "pnl": -68.30465822691899,
+        "races": 13,
+        "wins": 2,
+        "losses": 11,
+        "win_rate": 0.15384615384615385,
+        "best_streak": 2,
+        "longest_loss_streak": 9,
+        "volume": 74.75247524752476,
+        "volume_at": "2026-12-06T07:51:35Z",
+        "leaderboard": 74.75247524752476,
         "points": null,
         "points_rank": null
       },
       {
         "address": "0x56b8056c72b02c0398774A72C97e54490818c874",
-        "rank": 232,
+        "rank": 236,
         "pnl": -70.00055719796221,
         "races": 3,
         "wins": 0,
@@ -7734,7 +7798,7 @@
       },
       {
         "address": "0x3ff42f11b0f14A95092bd72B8771Dc73c7F13423",
-        "rank": 233,
+        "rank": 237,
         "pnl": -81.93344733347921,
         "races": 342,
         "wins": 122,
@@ -7743,14 +7807,30 @@
         "best_streak": 7,
         "longest_loss_streak": 14,
         "volume": 338.61386138613864,
-        "volume_at": "2026-12-06T00:16:50Z",
+        "volume_at": "2026-12-06T07:51:41Z",
         "leaderboard": 338.61386138613864,
         "points": null,
         "points_rank": null
       },
       {
+        "address": "0x0C29e516CE1804963c5Cfa00499e4BA930e81Ad1",
+        "rank": 238,
+        "pnl": -85.71025682634912,
+        "races": 14,
+        "wins": 6,
+        "losses": 8,
+        "win_rate": 0.42857142857142855,
+        "best_streak": 3,
+        "longest_loss_streak": 7,
+        "volume": 104.35643564356435,
+        "volume_at": "2026-12-06T07:51:35Z",
+        "leaderboard": 104.35643564356435,
+        "points": null,
+        "points_rank": null
+      },
+      {
         "address": "0xf3153894ddA57fdb6461578847f6846e2DD0d0D0",
-        "rank": 234,
+        "rank": 239,
         "pnl": -90.23141522797027,
         "races": 35,
         "wins": 9,
@@ -7766,7 +7846,7 @@
       },
       {
         "address": "0x1a955f36bcAD04145ED219324DB304501262F4a0",
-        "rank": 235,
+        "rank": 240,
         "pnl": -94.61494658724588,
         "races": 19,
         "wins": 8,
@@ -7782,7 +7862,7 @@
       },
       {
         "address": "0x903a9f236ea13d77a9644fe697F39D307A284060",
-        "rank": 236,
+        "rank": 241,
         "pnl": -98.1037358916621,
         "races": 81,
         "wins": 27,
@@ -7791,14 +7871,14 @@
         "best_streak": 3,
         "longest_loss_streak": 8,
         "volume": 544.5816433267189,
-        "volume_at": "2026-12-06T00:16:51Z",
+        "volume_at": "2026-12-06T07:51:41Z",
         "leaderboard": 544.5816433267189,
         "points": null,
         "points_rank": null
       },
       {
         "address": "0x297e56DD35dc40f9050a39dF2616D01828ea374B",
-        "rank": 237,
+        "rank": 242,
         "pnl": -99.89890253157719,
         "races": 17,
         "wins": 6,
@@ -7813,24 +7893,8 @@
         "points_rank": null
       },
       {
-        "address": "0x456CfA47B75fd1fDEBbABC48598B066CA7ce5421",
-        "rank": 238,
-        "pnl": -99.99969751745272,
-        "races": 2,
-        "wins": 0,
-        "losses": 2,
-        "win_rate": 0.0,
-        "best_streak": 0,
-        "longest_loss_streak": 2,
-        "volume": 98.1220637425079,
-        "volume_at": "2026-12-03T18:06:54Z",
-        "leaderboard": 98.1220637425079,
-        "points": null,
-        "points_rank": null
-      },
-      {
         "address": "0x6f7167530c7b63e884c0232E2Be8dE3ED8107fda",
-        "rank": 239,
+        "rank": 243,
         "pnl": -99.99985671770749,
         "races": 4,
         "wins": 0,
@@ -7846,7 +7910,7 @@
       },
       {
         "address": "0xD2107bEce4C3967Bb5834372388f5D26e4a28EEB",
-        "rank": 240,
+        "rank": 244,
         "pnl": -106.00065122923193,
         "races": 8,
         "wins": 0,
@@ -7861,24 +7925,8 @@
         "points_rank": null
       },
       {
-        "address": "0x1698f813a3A17B2f7722a0813C4A3d2951128D6e",
-        "rank": 241,
-        "pnl": -107.79113294045409,
-        "races": 23,
-        "wins": 8,
-        "losses": 15,
-        "win_rate": 0.34782608695652173,
-        "best_streak": 3,
-        "longest_loss_streak": 7,
-        "volume": 549.4913336289626,
-        "volume_at": "2026-12-06T00:16:46Z",
-        "leaderboard": 549.4913336289626,
-        "points": null,
-        "points_rank": null
-      },
-      {
         "address": "0x5f7e1493c05B290AE54FceCd7DC49df0c74985E3",
-        "rank": 242,
+        "rank": 245,
         "pnl": -108.66282874561452,
         "races": 34,
         "wins": 6,
@@ -7894,7 +7942,7 @@
       },
       {
         "address": "0xe314B540fDEec4Af3212C46dc9878C72D8e4B2d8",
-        "rank": 243,
+        "rank": 246,
         "pnl": -113.966277372116,
         "races": 10,
         "wins": 2,
@@ -7910,23 +7958,23 @@
       },
       {
         "address": "0xb63336735bdd22AFbC71CF13fb7B653C954Eb483",
-        "rank": 244,
-        "pnl": -115.6144259524749,
-        "races": 243,
-        "wins": 81,
-        "losses": 162,
+        "rank": 247,
+        "pnl": -116.43793021007725,
+        "races": 246,
+        "wins": 82,
+        "losses": 164,
         "win_rate": 0.3333333333333333,
         "best_streak": 5,
         "longest_loss_streak": 12,
-        "volume": 612.6732673267327,
-        "volume_at": "2026-12-06T00:16:48Z",
-        "leaderboard": 612.6732673267327,
+        "volume": 615.940594059406,
+        "volume_at": "2026-12-06T07:51:39Z",
+        "leaderboard": 615.940594059406,
         "points": null,
         "points_rank": null
       },
       {
         "address": "0xa7f642899C32bEB8039c387F2ebDDe4149652A08",
-        "rank": 245,
+        "rank": 248,
         "pnl": -120.39957608382296,
         "races": 20,
         "wins": 6,
@@ -7942,7 +7990,7 @@
       },
       {
         "address": "0x36741bA780a2dE56f074bf9034c68C04097950C2",
-        "rank": 246,
+        "rank": 249,
         "pnl": -122.01545293949789,
         "races": 34,
         "wins": 14,
@@ -7958,7 +8006,7 @@
       },
       {
         "address": "0x68134CFb23EdDe7806eb84a35C8EA44a17fC30d1",
-        "rank": 247,
+        "rank": 250,
         "pnl": -129.17210042274382,
         "races": 68,
         "wins": 22,
@@ -7967,30 +8015,46 @@
         "best_streak": 3,
         "longest_loss_streak": 8,
         "volume": 366.0625995605765,
-        "volume_at": "2026-12-06T00:16:51Z",
+        "volume_at": "2026-12-06T07:51:41Z",
         "leaderboard": 366.0625995605765,
         "points": null,
         "points_rank": null
       },
       {
-        "address": "0xdb9eE7FBA20aBC0A15A9eE256d44Ad191b20F196",
-        "rank": 248,
-        "pnl": -135.17154404832348,
+        "address": "0x456CfA47B75fd1fDEBbABC48598B066CA7ce5421",
+        "rank": 251,
+        "pnl": -140.00149648764167,
         "races": 3,
         "wins": 0,
         "losses": 3,
         "win_rate": 0.0,
         "best_streak": 0,
         "longest_loss_streak": 3,
-        "volume": 140.31544870276045,
-        "volume_at": "2026-12-06T00:16:47Z",
-        "leaderboard": 140.31544870276045,
+        "volume": 137.37278261966165,
+        "volume_at": "2026-12-06T07:51:35Z",
+        "leaderboard": 137.37278261966165,
+        "points": null,
+        "points_rank": null
+      },
+      {
+        "address": "0x850bB7598d7bEb5b9Ed344A692E816d5c012f999",
+        "rank": 252,
+        "pnl": -141.29529364527235,
+        "races": 47,
+        "wins": 13,
+        "losses": 34,
+        "win_rate": 0.2765957446808511,
+        "best_streak": 2,
+        "longest_loss_streak": 6,
+        "volume": 967.4777443506157,
+        "volume_at": "2026-12-06T07:51:33Z",
+        "leaderboard": 967.4777443506157,
         "points": null,
         "points_rank": null
       },
       {
         "address": "0x6F2991F984A072b4C5fF9116C39d6fA70e2743ab",
-        "rank": 249,
+        "rank": 253,
         "pnl": -142.8263513058355,
         "races": 12,
         "wins": 2,
@@ -8005,40 +8069,24 @@
         "points_rank": null
       },
       {
-        "address": "0x6394A6aE9d42299C08e67a4e5aeDd5d8181e1cF7",
-        "rank": 250,
-        "pnl": -149.55927111373913,
-        "races": 817,
-        "wins": 280,
-        "losses": 537,
-        "win_rate": 0.3427172582619339,
-        "best_streak": 7,
-        "longest_loss_streak": 18,
-        "volume": 808.9108910891089,
-        "volume_at": "2026-12-06T00:16:46Z",
-        "leaderboard": 808.9108910891089,
-        "points": null,
-        "points_rank": null
-      },
-      {
         "address": "0x957CEC45254c0F6C44E23fD84201dcBbC4b618E8",
-        "rank": 251,
-        "pnl": -162.18035078573084,
-        "races": 173,
-        "wins": 53,
-        "losses": 120,
-        "win_rate": 0.3063583815028902,
+        "rank": 254,
+        "pnl": -158.8547354042105,
+        "races": 181,
+        "wins": 57,
+        "losses": 124,
+        "win_rate": 0.3149171270718232,
         "best_streak": 3,
         "longest_loss_streak": 12,
-        "volume": 584.9108910891089,
-        "volume_at": "2026-12-06T00:16:46Z",
-        "leaderboard": 584.9108910891089,
+        "volume": 592.2376237623762,
+        "volume_at": "2026-12-06T07:51:37Z",
+        "leaderboard": 592.2376237623762,
         "points": null,
         "points_rank": null
       },
       {
         "address": "0x3c6D1AC33C5Cdbc06AB7a74E9ec0853F5019Def8",
-        "rank": 252,
+        "rank": 255,
         "pnl": -179.57104351591738,
         "races": 4,
         "wins": 1,
@@ -8053,8 +8101,40 @@
         "points_rank": null
       },
       {
+        "address": "0xdb9eE7FBA20aBC0A15A9eE256d44Ad191b20F196",
+        "rank": 256,
+        "pnl": -181.1388323808886,
+        "races": 6,
+        "wins": 1,
+        "losses": 5,
+        "win_rate": 0.16666666666666666,
+        "best_streak": 1,
+        "longest_loss_streak": 3,
+        "volume": 209.00143182507225,
+        "volume_at": "2026-12-06T07:51:35Z",
+        "leaderboard": 209.00143182507225,
+        "points": null,
+        "points_rank": null
+      },
+      {
+        "address": "0x6394A6aE9d42299C08e67a4e5aeDd5d8181e1cF7",
+        "rank": 257,
+        "pnl": -185.01615288966505,
+        "races": 1017,
+        "wins": 349,
+        "losses": 668,
+        "win_rate": 0.34316617502458213,
+        "best_streak": 7,
+        "longest_loss_streak": 18,
+        "volume": 1006.9306930693069,
+        "volume_at": "2026-12-06T07:51:34Z",
+        "leaderboard": 1006.9306930693069,
+        "points": null,
+        "points_rank": null
+      },
+      {
         "address": "0xA1a7da87b192dfDF9dFFA7124624665A7035c3a9",
-        "rank": 253,
+        "rank": 258,
         "pnl": -272.5058757149237,
         "races": 7,
         "wins": 3,
@@ -8069,8 +8149,24 @@
         "points_rank": null
       },
       {
+        "address": "0x1698f813a3A17B2f7722a0813C4A3d2951128D6e",
+        "rank": 259,
+        "pnl": -284.4893465382184,
+        "races": 29,
+        "wins": 10,
+        "losses": 19,
+        "win_rate": 0.3448275862068966,
+        "best_streak": 3,
+        "longest_loss_streak": 7,
+        "volume": 902.7292622105357,
+        "volume_at": "2026-12-06T07:51:33Z",
+        "leaderboard": 902.7292622105357,
+        "points": null,
+        "points_rank": null
+      },
+      {
         "address": "0x00FB9f3939472CcB22a977B2BF02e97fEFDD124C",
-        "rank": 254,
+        "rank": 260,
         "pnl": -309.6950482366149,
         "races": 36,
         "wins": 9,
@@ -8086,7 +8182,7 @@
       },
       {
         "address": "0x6010938DE9e20038d099567C45A97d550478399a",
-        "rank": 255,
+        "rank": 261,
         "pnl": -360.75942171746493,
         "races": 53,
         "wins": 21,
@@ -8102,7 +8198,7 @@
       },
       {
         "address": "0xbE04B5F4c087F563E87647697f1cFbF25e0F0e42",
-        "rank": 256,
+        "rank": 262,
         "pnl": -530.0001607673089,
         "races": 2,
         "wins": 0,
@@ -8118,7 +8214,7 @@
       },
       {
         "address": "0x45413Da24D7706477bb181E0268369C1df4836f7",
-        "rank": 257,
+        "rank": 263,
         "pnl": -659.4757529019734,
         "races": 80,
         "wins": 34,
@@ -8127,14 +8223,14 @@
         "best_streak": 6,
         "longest_loss_streak": 6,
         "volume": 3204.6769092913883,
-        "volume_at": "2026-12-06T00:16:51Z",
+        "volume_at": "2026-12-06T07:51:41Z",
         "leaderboard": 3204.6769092913883,
         "points": null,
         "points_rank": null
       },
       {
         "address": "0xdF381e53D6B9b0a0B6ae38919a99cC3FA6570b8e",
-        "rank": 258,
+        "rank": 264,
         "pnl": -23243.39789577449,
         "races": 21,
         "wins": 8,
@@ -8150,13 +8246,13 @@
       },
       {
         "address": "0xcfc3e5bA5F8432912A369Dc1e04733e5485Fc7e6",
-        "rank": 259,
-        "pnl": -41072.10591207595,
-        "races": 1041,
-        "wins": 12,
-        "losses": 1029,
-        "win_rate": 0.011527377521613832,
-        "best_streak": 1,
+        "rank": 265,
+        "pnl": -46175.70781782846,
+        "races": 1171,
+        "wins": 14,
+        "losses": 1157,
+        "win_rate": 0.011955593509820665,
+        "best_streak": 2,
         "longest_loss_streak": 232,
         "volume": 0.0,
         "flag": "seed",
@@ -8166,12 +8262,12 @@
       },
       {
         "address": "0xEaFaF83FA2fBe239bb01962471cBD05789714e09",
-        "rank": 260,
-        "pnl": -43742.34840264494,
-        "races": 1475,
-        "wins": 24,
-        "losses": 1451,
-        "win_rate": 0.016271186440677966,
+        "rank": 266,
+        "pnl": -50065.846026832965,
+        "races": 1640,
+        "wins": 26,
+        "losses": 1614,
+        "win_rate": 0.015853658536585366,
         "best_streak": 2,
         "longest_loss_streak": 220,
         "volume": 0.0,
@@ -8181,13 +8277,29 @@
         "points_rank": null
       },
       {
+        "address": "0x28AeDAF59D20903C51989DcC94BE57b99b0784b3",
+        "rank": 267,
+        "pnl": -51058.56725878469,
+        "races": 1491,
+        "wins": 30,
+        "losses": 1461,
+        "win_rate": 0.02012072434607646,
+        "best_streak": 3,
+        "longest_loss_streak": 259,
+        "volume": 0.0,
+        "flag": "seed",
+        "volume_at": "2026-12-03T07:40:39Z",
+        "points": null,
+        "points_rank": null
+      },
+      {
         "address": "0xD620a91E47a31CEfAe93dD761a271Cecbe6eCcD0",
-        "rank": 261,
-        "pnl": -45699.29076027196,
-        "races": 1120,
-        "wins": 10,
-        "losses": 1110,
-        "win_rate": 0.008928571428571428,
+        "rank": 268,
+        "pnl": -51239.32593538244,
+        "races": 1260,
+        "wins": 11,
+        "losses": 1249,
+        "win_rate": 0.00873015873015873,
         "best_streak": 1,
         "longest_loss_streak": 316,
         "volume": 0.0,
@@ -8197,29 +8309,13 @@
         "points_rank": null
       },
       {
-        "address": "0x28AeDAF59D20903C51989DcC94BE57b99b0784b3",
-        "rank": 262,
-        "pnl": -45906.78838912466,
-        "races": 1361,
-        "wins": 29,
-        "losses": 1332,
-        "win_rate": 0.0213078618662748,
-        "best_streak": 3,
-        "longest_loss_streak": 203,
-        "volume": 0.0,
-        "flag": "seed",
-        "volume_at": "2026-12-03T07:40:39Z",
-        "points": null,
-        "points_rank": null
-      },
-      {
         "address": "0xD1D6872BD75cFB0C221D69055D67035A627d341C",
-        "rank": 263,
-        "pnl": -48267.68411012308,
-        "races": 1386,
-        "wins": 20,
-        "losses": 1366,
-        "win_rate": 0.01443001443001443,
+        "rank": 269,
+        "pnl": -54697.97624265446,
+        "races": 1553,
+        "wins": 22,
+        "losses": 1531,
+        "win_rate": 0.014166130070830651,
         "best_streak": 3,
         "longest_loss_streak": 367,
         "volume": 0.0,
@@ -8230,7 +8326,7 @@
       }
     ],
     "note": "盈亏是已结算、含手续费的 racePnl。交易量是该周 /token-races/volume 的 userVolume（excludeSeed=true，周四 00:00 UTC 到下周四 00:00 UTC，不含结束时刻）；没查到的留空，页面显示「—」。轮次是 racesPlayed（参与轮数），不是成交笔数。种子钱包和 3 个 Agent 即使出现在榜上也会标出；种子的 userVolume 为 0。卡片上的真实成交量是同一接口不带 user 的 totalVolume（excludeSeed=true），不是各行相加。积分是这一周积分榜上的 points，按钱包地址对齐，包含不在成交量前 200 的玩家。还没发放时为 null，页面显示「未发放」；进行中的一周，或这个钱包没有积分，页面显示「—」。",
-    "real_volume": 66325.84941282653,
-    "real_volume_at": "2026-12-06T00:16:34Z"
+    "real_volume": 68552.57836268944,
+    "real_volume_at": "2026-12-06T07:51:26Z"
   }
 }
