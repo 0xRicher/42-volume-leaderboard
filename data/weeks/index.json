@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10T05:15:26Z",
+  "updated_at": "2026-12-10T21:01:15Z",
   "points_week_start": "Thursday 00:00 UTC",
   "points_launch": {
     "from": "2026-11-04T00:00:00.000Z",
@@ -11,6 +11,7 @@
     "available": true,
     "mode": "api-boundary",
     "weeks_with_points": [
+      "2026-12-03",
       "2026-11-26",
       "2026-11-19",
       "2026-11-12",
@@ -33,37 +34,37 @@
       "pointsStatus": "not_distributed",
       "pointsNote": "这一周的积分还没发放。页面不会用其他周的积分充数。",
       "totals": {
-        "traders": 88,
-        "total_volume": 1129415.0300579746,
+        "traders": 3501,
+        "total_volume": 6339140.454176115,
         "mm_share_pct": 0.0,
         "mm_volume": 0.0,
         "mm_count": 0,
-        "retail_volume": 34005.22111919759,
-        "retail_share_pct": 3.0108702482427603,
-        "retail_count": 79,
-        "agent_volume": 207147.3089387777,
+        "retail_volume": 575630.9828315102,
+        "retail_share_pct": 9.080584142165435,
+        "retail_count": 3492,
+        "agent_volume": 763061.8537703542,
         "agent_count": 3,
-        "seed_volume": 888262.5,
+        "seed_volume": 5000447.617574258,
         "seed_count": 6,
         "points_traders": null,
         "total_distributed_points": null
       },
       "breakdown": {
         "status": "ok",
-        "fetchedAt": "2026-12-10T05:15:20Z",
-        "total": 1129415.0300579746,
-        "regular": 6783.614873667597,
-        "blitzTotal": 920302.6237126543,
-        "blitzReal": 28027.623712654382,
-        "blitzSeed": 892275.0,
-        "agents": 202328.7914716527,
+        "fetchedAt": "2026-12-10T21:00:41Z",
+        "total": 6339140.454176115,
+        "regular": 519932.4572111713,
+        "blitzTotal": 5057184.782059013,
+        "blitzReal": 52724.66448475588,
+        "blitzSeed": 5004460.117574257,
+        "agents": 762023.2149059307,
         "agentsDetail": {
-          "codex": 62634.76511299051,
-          "claude": 67435.78619189654,
-          "grok": 72258.24016676564
+          "codex": 252379.70379118528,
+          "claude": 254939.86815823056,
+          "grok": 254703.64295651484
         },
         "reconciled": true,
-        "note": "codex 的挖矿成交量与排行榜成交量不一致（挖矿 62634.76511299051，排行榜 67453.28258011532）。拆分使用挖矿差额。"
+        "note": "codex 的挖矿成交量与排行榜成交量不一致（挖矿 62634.76511299051，排行榜 67453.28258011532）。拆分使用挖矿差额。 全平台拆分已更新。 成交量或轮次有变化的钱包已重查 Blitz 成交量。"
       }
     },
     {
@@ -75,10 +76,10 @@
       "group": "points",
       "weekNumber": 5,
       "current": false,
-      "finalized": false,
-      "hasPoints": false,
-      "pointsStatus": "pending",
-      "pointsNote": "这一周已经结束，积分可能还在发放，下次更新会再试。",
+      "finalized": true,
+      "hasPoints": true,
+      "pointsStatus": "weekly",
+      "pointsNote": "积分接口按这一周的起止时间返回了发放榜。",
       "totals": {
         "traders": 2143,
         "total_volume": 64051163.97534339,
@@ -92,8 +93,8 @@
         "agent_count": 3,
         "seed_volume": 0.0,
         "seed_count": 0,
-        "points_traders": null,
-        "total_distributed_points": null
+        "points_traders": 2126,
+        "total_distributed_points": 1470000.0
       },
       "breakdown": {
         "status": "ok",
@@ -2144,28 +2145,28 @@
     "0x28aedaf59d20903c51989dcc94be57b99b0784b3"
   ],
   "agentsNow": {
-    "fetched_at": "2026-12-10T05:15:26Z",
+    "fetched_at": "2026-12-10T21:01:16Z",
     "agents": [
       {
         "agent": "codex",
         "minted": 2000,
         "supply": 2000,
-        "volume": 5943115.166843635,
-        "snapshotAt": "2026-12-10T05:00:00Z"
+        "volume": 6132860.10552183,
+        "snapshotAt": "2026-12-10T21:00:00Z"
       },
       {
         "agent": "claude",
         "minted": 2000,
         "supply": 2000,
-        "volume": 5985556.497917461,
-        "snapshotAt": "2026-12-10T05:00:00Z"
+        "volume": 6173060.579883795,
+        "snapshotAt": "2026-12-10T21:00:00Z"
       },
       {
         "agent": "grok",
         "minted": 2000,
         "supply": 2000,
-        "volume": 5946087.224018094,
-        "snapshotAt": "2026-12-10T05:00:00Z"
+        "volume": 6128532.626807843,
+        "snapshotAt": "2026-12-10T21:00:00Z"
       }
     ]
   }
