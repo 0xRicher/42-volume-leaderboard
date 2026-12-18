@@ -4,13 +4,13 @@
   "sort_by": "volume",
   "unit": "USDT",
   "note": "Per-trader trading volume from the public 42.space Market API. Rolling windows use period=1d|7d|30d|all. The points week uses from/to UTC calendar dates. Each block keeps the top 200 rows for the table. aggregate covers every trader returned for that window, including heuristic market-maker and bot detection. Labels come from wallet-labels.json.",
-  "updated_at": "2026-12-17T20:44:45Z",
-  "fetched_at": "2026-12-17T20:43:04Z",
+  "updated_at": "2026-12-17T23:59:50Z",
+  "fetched_at": "2026-12-17T23:57:10Z",
   "labels_file": "wallet-labels.json",
   "points_week_start": "Thursday 00:00 UTC",
   "points_api": {
     "source": "https://www.42.space/api/points/leaderboard",
-    "fetched_at": "2026-12-17T20:44:45Z",
+    "fetched_at": "2026-12-17T23:59:50Z",
     "snapshot_id": "19",
     "updated_at": "2026-12-17T16:52:33.364911+00:00",
     "period": {
@@ -29,138 +29,138 @@
   },
   "markets": {
     "source": "https://rest.ft.42.space/api/v1/markets",
-    "fetched_at": "2026-12-17T20:44:44Z",
+    "fetched_at": "2026-12-17T23:59:49Z",
     "market_count": 2956,
     "reported_markets": 2956,
-    "total_volume": 231641645.8403992,
+    "total_volume": 231692031.14212993,
     "note": "Sum of the volume field on every market returned by GET /api/v1/markets. This is a lifetime market notional, not a windowed total, so it is only compared with the all-time trader sum.",
-    "all_time_trader_volume": 1245016250.049187,
-    "difference_pct": -81.39448815778528,
+    "all_time_trader_volume": 1245363232.5152702,
+    "difference_pct": -81.39562618416318,
     "consistent": false,
     "consistent_threshold_pct": 1.0
   },
   "periods": {
     "1d": {
       "period": "1d",
-      "total_traders": 1122,
+      "total_traders": 1157,
       "returned": 200,
       "rows": [
         {
           "rank": 1,
           "trader": "0x28AeDAF59D20903C51989DcC94BE57b99b0784b3",
-          "volume": 530726.0,
-          "pnl": -3302.7542289064395,
-          "pnl_pct": -0.6223087297223878,
+          "volume": 570224.0,
+          "pnl": -3582.122115024358,
+          "pnl_pct": -0.6281956064676966,
           "win_rate": 0.0,
-          "trade_count": 1605,
+          "trade_count": 1866,
           "profitable_sells": 0,
           "losing_sells": 0,
-          "winning_predictions": 535,
-          "losing_predictions": 1070
+          "winning_predictions": 622,
+          "losing_predictions": 1244
         },
         {
           "rank": 2,
           "trader": "0xD620a91E47a31CEfAe93dD761a271Cecbe6eCcD0",
-          "volume": 507118.0,
-          "pnl": -4221.032875987131,
-          "pnl_pct": -0.8323571389670906,
+          "volume": 537082.0,
+          "pnl": -4564.922693106089,
+          "pnl_pct": -0.849948926440672,
           "win_rate": 0.0,
-          "trade_count": 1416,
+          "trade_count": 1611,
           "profitable_sells": 0,
           "losing_sells": 0,
-          "winning_predictions": 472,
-          "losing_predictions": 944
+          "winning_predictions": 537,
+          "losing_predictions": 1074
         },
         {
           "rank": 3,
           "trader": "0xD1D6872BD75cFB0C221D69055D67035A627d341C",
-          "volume": 429938.0,
-          "pnl": -4263.519056183183,
-          "pnl_pct": -0.9916590429743785,
+          "volume": 456270.0,
+          "pnl": -4346.183434800249,
+          "pnl_pct": -0.9525463946348104,
           "win_rate": 0.0,
-          "trade_count": 1131,
+          "trade_count": 1305,
           "profitable_sells": 0,
           "losing_sells": 0,
-          "winning_predictions": 377,
-          "losing_predictions": 754
+          "winning_predictions": 435,
+          "losing_predictions": 870
         },
         {
           "rank": 4,
           "trader": "0xEaFaF83FA2fBe239bb01962471cBD05789714e09",
-          "volume": 426760.0,
-          "pnl": -4094.3333252690973,
-          "pnl_pct": -0.9593995044683422,
+          "volume": 451730.0,
+          "pnl": -4206.6281608549425,
+          "pnl_pct": -0.9312262105361482,
           "win_rate": 0.0,
-          "trade_count": 1179,
+          "trade_count": 1344,
           "profitable_sells": 0,
           "losing_sells": 0,
-          "winning_predictions": 393,
-          "losing_predictions": 786
+          "winning_predictions": 448,
+          "losing_predictions": 896
         },
         {
           "rank": 5,
           "trader": "0xcfc3e5bA5F8432912A369Dc1e04733e5485Fc7e6",
-          "volume": 346856.0,
-          "pnl": -4117.972630086348,
-          "pnl_pct": -1.18722831090895,
+          "volume": 369556.0,
+          "pnl": -4343.8410253710435,
+          "pnl_pct": -1.1754215938507406,
           "win_rate": 0.0,
-          "trade_count": 723,
+          "trade_count": 876,
           "profitable_sells": 0,
           "losing_sells": 0,
-          "winning_predictions": 241,
-          "losing_predictions": 482
+          "winning_predictions": 292,
+          "losing_predictions": 584
         },
         {
           "rank": 6,
-          "trader": "0x583AF2BD8A25B2E5886176B7D5bfA4D209e5b8d4",
-          "volume": 212812.5808390312,
-          "pnl": -3435.6979380842813,
-          "pnl_pct": -1.614424262202337,
+          "trader": "0x66544aCf5d062e57f84d3dCb032880F9ACb27718",
+          "volume": 225639.63422741086,
+          "pnl": -3619.872040566333,
+          "pnl_pct": -1.6042713652505063,
           "win_rate": 0.0,
-          "trade_count": 91,
+          "trade_count": 108,
           "profitable_sells": 0,
-          "losing_sells": 91,
+          "losing_sells": 108,
           "winning_predictions": 0,
           "losing_predictions": 0
         },
         {
           "rank": 7,
-          "trader": "0x7597540e4AdFa8362cDa673B175f8BdBEA3936de",
-          "volume": 206928.14351082372,
-          "pnl": -3391.506603097553,
-          "pnl_pct": -1.6389779299982723,
+          "trader": "0x583AF2BD8A25B2E5886176B7D5bfA4D209e5b8d4",
+          "volume": 224755.74789040434,
+          "pnl": -3623.085760112723,
+          "pnl_pct": -1.6120102796567484,
           "win_rate": 0.0,
-          "trade_count": 100,
+          "trade_count": 110,
           "profitable_sells": 0,
-          "losing_sells": 100,
+          "losing_sells": 110,
           "winning_predictions": 0,
           "losing_predictions": 0
         },
         {
           "rank": 8,
-          "trader": "0x66544aCf5d062e57f84d3dCb032880F9ACb27718",
-          "volume": 202103.35469158393,
-          "pnl": -3247.274572545752,
-          "pnl_pct": -1.6067395702071325,
+          "trader": "0x7597540e4AdFa8362cDa673B175f8BdBEA3936de",
+          "volume": 220719.73578667062,
+          "pnl": -3608.5938577011016,
+          "pnl_pct": -1.6349212474542234,
           "win_rate": 0.0,
-          "trade_count": 84,
+          "trade_count": 133,
           "profitable_sells": 0,
-          "losing_sells": 84,
+          "losing_sells": 133,
           "winning_predictions": 0,
           "losing_predictions": 0
         },
         {
           "rank": 9,
           "trader": "0x76dF1872D1658B439a044269C20F635D5dDF7296",
-          "volume": 20836.633663366338,
-          "pnl": 155.05366064974817,
-          "pnl_pct": 0.7441396876039232,
+          "volume": 24163.366336633662,
+          "pnl": 106.81213110114629,
+          "pnl_pct": 0.442041599722015,
           "win_rate": 0.0,
-          "trade_count": 4212,
+          "trade_count": 4881,
           "profitable_sells": 0,
           "losing_sells": 0,
-          "winning_predictions": 1404,
-          "losing_predictions": 2808
+          "winning_predictions": 1627,
+          "losing_predictions": 3254
         },
         {
           "rank": 10,
@@ -515,6 +515,19 @@
         },
         {
           "rank": 37,
+          "trader": "0xb5D12e8939B6daAA98B338e5Ad7Ad5250E25f772",
+          "volume": 4290.3861386138615,
+          "pnl": 268.8616162290991,
+          "pnl_pct": 6.266606490481601,
+          "win_rate": 0.0,
+          "trade_count": 326,
+          "profitable_sells": 0,
+          "losing_sells": 0,
+          "winning_predictions": 124,
+          "losing_predictions": 202
+        },
+        {
+          "rank": 38,
           "trader": "0x27EE1b146E40aEa45dbEE377C9cD5e920D9B5263",
           "volume": 4287.61571645383,
           "pnl": -73.15140115731666,
@@ -527,7 +540,7 @@
           "losing_predictions": 0
         },
         {
-          "rank": 38,
+          "rank": 39,
           "trader": "0xf0316F1BA6f8eBa2902B5462859Be55dC4fF9167",
           "volume": 4267.461669250624,
           "pnl": -73.13974875409463,
@@ -540,7 +553,7 @@
           "losing_predictions": 0
         },
         {
-          "rank": 39,
+          "rank": 40,
           "trader": "0x99FB520939F3d9a1B4b970278d8b8C9C5c8b6739",
           "volume": 4252.117617440737,
           "pnl": -76.5580918958807,
@@ -553,33 +566,33 @@
           "losing_predictions": 0
         },
         {
-          "rank": 40,
-          "trader": "0xa7f642899C32bEB8039c387F2ebDDe4149652A08",
-          "volume": 4072.046973214239,
-          "pnl": -15.928203588359809,
-          "pnl_pct": -0.39115962298900014,
-          "win_rate": 0.0,
-          "trade_count": 173,
-          "profitable_sells": 0,
-          "losing_sells": 0,
-          "winning_predictions": 46,
-          "losing_predictions": 127
-        },
-        {
           "rank": 41,
-          "trader": "0xb5D12e8939B6daAA98B338e5Ad7Ad5250E25f772",
-          "volume": 3990.7821782178216,
-          "pnl": 330.76390908284947,
-          "pnl_pct": 8.288197508954497,
+          "trader": "0xc4315d98488a5100026aC645988A09bFeF9d49d3",
+          "volume": 4132.978628948792,
+          "pnl": -439.95309920705023,
+          "pnl_pct": -10.644940095394363,
           "win_rate": 0.0,
-          "trade_count": 299,
+          "trade_count": 1727,
           "profitable_sells": 0,
           "losing_sells": 0,
-          "winning_predictions": 117,
-          "losing_predictions": 182
+          "winning_predictions": 566,
+          "losing_predictions": 1161
         },
         {
           "rank": 42,
+          "trader": "0xa7f642899C32bEB8039c387F2ebDDe4149652A08",
+          "volume": 4081.8590885308627,
+          "pnl": 2.264616922933318,
+          "pnl_pct": 0.0554800367630622,
+          "win_rate": 0.0,
+          "trade_count": 174,
+          "profitable_sells": 0,
+          "losing_sells": 0,
+          "winning_predictions": 47,
+          "losing_predictions": 127
+        },
+        {
+          "rank": 43,
           "trader": "0x1611110d578D50C5Fa8221AE11f6668a3E2A06cA",
           "volume": 3978.8985763955325,
           "pnl": -70.99534300445421,
@@ -592,7 +605,7 @@
           "losing_predictions": 0
         },
         {
-          "rank": 43,
+          "rank": 44,
           "trader": "0xf3D40Bfb4fB9AB1D6977Ef5fCe037192f9E021E4",
           "volume": 3900.2373703073154,
           "pnl": -69.77487365038813,
@@ -603,19 +616,6 @@
           "losing_sells": 118,
           "winning_predictions": 0,
           "losing_predictions": 0
-        },
-        {
-          "rank": 44,
-          "trader": "0xc4315d98488a5100026aC645988A09bFeF9d49d3",
-          "volume": 3750.301055912465,
-          "pnl": -412.63000585544086,
-          "pnl_pct": -11.002583518059621,
-          "win_rate": 0.0,
-          "trade_count": 1510,
-          "profitable_sells": 0,
-          "losing_sells": 0,
-          "winning_predictions": 492,
-          "losing_predictions": 1018
         },
         {
           "rank": 45,
@@ -1347,6 +1347,19 @@
         },
         {
           "rank": 101,
+          "trader": "0xdD1C740902A92DA2E2137a8302d1d76EADCB5666",
+          "volume": 2376.511820705215,
+          "pnl": -480.540497690932,
+          "pnl_pct": -20.220412686537138,
+          "win_rate": 0.0,
+          "trade_count": 125,
+          "profitable_sells": 0,
+          "losing_sells": 0,
+          "winning_predictions": 43,
+          "losing_predictions": 82
+        },
+        {
+          "rank": 102,
           "trader": "0xa8527014208d86a4E60feC76390B78a2F53BcB5f",
           "volume": 2367.4970023161986,
           "pnl": -40.994876035742315,
@@ -1359,7 +1372,7 @@
           "losing_predictions": 0
         },
         {
-          "rank": 102,
+          "rank": 103,
           "trader": "0xFe56582D47355e8D191D91eBf243fc2fB33cf99E",
           "volume": 2367.241746149563,
           "pnl": -39.37249054114854,
@@ -1372,7 +1385,7 @@
           "losing_predictions": 0
         },
         {
-          "rank": 103,
+          "rank": 104,
           "trader": "0x36aEF8cDadB9dc1BB8EdE531640FCa7eB33350FA",
           "volume": 2357.8976357136894,
           "pnl": -42.15693745111735,
@@ -1383,19 +1396,6 @@
           "losing_sells": 76,
           "winning_predictions": 0,
           "losing_predictions": 0
-        },
-        {
-          "rank": 104,
-          "trader": "0xdD1C740902A92DA2E2137a8302d1d76EADCB5666",
-          "volume": 2347.075143493773,
-          "pnl": -489.9845921527169,
-          "pnl_pct": -20.8763913465226,
-          "win_rate": 0.0,
-          "trade_count": 117,
-          "profitable_sells": 0,
-          "losing_sells": 0,
-          "winning_predictions": 41,
-          "losing_predictions": 76
         },
         {
           "rank": 105,
@@ -1841,6 +1841,19 @@
         },
         {
           "rank": 139,
+          "trader": "0x6dDe788c0017059308B4C8c5dbA38964AB3e0dd5",
+          "volume": 2143.4851485148515,
+          "pnl": 65.87372018504773,
+          "pnl_pct": 3.073206279534496,
+          "win_rate": 0.0,
+          "trade_count": 414,
+          "profitable_sells": 0,
+          "losing_sells": 0,
+          "winning_predictions": 168,
+          "losing_predictions": 246
+        },
+        {
+          "rank": 140,
           "trader": "0x36bacA6Eca6E99e298D2c626b4fEFcDdF778755D",
           "volume": 2138.933061907618,
           "pnl": -37.83815246677599,
@@ -1853,7 +1866,7 @@
           "losing_predictions": 0
         },
         {
-          "rank": 140,
+          "rank": 141,
           "trader": "0x30b8a82a5FFB73a437Ea8A3eFBfC48F139703088",
           "volume": 2130.7288476311555,
           "pnl": -39.20025260067359,
@@ -1866,7 +1879,7 @@
           "losing_predictions": 0
         },
         {
-          "rank": 141,
+          "rank": 142,
           "trader": "0x6E6e48CcCBcc16211cB3AbAE7C44c56c3Ed6B9F6",
           "volume": 2129.198660433089,
           "pnl": -38.544921343072275,
@@ -1879,7 +1892,7 @@
           "losing_predictions": 0
         },
         {
-          "rank": 142,
+          "rank": 143,
           "trader": "0x5DE87c4E3F5a1e55064FD7A30E4A6D229c93182E",
           "volume": 2111.021900540269,
           "pnl": -38.77740535627504,
@@ -1892,7 +1905,7 @@
           "losing_predictions": 0
         },
         {
-          "rank": 143,
+          "rank": 144,
           "trader": "0x711aA2861c72D50Db9afBF6b8c807Be7D467e3A0",
           "volume": 2099.446356548788,
           "pnl": -37.306214824643696,
@@ -1905,7 +1918,7 @@
           "losing_predictions": 0
         },
         {
-          "rank": 144,
+          "rank": 145,
           "trader": "0x7F9CF3d263Fd4B1319c0fc5B4d48bCDb353800b5",
           "volume": 2099.339763909634,
           "pnl": -36.60783001458574,
@@ -1918,7 +1931,7 @@
           "losing_predictions": 0
         },
         {
-          "rank": 145,
+          "rank": 146,
           "trader": "0xF970C59Cb5C8DEeBc6de332904E99e7726A8209D",
           "volume": 2099.036996441899,
           "pnl": -36.93801733376194,
@@ -1931,7 +1944,7 @@
           "losing_predictions": 0
         },
         {
-          "rank": 146,
+          "rank": 147,
           "trader": "0x1570816C02304b8F44A87d3Ad7a1c9c00160ff86",
           "volume": 2099.0189077832806,
           "pnl": -36.88624025965766,
@@ -1944,7 +1957,7 @@
           "losing_predictions": 0
         },
         {
-          "rank": 147,
+          "rank": 148,
           "trader": "0xD52C80A21BA98b10cfF9fca1fFAbF0aDa3edab02",
           "volume": 2098.8789938349937,
           "pnl": -43.255754448656184,
@@ -1957,7 +1970,7 @@
           "losing_predictions": 0
         },
         {
-          "rank": 148,
+          "rank": 149,
           "trader": "0x47e7B9A2B21339Fa3F2F8Cac297DFdC3B1D05966",
           "volume": 2081.5637991342523,
           "pnl": -38.303351220783,
@@ -1970,7 +1983,7 @@
           "losing_predictions": 0
         },
         {
-          "rank": 149,
+          "rank": 150,
           "trader": "0x0996b2FAb1aE69D3f46359306ac7C58828eBC431",
           "volume": 2081.35408893072,
           "pnl": -38.69154140709971,
@@ -1983,7 +1996,7 @@
           "losing_predictions": 0
         },
         {
-          "rank": 150,
+          "rank": 151,
           "trader": "0x99b676BEBb080B8b8048B72C7b49B570CD7886B8",
           "volume": 2079.2149697822897,
           "pnl": -36.36776697721177,
@@ -1996,7 +2009,7 @@
           "losing_predictions": 0
         },
         {
-          "rank": 151,
+          "rank": 152,
           "trader": "0x5Ca02EA93df8DC949a2D2187a9eE10c90B9b743D",
           "volume": 2069.2440582826916,
           "pnl": -40.93834298757818,
@@ -2007,19 +2020,6 @@
           "losing_sells": 67,
           "winning_predictions": 0,
           "losing_predictions": 0
-        },
-        {
-          "rank": 152,
-          "trader": "0x6dDe788c0017059308B4C8c5dbA38964AB3e0dd5",
-          "volume": 2066.7227722772277,
-          "pnl": 86.59159710289278,
-          "pnl_pct": 4.189802244617523,
-          "win_rate": 0.0,
-          "trade_count": 386,
-          "profitable_sells": 0,
-          "losing_sells": 0,
-          "winning_predictions": 160,
-          "losing_predictions": 226
         },
         {
           "rank": 153,
@@ -2062,6 +2062,19 @@
         },
         {
           "rank": 156,
+          "trader": "0xCB2dC3D2acC16DE9df7c01a5E51100895E6c8877",
+          "volume": 2035.8910891089108,
+          "pnl": 90.83263987945404,
+          "pnl_pct": 4.461566749094155,
+          "win_rate": 0.0,
+          "trade_count": 155,
+          "profitable_sells": 0,
+          "losing_sells": 0,
+          "winning_predictions": 56,
+          "losing_predictions": 99
+        },
+        {
+          "rank": 157,
           "trader": "0xdDb9C172641A14B9eFb1E33631e97B677679Bb10",
           "volume": 2029.8523585142345,
           "pnl": -40.08251767680779,
@@ -2074,7 +2087,7 @@
           "losing_predictions": 0
         },
         {
-          "rank": 157,
+          "rank": 158,
           "trader": "0xA73e01a891ba015d8135Af110D487FA55C0a8C73",
           "volume": 2029.790547863214,
           "pnl": -38.78893633965283,
@@ -2087,7 +2100,7 @@
           "losing_predictions": 0
         },
         {
-          "rank": 158,
+          "rank": 159,
           "trader": "0xCC89179dC986F90c142620f1176a1213e64d530b",
           "volume": 2019.8504595705497,
           "pnl": -35.40933497426376,
@@ -2100,7 +2113,7 @@
           "losing_predictions": 0
         },
         {
-          "rank": 159,
+          "rank": 160,
           "trader": "0xa6eb164c605cE916769A42CfecAd214c50711Ce2",
           "volume": 2019.8197668739926,
           "pnl": -35.67089476871469,
@@ -2113,7 +2126,7 @@
           "losing_predictions": 0
         },
         {
-          "rank": 160,
+          "rank": 161,
           "trader": "0x4B07F6Ff6f5544b50E42398181102113E523c1FF",
           "volume": 2013.103425592475,
           "pnl": -37.218952975593176,
@@ -2126,7 +2139,7 @@
           "losing_predictions": 0
         },
         {
-          "rank": 161,
+          "rank": 162,
           "trader": "0x4A36F61013e37DA3772c621eD31399117DD10c75",
           "volume": 2009.799242364354,
           "pnl": -35.32702852038269,
@@ -2139,7 +2152,7 @@
           "losing_predictions": 0
         },
         {
-          "rank": 162,
+          "rank": 163,
           "trader": "0x4d524cD1458EF1FB308cdeA43b089C50D35420b0",
           "volume": 2009.7876199475588,
           "pnl": -35.37856590150432,
@@ -2152,7 +2165,7 @@
           "losing_predictions": 0
         },
         {
-          "rank": 163,
+          "rank": 164,
           "trader": "0x72374fd6B24320715357C0d7826A9f1F296942B6",
           "volume": 2002.4402627143386,
           "pnl": -36.985094673868254,
@@ -2165,7 +2178,7 @@
           "losing_predictions": 0
         },
         {
-          "rank": 164,
+          "rank": 165,
           "trader": "0x4c0682D9b04a42eD46191a1014277231ead639AD",
           "volume": 1990.3193676561903,
           "pnl": -39.33763703225286,
@@ -2178,7 +2191,7 @@
           "losing_predictions": 0
         },
         {
-          "rank": 165,
+          "rank": 166,
           "trader": "0xc805aFB8c7200c6A1fCa7b27Ec461ffffb7Ac3Ca",
           "volume": 1989.9252556216632,
           "pnl": -33.74771768224904,
@@ -2191,7 +2204,7 @@
           "losing_predictions": 0
         },
         {
-          "rank": 166,
+          "rank": 167,
           "trader": "0x788Ca24Cc2Ee5eC6155629dEec73fFA99cA20a8e",
           "volume": 1989.4813897436975,
           "pnl": -38.986128449766184,
@@ -2204,7 +2217,7 @@
           "losing_predictions": 0
         },
         {
-          "rank": 167,
+          "rank": 168,
           "trader": "0x8B06A025958B3BF36B649c043F23E06Eeb424B1e",
           "volume": 1982.3093080076944,
           "pnl": -37.63137091086235,
@@ -2217,7 +2230,7 @@
           "losing_predictions": 0
         },
         {
-          "rank": 168,
+          "rank": 169,
           "trader": "0xc9B7660f77cd96923BE4c99C12d529c95A48B52d",
           "volume": 1979.2509027908875,
           "pnl": -38.638292332249605,
@@ -2230,7 +2243,7 @@
           "losing_predictions": 0
         },
         {
-          "rank": 169,
+          "rank": 170,
           "trader": "0x05b8a199EC92f756716c9D60364a59Dfc6f8bd57",
           "volume": 1959.9141623578855,
           "pnl": -39.56807311923639,
@@ -2243,7 +2256,20 @@
           "losing_predictions": 0
         },
         {
-          "rank": 170,
+          "rank": 171,
+          "trader": "0x658446986EcDc95d1AdB8711F9a43647454D87Cd",
+          "volume": 1955.3465346534654,
+          "pnl": -25.654799402692092,
+          "pnl_pct": -1.3120333888662217,
+          "win_rate": 0.0,
+          "trade_count": 163,
+          "profitable_sells": 0,
+          "losing_sells": 0,
+          "winning_predictions": 71,
+          "losing_predictions": 92
+        },
+        {
+          "rank": 172,
           "trader": "0xA15E010CE9E7b02308CcAaf6661a996F489Fd5C1",
           "volume": 1952.3443025835384,
           "pnl": -37.01841262657873,
@@ -2256,7 +2282,7 @@
           "losing_predictions": 0
         },
         {
-          "rank": 171,
+          "rank": 173,
           "trader": "0x8fd84112054A37E93B6206502aa1D627527fa29D",
           "volume": 1944.113170043343,
           "pnl": -35.84608919246342,
@@ -2269,7 +2295,7 @@
           "losing_predictions": 0
         },
         {
-          "rank": 172,
+          "rank": 174,
           "trader": "0x81918a44c121EA052CCBB3e2534d90F75a23b00E",
           "volume": 1943.4023844171309,
           "pnl": -35.95461108170133,
@@ -2282,7 +2308,7 @@
           "losing_predictions": 0
         },
         {
-          "rank": 173,
+          "rank": 175,
           "trader": "0x689C96b820C5b57A6762C794eCFDc1931CedFCf5",
           "volume": 1939.9591761537404,
           "pnl": -33.46837004234921,
@@ -2295,20 +2321,7 @@
           "losing_predictions": 0
         },
         {
-          "rank": 174,
-          "trader": "0xCB2dC3D2acC16DE9df7c01a5E51100895E6c8877",
-          "volume": 1912.9405940594058,
-          "pnl": 132.5037517245367,
-          "pnl_pct": 6.926704997323186,
-          "win_rate": 0.0,
-          "trade_count": 135,
-          "profitable_sells": 0,
-          "losing_sells": 0,
-          "winning_predictions": 50,
-          "losing_predictions": 85
-        },
-        {
-          "rank": 175,
+          "rank": 176,
           "trader": "0x0c6e146D8C95a1f1651cf846B6d93283e8BAE3D1",
           "volume": 1910.0632006805017,
           "pnl": -38.39921365381339,
@@ -2321,7 +2334,20 @@
           "losing_predictions": 0
         },
         {
-          "rank": 176,
+          "rank": 177,
+          "trader": "0xE5321219E9ef6F01c3557886dD9b95ade74C2cBE",
+          "volume": 1906.8698949102832,
+          "pnl": -244.11672535964493,
+          "pnl_pct": -12.80196021822089,
+          "win_rate": 0.0,
+          "trade_count": 392,
+          "profitable_sells": 0,
+          "losing_sells": 0,
+          "winning_predictions": 147,
+          "losing_predictions": 245
+        },
+        {
+          "rank": 178,
           "trader": "0x233634902A78907819462e2bd9005C26186263FE",
           "volume": 1900.7474079674498,
           "pnl": -37.662843527170196,
@@ -2334,7 +2360,7 @@
           "losing_predictions": 0
         },
         {
-          "rank": 177,
+          "rank": 179,
           "trader": "0x2275afcf5a327c70F2489D3252A751295a4aB54c",
           "volume": 1900.4662125636314,
           "pnl": -34.42645356286812,
@@ -2347,20 +2373,20 @@
           "losing_predictions": 0
         },
         {
-          "rank": 178,
-          "trader": "0xE5321219E9ef6F01c3557886dD9b95ade74C2cBE",
-          "volume": 1889.1384187923743,
-          "pnl": -238.58550546089265,
-          "pnl_pct": -12.62932896221589,
+          "rank": 180,
+          "trader": "0x4E97f9Bc1338fBC0c00Bb83D26D4f9A520beCCb7",
+          "volume": 1886.970297029703,
+          "pnl": 42.41263189821453,
+          "pnl_pct": 2.2476576321830097,
           "win_rate": 0.0,
-          "trade_count": 373,
+          "trade_count": 160,
           "profitable_sells": 0,
           "losing_sells": 0,
-          "winning_predictions": 141,
-          "losing_predictions": 232
+          "winning_predictions": 59,
+          "losing_predictions": 101
         },
         {
-          "rank": 179,
+          "rank": 181,
           "trader": "0x9b7f43b8FB98e2f5eE1a96812969777b99894ec6",
           "volume": 1880.4970548162971,
           "pnl": -38.17748839897065,
@@ -2373,7 +2399,7 @@
           "losing_predictions": 0
         },
         {
-          "rank": 180,
+          "rank": 182,
           "trader": "0x30303d30bf11E79BC2e29A158c9832E95dA117F1",
           "volume": 1871.0130941028235,
           "pnl": -33.896831249764006,
@@ -2386,7 +2412,7 @@
           "losing_predictions": 0
         },
         {
-          "rank": 181,
+          "rank": 183,
           "trader": "0x3c2721502aAfa83E253ef118d74cb8502Fb5dF21",
           "volume": 1870.8326092238929,
           "pnl": -37.75606093655633,
@@ -2399,7 +2425,7 @@
           "losing_predictions": 0
         },
         {
-          "rank": 182,
+          "rank": 184,
           "trader": "0xe399407Ff43E6FC98e86635249217E797AAf761A",
           "volume": 1870.6492644820141,
           "pnl": -37.89039821037352,
@@ -2412,7 +2438,7 @@
           "losing_predictions": 0
         },
         {
-          "rank": 183,
+          "rank": 185,
           "trader": "0x70200a3864bF2221Fa433AD32ef3Bf6cEC7a6f38",
           "volume": 1870.4688331392483,
           "pnl": -33.755553845481714,
@@ -2425,20 +2451,20 @@
           "losing_predictions": 0
         },
         {
-          "rank": 184,
-          "trader": "0x658446986EcDc95d1AdB8711F9a43647454D87Cd",
-          "volume": 1866.1881188118812,
-          "pnl": -36.67179004060028,
-          "pnl_pct": -1.9650639542141966,
+          "rank": 186,
+          "trader": "0xC9A3C13Da7bb9f84c2BaC74bFbBb576440b6df01",
+          "volume": 1861.8118811881188,
+          "pnl": -155.6674005918812,
+          "pnl_pct": -8.361070318905783,
           "win_rate": 0.0,
-          "trade_count": 145,
+          "trade_count": 163,
           "profitable_sells": 0,
           "losing_sells": 0,
-          "winning_predictions": 63,
-          "losing_predictions": 82
+          "winning_predictions": 56,
+          "losing_predictions": 107
         },
         {
-          "rank": 185,
+          "rank": 187,
           "trader": "0x84f810176fCDa95ECb739e4A8321596563219603",
           "volume": 1840.772616572311,
           "pnl": -37.57607628229689,
@@ -2451,7 +2477,7 @@
           "losing_predictions": 0
         },
         {
-          "rank": 186,
+          "rank": 188,
           "trader": "0x5392c238BE997848D34FccF7d3554724616aeAA0",
           "volume": 1830.8186320509146,
           "pnl": -32.87889175258578,
@@ -2464,7 +2490,7 @@
           "losing_predictions": 0
         },
         {
-          "rank": 187,
+          "rank": 189,
           "trader": "0xC7536383AF50A1f4c5a6F263A6276e62aafE1CbB",
           "volume": 1830.6701425230303,
           "pnl": -36.68941762992338,
@@ -2477,7 +2503,7 @@
           "losing_predictions": 0
         },
         {
-          "rank": 188,
+          "rank": 190,
           "trader": "0x36701062242065957d9d393c1e9A3E092Cb6802d",
           "volume": 1830.6135159738467,
           "pnl": -31.232472270554045,
@@ -2490,7 +2516,7 @@
           "losing_predictions": 0
         },
         {
-          "rank": 189,
+          "rank": 191,
           "trader": "0xa505d11E577de016f56588e1c7F93bC8dfE8C19A",
           "volume": 1826.8112821790342,
           "pnl": -33.31073988647611,
@@ -2503,7 +2529,7 @@
           "losing_predictions": 0
         },
         {
-          "rank": 190,
+          "rank": 192,
           "trader": "0x6496e8C3B23176A53fF54fbca865Cba749778592",
           "volume": 1815.4421168331223,
           "pnl": -34.72081506244427,
@@ -2516,7 +2542,7 @@
           "losing_predictions": 0
         },
         {
-          "rank": 191,
+          "rank": 193,
           "trader": "0xd596f87DaF1953E63BF8D51ab6b0F121a8a351f7",
           "volume": 1810.745097758973,
           "pnl": -37.25561407867541,
@@ -2529,20 +2555,7 @@
           "losing_predictions": 0
         },
         {
-          "rank": 192,
-          "trader": "0x4E97f9Bc1338fBC0c00Bb83D26D4f9A520beCCb7",
-          "volume": 1800.7029702970297,
-          "pnl": 62.74215727460854,
-          "pnl_pct": 3.4843146432006544,
-          "win_rate": 0.0,
-          "trade_count": 139,
-          "profitable_sells": 0,
-          "losing_sells": 0,
-          "winning_predictions": 52,
-          "losing_predictions": 87
-        },
-        {
-          "rank": 193,
+          "rank": 194,
           "trader": "0x0BfCCb70fc789fB282F3f5207AFD7B27f33CA86E",
           "volume": 1791.090698948226,
           "pnl": -36.465869168499424,
@@ -2555,7 +2568,7 @@
           "losing_predictions": 0
         },
         {
-          "rank": 194,
+          "rank": 195,
           "trader": "0x47cbdCa73cb68537d45f32EF317fd558327E502B",
           "volume": 1790.449637294306,
           "pnl": -32.202344779805266,
@@ -2568,7 +2581,7 @@
           "losing_predictions": 0
         },
         {
-          "rank": 195,
+          "rank": 196,
           "trader": "0xBD50A3151070c39a081D362D2794EF3E8Ad77Dde",
           "volume": 1777.0006679202872,
           "pnl": -33.15224327549616,
@@ -2581,7 +2594,7 @@
           "losing_predictions": 0
         },
         {
-          "rank": 196,
+          "rank": 197,
           "trader": "0xF282735Be51555FE03F6d7564522973bb5804DfC",
           "volume": 1776.7485267044294,
           "pnl": -33.19047268345541,
@@ -2594,7 +2607,7 @@
           "losing_predictions": 0
         },
         {
-          "rank": 197,
+          "rank": 198,
           "trader": "0x199Eb972DBe4F5060b505cDb46932488206caEBD",
           "volume": 1776.2619074317065,
           "pnl": -33.81085120074404,
@@ -2605,19 +2618,6 @@
           "losing_sells": 60,
           "winning_predictions": 0,
           "losing_predictions": 0
-        },
-        {
-          "rank": 198,
-          "trader": "0xC9A3C13Da7bb9f84c2BaC74bFbBb576440b6df01",
-          "volume": 1761.4059405940593,
-          "pnl": -123.32180602818492,
-          "pnl_pct": -7.001327927087203,
-          "win_rate": 0.0,
-          "trade_count": 141,
-          "profitable_sells": 0,
-          "losing_sells": 0,
-          "winning_predictions": 50,
-          "losing_predictions": 91
         },
         {
           "rank": 199,
@@ -2648,9 +2648,9 @@
       ],
       "aggregate": {
         "complete": true,
-        "scanned_traders": 1122,
-        "total_traders": 1122,
-        "total_volume": 3687992.7915281495,
+        "scanned_traders": 1157,
+        "total_traders": 1157,
+        "total_volume": 3887206.243871533,
         "mm": {
           "count": 0,
           "volume": 0.0,
@@ -2675,9 +2675,9 @@
           }
         },
         "retail": {
-          "count": 1113,
-          "volume": 803914.0788233439,
-          "share_pct": 21.79814669567821,
+          "count": 1148,
+          "volume": 807065.7596304152,
+          "share_pct": 20.762102883087667,
           "top": {
             "trader": "0xeF3a66E85750fa1E90BeD474976A610F6b17b4C4",
             "volume": 18092.35099812677,
@@ -2686,70 +2686,70 @@
         },
         "agent": {
           "count": 3,
-          "volume": 621844.0790414389,
-          "share_pct": 16.861314926371445,
+          "volume": 671115.1179044858,
+          "share_pct": 17.26471598882998,
           "addresses": [
+            {
+              "address": "0x66544aCf5d062e57f84d3dCb032880F9ACb27718",
+              "id": "codex",
+              "label": "codex",
+              "volume": 225639.634227,
+              "rank": 6
+            },
             {
               "address": "0x583AF2BD8A25B2E5886176B7D5bfA4D209e5b8d4",
               "id": "grok",
               "label": "grok",
-              "volume": 212812.580839,
-              "rank": 6
+              "volume": 224755.74789,
+              "rank": 7
             },
             {
               "address": "0x7597540e4AdFa8362cDa673B175f8BdBEA3936de",
               "id": "claude",
               "label": "claude",
-              "volume": 206928.143511,
-              "rank": 7
-            },
-            {
-              "address": "0x66544aCf5d062e57f84d3dCb032880F9ACb27718",
-              "id": "codex",
-              "label": "codex",
-              "volume": 202103.354692,
+              "volume": 220719.735787,
               "rank": 8
             }
           ]
         },
         "seed": {
           "count": 6,
-          "volume": 2262234.6336633665,
-          "share_pct": 61.34053837795034,
+          "volume": 2409025.3663366335,
+          "share_pct": 61.9731811280824,
           "addresses": [
             {
               "address": "0x28AeDAF59D20903C51989DcC94BE57b99b0784b3",
-              "volume": 530726.0,
+              "volume": 570224.0,
               "rank": 1,
               "listed_tier": "B"
             },
             {
               "address": "0xD620a91E47a31CEfAe93dD761a271Cecbe6eCcD0",
-              "volume": 507118.0,
+              "volume": 537082.0,
               "rank": 2,
               "listed_tier": "B"
             },
             {
               "address": "0xD1D6872BD75cFB0C221D69055D67035A627d341C",
-              "volume": 429938.0,
+              "volume": 456270.0,
               "rank": 3,
               "listed_tier": "B"
             },
             {
               "address": "0xEaFaF83FA2fBe239bb01962471cBD05789714e09",
-              "volume": 426760.0,
+              "volume": 451730.0,
               "rank": 4,
               "listed_tier": "B"
             },
             {
               "address": "0xcfc3e5bA5F8432912A369Dc1e04733e5485Fc7e6",
-              "volume": 346856.0,
+              "volume": 369556.0,
               "rank": 5,
               "listed_tier": "B"
             },
             {
               "address": "0x76dF1872D1658B439a044269C20F635D5dDF7296",
-              "volume": 20836.633663,
+              "volume": 24163.366337,
               "rank": 9,
               "listed_tier": "A"
             }
@@ -2759,125 +2759,125 @@
     },
     "7d": {
       "period": "7d",
-      "total_traders": 6478,
+      "total_traders": 6506,
       "returned": 200,
       "rows": [
         {
           "rank": 1,
           "trader": "0xD1D6872BD75cFB0C221D69055D67035A627d341C",
-          "volume": 6759617.125,
-          "pnl": -61437.94957858933,
-          "pnl_pct": -0.9088968863541858,
+          "volume": 6785949.125,
+          "pnl": -61520.61395720639,
+          "pnl_pct": -0.906588198997239,
           "win_rate": 0.0,
-          "trade_count": 9963,
+          "trade_count": 10137,
           "profitable_sells": 0,
           "losing_sells": 0,
-          "winning_predictions": 3321,
-          "losing_predictions": 6642
+          "winning_predictions": 3379,
+          "losing_predictions": 6758
         },
         {
           "rank": 2,
           "trader": "0x28AeDAF59D20903C51989DcC94BE57b99b0784b3",
-          "volume": 6588584.875,
-          "pnl": -56983.27525247983,
-          "pnl_pct": -0.8648788219864865,
+          "volume": 6628082.875,
+          "pnl": -57262.64313859774,
+          "pnl_pct": -0.8639397578232264,
           "win_rate": 0.0,
-          "trade_count": 10728,
+          "trade_count": 10989,
           "profitable_sells": 0,
           "losing_sells": 0,
-          "winning_predictions": 3576,
-          "losing_predictions": 7152
+          "winning_predictions": 3663,
+          "losing_predictions": 7326
         },
         {
           "rank": 3,
           "trader": "0xEaFaF83FA2fBe239bb01962471cBD05789714e09",
-          "volume": 6157995.25,
-          "pnl": -59095.30516541388,
-          "pnl_pct": -0.959651684781892,
+          "volume": 6182965.25,
+          "pnl": -59207.60000099972,
+          "pnl_pct": -0.9575923138335563,
           "win_rate": 0.0,
-          "trade_count": 9546,
+          "trade_count": 9711,
           "profitable_sells": 0,
           "losing_sells": 0,
-          "winning_predictions": 3182,
-          "losing_predictions": 6364
+          "winning_predictions": 3237,
+          "losing_predictions": 6474
         },
         {
           "rank": 4,
           "trader": "0xD620a91E47a31CEfAe93dD761a271Cecbe6eCcD0",
-          "volume": 6030196.5,
-          "pnl": -59476.788442310724,
-          "pnl_pct": -0.9863159258957934,
+          "volume": 6060160.5,
+          "pnl": -59820.67825942969,
+          "pnl_pct": -0.9871137614165447,
           "win_rate": 0.0,
-          "trade_count": 9981,
+          "trade_count": 10176,
           "profitable_sells": 0,
           "losing_sells": 0,
-          "winning_predictions": 3327,
-          "losing_predictions": 6654
+          "winning_predictions": 3392,
+          "losing_predictions": 6784
         },
         {
           "rank": 5,
           "trader": "0xcfc3e5bA5F8432912A369Dc1e04733e5485Fc7e6",
-          "volume": 5678243.625,
-          "pnl": -56091.19814672019,
-          "pnl_pct": -0.9878265507975662,
+          "volume": 5700943.625,
+          "pnl": -56317.06654200488,
+          "pnl_pct": -0.9878551735723379,
           "win_rate": 0.0,
-          "trade_count": 7836,
+          "trade_count": 7989,
           "profitable_sells": 0,
           "losing_sells": 0,
-          "winning_predictions": 2612,
-          "losing_predictions": 5224
+          "winning_predictions": 2663,
+          "losing_predictions": 5326
         },
         {
           "rank": 6,
           "trader": "0x66544aCf5d062e57f84d3dCb032880F9ACb27718",
-          "volume": 1763779.252837757,
-          "pnl": -37230.31586582531,
-          "pnl_pct": -2.110826272954803,
+          "volume": 1787315.532373584,
+          "pnl": -37602.913333845885,
+          "pnl_pct": -2.1038766044800497,
           "win_rate": 0.0,
-          "trade_count": 851,
+          "trade_count": 875,
           "profitable_sells": 0,
-          "losing_sells": 851,
+          "losing_sells": 875,
           "winning_predictions": 0,
           "losing_predictions": 0
         },
         {
           "rank": 7,
           "trader": "0x583AF2BD8A25B2E5886176B7D5bfA4D209e5b8d4",
-          "volume": 1737255.585923726,
-          "pnl": -37706.27171443695,
-          "pnl_pct": -2.1704504518480476,
+          "volume": 1749198.752975099,
+          "pnl": -37893.6595364654,
+          "pnl_pct": -2.1663438458331004,
           "win_rate": 0.0,
-          "trade_count": 757,
+          "trade_count": 776,
           "profitable_sells": 0,
-          "losing_sells": 757,
+          "losing_sells": 776,
           "winning_predictions": 0,
           "losing_predictions": 0
         },
         {
           "rank": 8,
           "trader": "0x7597540e4AdFa8362cDa673B175f8BdBEA3936de",
-          "volume": 1721417.4569407254,
-          "pnl": -37666.55298822996,
-          "pnl_pct": -2.188112641495476,
+          "volume": 1735209.0492165724,
+          "pnl": -37883.640242833506,
+          "pnl_pct": -2.1832320584045797,
           "win_rate": 0.0,
-          "trade_count": 865,
+          "trade_count": 898,
           "profitable_sells": 0,
-          "losing_sells": 865,
+          "losing_sells": 898,
           "winning_predictions": 0,
           "losing_predictions": 0
         },
         {
           "rank": 9,
           "trader": "0x76dF1872D1658B439a044269C20F635D5dDF7296",
-          "volume": 173428.87093038092,
-          "pnl": -1141.7438291434116,
-          "pnl_pct": -0.6583355026290512,
+          "volume": 176755.60360364825,
+          "pnl": -1189.9853586920135,
+          "pnl_pct": -0.6732376990776501,
           "win_rate": 0.0,
-          "trade_count": 35034,
+          "trade_count": 35703,
           "profitable_sells": 0,
           "losing_sells": 0,
-          "winning_predictions": 11678,
-          "losing_predictions": 23356
+          "winning_predictions": 11901,
+          "losing_predictions": 23802
         },
         {
           "rank": 10,
@@ -5366,8 +5366,8 @@
       "aggregate": {
         "complete": true,
         "scanned_traders": 5000,
-        "total_traders": 6478,
-        "total_volume": 70318418.33394328,
+        "total_traders": 6506,
+        "total_volume": 70517492.00480248,
         "mm": {
           "count": 0,
           "volume": 0.0,
@@ -5393,8 +5393,8 @@
         },
         "retail": {
           "count": 4991,
-          "volume": 33707899.792309955,
-          "share_pct": 47.93608927924205,
+          "volume": 33710911.69163293,
+          "share_pct": 47.805034939894206,
           "top": {
             "trader": "0xB79425a1f40C27ef31991c71aA1601ec5E8B3673",
             "volume": 76432.23918646577,
@@ -5403,70 +5403,70 @@
         },
         "agent": {
           "count": 3,
-          "volume": 5222452.295702209,
-          "share_pct": 7.426862576602193,
+          "volume": 5271723.334565256,
+          "share_pct": 7.475766912138954,
           "addresses": [
             {
               "address": "0x66544aCf5d062e57f84d3dCb032880F9ACb27718",
               "id": "codex",
               "label": "codex",
-              "volume": 1763779.252838,
+              "volume": 1787315.532374,
               "rank": 6
             },
             {
               "address": "0x583AF2BD8A25B2E5886176B7D5bfA4D209e5b8d4",
               "id": "grok",
               "label": "grok",
-              "volume": 1737255.585924,
+              "volume": 1749198.752975,
               "rank": 7
             },
             {
               "address": "0x7597540e4AdFa8362cDa673B175f8BdBEA3936de",
               "id": "claude",
               "label": "claude",
-              "volume": 1721417.456941,
+              "volume": 1735209.049217,
               "rank": 8
             }
           ]
         },
         "seed": {
           "count": 6,
-          "volume": 31388066.24593038,
-          "share_pct": 44.637048144154726,
+          "volume": 31534856.97860365,
+          "share_pct": 44.719198147965926,
           "addresses": [
             {
               "address": "0xD1D6872BD75cFB0C221D69055D67035A627d341C",
-              "volume": 6759617.125,
+              "volume": 6785949.125,
               "rank": 1,
               "listed_tier": "B"
             },
             {
               "address": "0x28AeDAF59D20903C51989DcC94BE57b99b0784b3",
-              "volume": 6588584.875,
+              "volume": 6628082.875,
               "rank": 2,
               "listed_tier": "B"
             },
             {
               "address": "0xEaFaF83FA2fBe239bb01962471cBD05789714e09",
-              "volume": 6157995.25,
+              "volume": 6182965.25,
               "rank": 3,
               "listed_tier": "B"
             },
             {
               "address": "0xD620a91E47a31CEfAe93dD761a271Cecbe6eCcD0",
-              "volume": 6030196.5,
+              "volume": 6060160.5,
               "rank": 4,
               "listed_tier": "B"
             },
             {
               "address": "0xcfc3e5bA5F8432912A369Dc1e04733e5485Fc7e6",
-              "volume": 5678243.625,
+              "volume": 5700943.625,
               "rank": 5,
               "listed_tier": "B"
             },
             {
               "address": "0x76dF1872D1658B439a044269C20F635D5dDF7296",
-              "volume": 173428.87093,
+              "volume": 176755.603604,
               "rank": 9,
               "listed_tier": "A"
             }
@@ -5476,123 +5476,123 @@
     },
     "30d": {
       "period": "30d",
-      "total_traders": 7913,
+      "total_traders": 7941,
       "returned": 200,
       "rows": [
         {
           "rank": 1,
           "trader": "0x76dF1872D1658B439a044269C20F635D5dDF7296",
-          "volume": 37407851.64320761,
-          "pnl": -347935.7653855175,
-          "pnl_pct": -0.9301142677320645,
+          "volume": 37411178.375880875,
+          "pnl": -347984.0069150661,
+          "pnl_pct": -0.9301605082277031,
           "win_rate": 0.0,
-          "trade_count": 96888,
+          "trade_count": 97557,
           "profitable_sells": 0,
           "losing_sells": 0,
-          "winning_predictions": 32298,
-          "losing_predictions": 64590
+          "winning_predictions": 32521,
+          "losing_predictions": 65036
         },
         {
           "rank": 2,
           "trader": "0xD1D6872BD75cFB0C221D69055D67035A627d341C",
-          "volume": 22760375.52,
-          "pnl": -211213.5943941028,
-          "pnl_pct": -0.9279881793185055,
+          "volume": 22786707.52,
+          "pnl": -211296.25877271988,
+          "pnl_pct": -0.927278583741263,
           "win_rate": 0.0,
-          "trade_count": 33468,
+          "trade_count": 33642,
           "profitable_sells": 0,
           "losing_sells": 0,
-          "winning_predictions": 11157,
-          "losing_predictions": 22311
+          "winning_predictions": 11215,
+          "losing_predictions": 22427
         },
         {
           "rank": 3,
           "trader": "0xEaFaF83FA2fBe239bb01962471cBD05789714e09",
-          "volume": 22299270.065,
-          "pnl": -203842.50858712604,
-          "pnl_pct": -0.9141218882633683,
+          "volume": 22324240.065,
+          "pnl": -203954.80342271188,
+          "pnl_pct": -0.9136024466179824,
           "win_rate": 0.0,
-          "trade_count": 33714,
+          "trade_count": 33879,
           "profitable_sells": 0,
           "losing_sells": 0,
-          "winning_predictions": 11240,
-          "losing_predictions": 22474
+          "winning_predictions": 11295,
+          "losing_predictions": 22584
         },
         {
           "rank": 4,
           "trader": "0x28AeDAF59D20903C51989DcC94BE57b99b0784b3",
-          "volume": 20906541.455,
-          "pnl": -191187.39194146515,
-          "pnl_pct": -0.914485986852411,
+          "volume": 20946039.455,
+          "pnl": -191466.75982758307,
+          "pnl_pct": -0.9140952887008829,
           "win_rate": 0.0,
-          "trade_count": 33489,
+          "trade_count": 33750,
           "profitable_sells": 0,
           "losing_sells": 0,
-          "winning_predictions": 11163,
-          "losing_predictions": 22326
+          "winning_predictions": 11250,
+          "losing_predictions": 22500
         },
         {
           "rank": 5,
           "trader": "0xD620a91E47a31CEfAe93dD761a271Cecbe6eCcD0",
-          "volume": 20575845.61,
-          "pnl": -206562.898909326,
-          "pnl_pct": -1.0039096464105224,
+          "volume": 20605809.61,
+          "pnl": -206906.78872644497,
+          "pnl_pct": -1.0041187055617222,
           "win_rate": 0.0,
-          "trade_count": 32418,
+          "trade_count": 32613,
           "profitable_sells": 0,
           "losing_sells": 0,
-          "winning_predictions": 10806,
-          "losing_predictions": 21612
+          "winning_predictions": 10871,
+          "losing_predictions": 21742
         },
         {
           "rank": 6,
           "trader": "0xcfc3e5bA5F8432912A369Dc1e04733e5485Fc7e6",
-          "volume": 20258555.845,
-          "pnl": -199248.98643419603,
-          "pnl_pct": -0.9835300598851549,
+          "volume": 20281255.845,
+          "pnl": -199474.85482948073,
+          "pnl_pct": -0.9835429144722212,
           "win_rate": 0.0,
-          "trade_count": 29226,
+          "trade_count": 29379,
           "profitable_sells": 0,
           "losing_sells": 0,
-          "winning_predictions": 9742,
-          "losing_predictions": 19484
+          "winning_predictions": 9793,
+          "losing_predictions": 19586
         },
         {
           "rank": 7,
           "trader": "0x66544aCf5d062e57f84d3dCb032880F9ACb27718",
-          "volume": 7919341.552670282,
-          "pnl": -264556.50930113444,
-          "pnl_pct": -3.340637697485468,
+          "volume": 7942877.83220611,
+          "pnl": -264929.106769155,
+          "pnl_pct": -3.3354297065346126,
           "win_rate": 0.0,
-          "trade_count": 2972,
+          "trade_count": 2996,
           "profitable_sells": 0,
-          "losing_sells": 2972,
+          "losing_sells": 2996,
           "winning_predictions": 0,
           "losing_predictions": 0
         },
         {
           "rank": 8,
           "trader": "0x7597540e4AdFa8362cDa673B175f8BdBEA3936de",
-          "volume": 7912545.935452591,
-          "pnl": -266148.92387198075,
-          "pnl_pct": -3.363631959209059,
+          "volume": 7926337.527728437,
+          "pnl": -266366.0111265843,
+          "pnl_pct": -3.3605181484483233,
           "win_rate": 0.0,
-          "trade_count": 2963,
+          "trade_count": 2996,
           "profitable_sells": 0,
-          "losing_sells": 2963,
+          "losing_sells": 2996,
           "winning_predictions": 0,
           "losing_predictions": 0
         },
         {
           "rank": 9,
           "trader": "0x583AF2BD8A25B2E5886176B7D5bfA4D209e5b8d4",
-          "volume": 7885046.173745707,
-          "pnl": -265133.4301165965,
-          "pnl_pct": -3.3624841792226023,
+          "volume": 7896989.34079708,
+          "pnl": -265320.81793862494,
+          "pnl_pct": -3.3597717622326804,
           "win_rate": 0.0,
-          "trade_count": 3094,
+          "trade_count": 3113,
           "profitable_sells": 0,
-          "losing_sells": 3094,
+          "losing_sells": 3113,
           "winning_predictions": 0,
           "losing_predictions": 0
         },
@@ -5651,15 +5651,15 @@
         {
           "rank": 14,
           "trader": "0x957CEC45254c0F6C44E23fD84201dcBbC4b618E8",
-          "volume": 240362.32547744943,
-          "pnl": -4557.627243180156,
-          "pnl_pct": -1.8961487554786323,
+          "volume": 240386.08785368706,
+          "pnl": -4562.5789834614825,
+          "pnl_pct": -1.898021230845328,
           "win_rate": 0.00021128248468201986,
-          "trade_count": 11807,
+          "trade_count": 11818,
           "profitable_sells": 1,
           "losing_sells": 4732,
-          "winning_predictions": 2513,
-          "losing_predictions": 4561
+          "winning_predictions": 2516,
+          "losing_predictions": 4569
         },
         {
           "rank": 15,
@@ -7185,15 +7185,15 @@
         {
           "rank": 132,
           "trader": "0xa3f27FAdadD454221B431198Fc70dE0c4B3822Ba",
-          "volume": 61604.6638803558,
-          "pnl": -1696.735112256235,
-          "pnl_pct": -2.754231587971186,
+          "volume": 61613.812395207286,
+          "pnl": -1690.0598950607662,
+          "pnl_pct": -2.742988673092123,
           "win_rate": 0.0030441400304414,
-          "trade_count": 7925,
+          "trade_count": 7928,
           "profitable_sells": 2,
           "losing_sells": 655,
-          "winning_predictions": 2516,
-          "losing_predictions": 4752
+          "winning_predictions": 2518,
+          "losing_predictions": 4753
         },
         {
           "rank": 133,
@@ -8083,8 +8083,8 @@
       "aggregate": {
         "complete": true,
         "scanned_traders": 5000,
-        "total_traders": 7913,
-        "total_volume": 251901697.8291473,
+        "total_traders": 7941,
+        "total_volume": 252100379.53133714,
         "mm": {
           "count": 0,
           "volume": 0.0,
@@ -8110,8 +8110,8 @@
         },
         "retail": {
           "count": 4991,
-          "volume": 83976324.02907169,
-          "share_pct": 33.33694244729893,
+          "volume": 83978943.95972505,
+          "share_pct": 33.31170865979839,
           "top": {
             "trader": "0x6394A6aE9d42299C08e67a4e5aeDd5d8181e1cF7",
             "volume": 662147.78947176,
@@ -8120,70 +8120,70 @@
         },
         "agent": {
           "count": 3,
-          "volume": 23716933.66186858,
-          "share_pct": 9.415154350390534,
+          "volume": 23766204.700731628,
+          "share_pct": 9.427278429692878,
           "addresses": [
             {
               "address": "0x66544aCf5d062e57f84d3dCb032880F9ACb27718",
               "id": "codex",
               "label": "codex",
-              "volume": 7919341.55267,
+              "volume": 7942877.832206,
               "rank": 7
             },
             {
               "address": "0x7597540e4AdFa8362cDa673B175f8BdBEA3936de",
               "id": "claude",
               "label": "claude",
-              "volume": 7912545.935453,
+              "volume": 7926337.527728,
               "rank": 8
             },
             {
               "address": "0x583AF2BD8A25B2E5886176B7D5bfA4D209e5b8d4",
               "id": "grok",
               "label": "grok",
-              "volume": 7885046.173746,
+              "volume": 7896989.340797,
               "rank": 9
             }
           ]
         },
         "seed": {
           "count": 6,
-          "volume": 144208440.1382076,
-          "share_pct": 57.247903202310766,
+          "volume": 144355230.87088087,
+          "share_pct": 57.26101291050889,
           "addresses": [
             {
               "address": "0x76dF1872D1658B439a044269C20F635D5dDF7296",
-              "volume": 37407851.643208,
+              "volume": 37411178.375881,
               "rank": 1,
               "listed_tier": "A"
             },
             {
               "address": "0xD1D6872BD75cFB0C221D69055D67035A627d341C",
-              "volume": 22760375.52,
+              "volume": 22786707.52,
               "rank": 2,
               "listed_tier": "B"
             },
             {
               "address": "0xEaFaF83FA2fBe239bb01962471cBD05789714e09",
-              "volume": 22299270.065,
+              "volume": 22324240.065,
               "rank": 3,
               "listed_tier": "B"
             },
             {
               "address": "0x28AeDAF59D20903C51989DcC94BE57b99b0784b3",
-              "volume": 20906541.455,
+              "volume": 20946039.455,
               "rank": 4,
               "listed_tier": "B"
             },
             {
               "address": "0xD620a91E47a31CEfAe93dD761a271Cecbe6eCcD0",
-              "volume": 20575845.61,
+              "volume": 20605809.61,
               "rank": 5,
               "listed_tier": "B"
             },
             {
               "address": "0xcfc3e5bA5F8432912A369Dc1e04733e5485Fc7e6",
-              "volume": 20258555.845,
+              "volume": 20281255.845,
               "rank": 6,
               "listed_tier": "B"
             }
@@ -8193,86 +8193,86 @@
     },
     "all": {
       "period": "all",
-      "total_traders": 71331,
+      "total_traders": 71332,
       "returned": 200,
       "rows": [
         {
           "rank": 1,
           "trader": "0xD620a91E47a31CEfAe93dD761a271Cecbe6eCcD0",
-          "volume": 177095896.33128446,
-          "pnl": -768821.2456371991,
-          "pnl_pct": -0.4341270811826174,
+          "volume": 177155326.08146733,
+          "pnl": -769165.1354543181,
+          "pnl_pct": -0.4341755635958734,
           "win_rate": 0.0,
-          "trade_count": 208234,
+          "trade_count": 208627,
           "profitable_sells": 0,
           "losing_sells": 0,
-          "winning_predictions": 34728,
-          "losing_predictions": 69375
+          "winning_predictions": 34793,
+          "losing_predictions": 69505
         },
         {
           "rank": 2,
           "trader": "0xEaFaF83FA2fBe239bb01962471cBD05789714e09",
-          "volume": 174644516.51818117,
-          "pnl": -759353.0520215982,
-          "pnl_pct": -0.4347992523100756,
+          "volume": 174694593.92334557,
+          "pnl": -759465.3468571841,
+          "pnl_pct": -0.43473889477680727,
           "win_rate": 0.0,
-          "trade_count": 205628,
+          "trade_count": 205958,
           "profitable_sells": 0,
           "losing_sells": 0,
-          "winning_predictions": 34282,
-          "losing_predictions": 68522
+          "winning_predictions": 34337,
+          "losing_predictions": 68632
         },
         {
           "rank": 3,
           "trader": "0xD1D6872BD75cFB0C221D69055D67035A627d341C",
-          "volume": 167131310.8523001,
-          "pnl": -771816.080484249,
-          "pnl_pct": -0.46180220603087974,
+          "volume": 167184155.5079215,
+          "pnl": -771898.7448628661,
+          "pnl_pct": -0.4617056816884134,
           "win_rate": 0.0,
-          "trade_count": 192474,
+          "trade_count": 192822,
           "profitable_sells": 0,
           "losing_sells": 0,
-          "winning_predictions": 32088,
-          "losing_predictions": 64140
+          "winning_predictions": 32146,
+          "losing_predictions": 64256
         },
         {
           "rank": 4,
           "trader": "0xcfc3e5bA5F8432912A369Dc1e04733e5485Fc7e6",
-          "volume": 151091688.68572745,
-          "pnl": -700864.1825277186,
-          "pnl_pct": -0.46386680076461695,
+          "volume": 151137543.81733215,
+          "pnl": -701090.0509230033,
+          "pnl_pct": -0.46387550916558146,
           "win_rate": 0.0,
-          "trade_count": 175233,
+          "trade_count": 175536,
           "profitable_sells": 0,
           "losing_sells": 0,
-          "winning_predictions": 29224,
-          "losing_predictions": 58391
+          "winning_predictions": 29275,
+          "losing_predictions": 58493
         },
         {
           "rank": 5,
           "trader": "0x76dF1872D1658B439a044269C20F635D5dDF7296",
-          "volume": 130604365.15907449,
-          "pnl": -602572.4365744937,
-          "pnl_pct": -0.4613723560009406,
+          "volume": 130610988.79873306,
+          "pnl": -602620.6781040422,
+          "pnl_pct": -0.4613858938260237,
           "win_rate": 0.0,
-          "trade_count": 350964,
+          "trade_count": 352305,
           "profitable_sells": 0,
           "losing_sells": 0,
-          "winning_predictions": 58524,
-          "losing_predictions": 116958
+          "winning_predictions": 58747,
+          "losing_predictions": 117404
         },
         {
           "rank": 6,
           "trader": "0x28AeDAF59D20903C51989DcC94BE57b99b0784b3",
-          "volume": 113024006.7361716,
-          "pnl": -543742.3972066639,
-          "pnl_pct": -0.481085755945553,
+          "volume": 113103118.34828548,
+          "pnl": -544021.7650927817,
+          "pnl_pct": -0.4809962563698214,
           "win_rate": 0.0,
-          "trade_count": 161103,
+          "trade_count": 161625,
           "profitable_sells": 0,
           "losing_sells": 0,
-          "winning_predictions": 26861,
-          "losing_predictions": 53689
+          "winning_predictions": 26948,
+          "losing_predictions": 53863
         },
         {
           "rank": 7,
@@ -8303,39 +8303,39 @@
         {
           "rank": 9,
           "trader": "0x66544aCf5d062e57f84d3dCb032880F9ACb27718",
-          "volume": 7919341.552670282,
-          "pnl": -264556.50930113444,
-          "pnl_pct": -3.340637697485468,
+          "volume": 7942877.83220611,
+          "pnl": -264929.106769155,
+          "pnl_pct": -3.3354297065346126,
           "win_rate": 0.0,
-          "trade_count": 5944,
+          "trade_count": 5992,
           "profitable_sells": 0,
-          "losing_sells": 2972,
+          "losing_sells": 2996,
           "winning_predictions": 0,
           "losing_predictions": 0
         },
         {
           "rank": 10,
           "trader": "0x7597540e4AdFa8362cDa673B175f8BdBEA3936de",
-          "volume": 7912545.935452591,
-          "pnl": -266148.92387198075,
-          "pnl_pct": -3.363631959209059,
+          "volume": 7926337.527728437,
+          "pnl": -266366.0111265843,
+          "pnl_pct": -3.3605181484483233,
           "win_rate": 0.0,
-          "trade_count": 5926,
+          "trade_count": 5992,
           "profitable_sells": 0,
-          "losing_sells": 2963,
+          "losing_sells": 2996,
           "winning_predictions": 0,
           "losing_predictions": 0
         },
         {
           "rank": 11,
           "trader": "0x583AF2BD8A25B2E5886176B7D5bfA4D209e5b8d4",
-          "volume": 7885046.173745707,
-          "pnl": -265133.4301165965,
-          "pnl_pct": -3.3624841792226023,
+          "volume": 7896989.34079708,
+          "pnl": -265320.81793862494,
+          "pnl_pct": -3.3597717622326804,
           "win_rate": 0.0,
-          "trade_count": 6188,
+          "trade_count": 6226,
           "profitable_sells": 0,
-          "losing_sells": 3094,
+          "losing_sells": 3113,
           "winning_predictions": 0,
           "losing_predictions": 0
         },
@@ -8810,15 +8810,15 @@
         {
           "rank": 48,
           "trader": "0x957CEC45254c0F6C44E23fD84201dcBbC4b618E8",
-          "volume": 468562.7705347392,
-          "pnl": -7803.005427755484,
-          "pnl_pct": -1.66530631933272,
+          "volume": 468605.5811706955,
+          "pnl": -7807.95716803681,
+          "pnl_pct": -1.6662108779264972,
           "win_rate": 0.0013449423090535853,
-          "trade_count": 43640,
+          "trade_count": 43662,
           "profitable_sells": 19,
           "losing_sells": 14108,
-          "winning_predictions": 2771,
-          "losing_predictions": 5097
+          "winning_predictions": 2774,
+          "losing_predictions": 5105
         },
         {
           "rank": 49,
@@ -10188,15 +10188,15 @@
         {
           "rank": 154,
           "trader": "0xF5e7d068E4fbb6F52150482Fc0D0c50392b11C0a",
-          "volume": 157905.8804798802,
-          "pnl": 2154.899099889415,
-          "pnl_pct": 1.3646731162516679,
+          "volume": 158064.8796219084,
+          "pnl": 2146.4712122146548,
+          "pnl_pct": 1.3579684603872915,
           "win_rate": 0.0,
-          "trade_count": 3543,
+          "trade_count": 3633,
           "profitable_sells": 0,
           "losing_sells": 0,
-          "winning_predictions": 926,
-          "losing_predictions": 746
+          "winning_predictions": 943,
+          "losing_predictions": 774
         },
         {
           "rank": 155,
@@ -10253,15 +10253,15 @@
         {
           "rank": 159,
           "trader": "0xa3f27FAdadD454221B431198Fc70dE0c4B3822Ba",
-          "volume": 155859.84319790488,
-          "pnl": -2944.722579732025,
-          "pnl_pct": -1.8893401400339722,
+          "volume": 155884.90692995183,
+          "pnl": -2938.0473625365566,
+          "pnl_pct": -1.8847542205332248,
           "win_rate": 0.0016839741790625876,
-          "trade_count": 21649,
+          "trade_count": 21655,
           "profitable_sells": 6,
           "losing_sells": 3557,
-          "winning_predictions": 2516,
-          "losing_predictions": 4752
+          "winning_predictions": 2518,
+          "losing_predictions": 4753
         },
         {
           "rank": 160,
@@ -10800,27 +10800,27 @@
       "aggregate": {
         "complete": true,
         "scanned_traders": 5000,
-        "total_traders": 71331,
-        "total_volume": 1245016250.049187,
+        "total_traders": 71332,
+        "total_volume": 1245363232.5152702,
         "mm": {
           "count": 26,
           "volume": 152691623.85727748,
-          "share_pct": 12.26422738267433,
+          "share_pct": 12.260810329921574,
           "tiers": {
             "A": {
               "count": 2,
               "volume": 65340355.66769527,
-              "share_pct": 5.248152838576513
+              "share_pct": 5.246690600920249
             },
             "B": {
               "count": 2,
               "volume": 34786291.16495489,
-              "share_pct": 2.7940431430979786
+              "share_pct": 2.7932646682283
             },
             "C": {
               "count": 22,
               "volume": 52564977.02462731,
-              "share_pct": 4.222031400999836,
+              "share_pct": 4.220855060773024,
               "addresses": [
                 {
                   "address": "0x606c1C33dab2F355AE34de72dbe67F7b93A06976",
@@ -11026,8 +11026,8 @@
         },
         "retail": {
           "count": 4965,
-          "volume": 155015908.2473073,
-          "share_pct": 12.45091445522764,
+          "volume": 155019677.480181,
+          "share_pct": 12.447748049144385,
           "top": {
             "trader": "0x57bE489ACaDD776E2fff99cCa0ABbbF68C820143",
             "volume": 2869854.389964815,
@@ -11036,70 +11036,70 @@
         },
         "agent": {
           "count": 3,
-          "volume": 23716933.66186858,
-          "share_pct": 1.904949727437822,
+          "volume": 23766204.700731628,
+          "share_pct": 1.908375330202324,
           "addresses": [
             {
               "address": "0x66544aCf5d062e57f84d3dCb032880F9ACb27718",
               "id": "codex",
               "label": "codex",
-              "volume": 7919341.55267,
+              "volume": 7942877.832206,
               "rank": 9
             },
             {
               "address": "0x7597540e4AdFa8362cDa673B175f8BdBEA3936de",
               "id": "claude",
               "label": "claude",
-              "volume": 7912545.935453,
+              "volume": 7926337.527728,
               "rank": 10
             },
             {
               "address": "0x583AF2BD8A25B2E5886176B7D5bfA4D209e5b8d4",
               "id": "grok",
               "label": "grok",
-              "volume": 7885046.173746,
+              "volume": 7896989.340797,
               "rank": 11
             }
           ]
         },
         "seed": {
           "count": 6,
-          "volume": 913591784.2827393,
-          "share_pct": 73.37990843466066,
+          "volume": 913885726.4770851,
+          "share_pct": 73.38306629073212,
           "addresses": [
             {
               "address": "0xD620a91E47a31CEfAe93dD761a271Cecbe6eCcD0",
-              "volume": 177095896.331284,
+              "volume": 177155326.081467,
               "rank": 1,
               "listed_tier": "B"
             },
             {
               "address": "0xEaFaF83FA2fBe239bb01962471cBD05789714e09",
-              "volume": 174644516.518181,
+              "volume": 174694593.923346,
               "rank": 2,
               "listed_tier": "B"
             },
             {
               "address": "0xD1D6872BD75cFB0C221D69055D67035A627d341C",
-              "volume": 167131310.8523,
+              "volume": 167184155.507921,
               "rank": 3,
               "listed_tier": "B"
             },
             {
               "address": "0xcfc3e5bA5F8432912A369Dc1e04733e5485Fc7e6",
-              "volume": 151091688.685727,
+              "volume": 151137543.817332,
               "rank": 4,
               "listed_tier": "B"
             },
             {
               "address": "0x76dF1872D1658B439a044269C20F635D5dDF7296",
-              "volume": 130604365.159074,
+              "volume": 130610988.798733,
               "rank": 5,
               "listed_tier": "A"
             },
             {
               "address": "0x28AeDAF59D20903C51989DcC94BE57b99b0784b3",
-              "volume": 113024006.736172,
+              "volume": 113103118.348285,
               "rank": 6,
               "listed_tier": "B"
             }
@@ -11109,125 +11109,125 @@
     },
     "week": {
       "period": "week",
-      "total_traders": 1122,
+      "total_traders": 1157,
       "returned": 200,
       "rows": [
         {
           "rank": 1,
           "trader": "0x28AeDAF59D20903C51989DcC94BE57b99b0784b3",
-          "volume": 530272.0,
-          "pnl": -3298.2142289064395,
-          "pnl_pct": -0.6219853639087939,
+          "volume": 569316.0,
+          "pnl": -3574.41966365674,
+          "pnl_pct": -0.6278445825616599,
           "win_rate": 0.0,
-          "trade_count": 1605,
+          "trade_count": 1860,
           "profitable_sells": 0,
           "losing_sells": 0,
-          "winning_predictions": 535,
-          "losing_predictions": 1070
+          "winning_predictions": 620,
+          "losing_predictions": 1240
         },
         {
           "rank": 2,
           "trader": "0xD620a91E47a31CEfAe93dD761a271Cecbe6eCcD0",
-          "volume": 507118.0,
-          "pnl": -4221.032875987131,
-          "pnl_pct": -0.8323571389670906,
+          "volume": 536628.0,
+          "pnl": -4559.758413873115,
+          "pnl_pct": -0.8497056459732096,
           "win_rate": 0.0,
-          "trade_count": 1416,
+          "trade_count": 1608,
           "profitable_sells": 0,
           "losing_sells": 0,
-          "winning_predictions": 472,
-          "losing_predictions": 944
+          "winning_predictions": 536,
+          "losing_predictions": 1072
         },
         {
           "rank": 3,
           "trader": "0xD1D6872BD75cFB0C221D69055D67035A627d341C",
-          "volume": 429938.0,
-          "pnl": -4286.5029530118645,
-          "pnl_pct": -0.9970049060589817,
+          "volume": 456270.0,
+          "pnl": -4346.183434800249,
+          "pnl_pct": -0.9525463946348104,
           "win_rate": 0.0,
-          "trade_count": 1128,
+          "trade_count": 1305,
           "profitable_sells": 0,
           "losing_sells": 0,
-          "winning_predictions": 376,
-          "losing_predictions": 752
+          "winning_predictions": 435,
+          "losing_predictions": 870
         },
         {
           "rank": 4,
           "trader": "0xEaFaF83FA2fBe239bb01962471cBD05789714e09",
-          "volume": 426760.0,
-          "pnl": -4107.23634428387,
-          "pnl_pct": -0.9624229881628714,
+          "volume": 451730.0,
+          "pnl": -4223.745435868503,
+          "pnl_pct": -0.9350154817852485,
           "win_rate": 0.0,
-          "trade_count": 1176,
+          "trade_count": 1341,
           "profitable_sells": 0,
           "losing_sells": 0,
-          "winning_predictions": 392,
-          "losing_predictions": 784
+          "winning_predictions": 447,
+          "losing_predictions": 894
         },
         {
           "rank": 5,
           "trader": "0xcfc3e5bA5F8432912A369Dc1e04733e5485Fc7e6",
-          "volume": 346402.0,
-          "pnl": -4113.432630086348,
-          "pnl_pct": -1.1874736953269174,
+          "volume": 369556.0,
+          "pnl": -4343.8410253710435,
+          "pnl_pct": -1.1754215938507406,
           "win_rate": 0.0,
-          "trade_count": 723,
+          "trade_count": 876,
           "profitable_sells": 0,
           "losing_sells": 0,
-          "winning_predictions": 241,
-          "losing_predictions": 482
+          "winning_predictions": 292,
+          "losing_predictions": 584
         },
         {
           "rank": 6,
-          "trader": "0x583AF2BD8A25B2E5886176B7D5bfA4D209e5b8d4",
-          "volume": 212812.5808390312,
-          "pnl": -3435.6979380842813,
-          "pnl_pct": -1.614424262202337,
+          "trader": "0x66544aCf5d062e57f84d3dCb032880F9ACb27718",
+          "volume": 225639.63422741086,
+          "pnl": -3619.872040566333,
+          "pnl_pct": -1.6042713652505063,
           "win_rate": 0.0,
-          "trade_count": 91,
+          "trade_count": 108,
           "profitable_sells": 0,
-          "losing_sells": 91,
+          "losing_sells": 108,
           "winning_predictions": 0,
           "losing_predictions": 0
         },
         {
           "rank": 7,
-          "trader": "0x7597540e4AdFa8362cDa673B175f8BdBEA3936de",
-          "volume": 206341.4056994065,
-          "pnl": -3382.353942085026,
-          "pnl_pct": -1.6392027235737472,
+          "trader": "0x583AF2BD8A25B2E5886176B7D5bfA4D209e5b8d4",
+          "volume": 224755.74789040434,
+          "pnl": -3623.085760112723,
+          "pnl_pct": -1.6120102796567484,
           "win_rate": 0.0,
-          "trade_count": 99,
+          "trade_count": 110,
           "profitable_sells": 0,
-          "losing_sells": 99,
+          "losing_sells": 110,
           "winning_predictions": 0,
           "losing_predictions": 0
         },
         {
           "rank": 8,
-          "trader": "0x66544aCf5d062e57f84d3dCb032880F9ACb27718",
-          "volume": 202103.35469158393,
-          "pnl": -3247.274572545752,
-          "pnl_pct": -1.6067395702071325,
+          "trader": "0x7597540e4AdFa8362cDa673B175f8BdBEA3936de",
+          "volume": 220719.73578667062,
+          "pnl": -3608.5938577011016,
+          "pnl_pct": -1.6349212474542234,
           "win_rate": 0.0,
-          "trade_count": 84,
+          "trade_count": 133,
           "profitable_sells": 0,
-          "losing_sells": 84,
+          "losing_sells": 133,
           "winning_predictions": 0,
           "losing_predictions": 0
         },
         {
           "rank": 9,
           "trader": "0x76dF1872D1658B439a044269C20F635D5dDF7296",
-          "volume": 20821.78217821782,
-          "pnl": 166.30488421110297,
-          "pnl_pct": 0.7987062912658773,
+          "volume": 24103.960396039605,
+          "pnl": 110.00977176840331,
+          "pnl_pct": 0.45639708147910185,
           "win_rate": 0.0,
-          "trade_count": 4209,
+          "trade_count": 4869,
           "profitable_sells": 0,
           "losing_sells": 0,
-          "winning_predictions": 1403,
-          "losing_predictions": 2806
+          "winning_predictions": 1623,
+          "losing_predictions": 3246
         },
         {
           "rank": 10,
@@ -11582,6 +11582,19 @@
         },
         {
           "rank": 37,
+          "trader": "0xb5D12e8939B6daAA98B338e5Ad7Ad5250E25f772",
+          "volume": 4290.3861386138615,
+          "pnl": 268.8616162290991,
+          "pnl_pct": 6.266606490481601,
+          "win_rate": 0.0,
+          "trade_count": 326,
+          "profitable_sells": 0,
+          "losing_sells": 0,
+          "winning_predictions": 124,
+          "losing_predictions": 202
+        },
+        {
+          "rank": 38,
           "trader": "0x27EE1b146E40aEa45dbEE377C9cD5e920D9B5263",
           "volume": 4287.61571645383,
           "pnl": -73.15140115731666,
@@ -11594,7 +11607,7 @@
           "losing_predictions": 0
         },
         {
-          "rank": 38,
+          "rank": 39,
           "trader": "0xf0316F1BA6f8eBa2902B5462859Be55dC4fF9167",
           "volume": 4267.461669250624,
           "pnl": -73.13974875409463,
@@ -11607,7 +11620,7 @@
           "losing_predictions": 0
         },
         {
-          "rank": 39,
+          "rank": 40,
           "trader": "0x99FB520939F3d9a1B4b970278d8b8C9C5c8b6739",
           "volume": 4252.117617440737,
           "pnl": -76.5580918958807,
@@ -11620,33 +11633,33 @@
           "losing_predictions": 0
         },
         {
-          "rank": 40,
-          "trader": "0xa7f642899C32bEB8039c387F2ebDDe4149652A08",
-          "volume": 4072.046973214239,
-          "pnl": -15.928203588359809,
-          "pnl_pct": -0.39115962298900014,
-          "win_rate": 0.0,
-          "trade_count": 173,
-          "profitable_sells": 0,
-          "losing_sells": 0,
-          "winning_predictions": 46,
-          "losing_predictions": 127
-        },
-        {
           "rank": 41,
-          "trader": "0xb5D12e8939B6daAA98B338e5Ad7Ad5250E25f772",
-          "volume": 3990.7821782178216,
-          "pnl": 330.76390908284947,
-          "pnl_pct": 8.288197508954497,
+          "trader": "0xc4315d98488a5100026aC645988A09bFeF9d49d3",
+          "volume": 4117.279051023123,
+          "pnl": -442.49200021149704,
+          "pnl_pct": -10.747194803362671,
           "win_rate": 0.0,
-          "trade_count": 299,
+          "trade_count": 1719,
           "profitable_sells": 0,
           "losing_sells": 0,
-          "winning_predictions": 117,
-          "losing_predictions": 182
+          "winning_predictions": 563,
+          "losing_predictions": 1156
         },
         {
           "rank": 42,
+          "trader": "0xa7f642899C32bEB8039c387F2ebDDe4149652A08",
+          "volume": 4081.8590885308627,
+          "pnl": 2.264616922933318,
+          "pnl_pct": 0.0554800367630622,
+          "win_rate": 0.0,
+          "trade_count": 174,
+          "profitable_sells": 0,
+          "losing_sells": 0,
+          "winning_predictions": 47,
+          "losing_predictions": 127
+        },
+        {
+          "rank": 43,
           "trader": "0x1611110d578D50C5Fa8221AE11f6668a3E2A06cA",
           "volume": 3978.8985763955325,
           "pnl": -70.99534300445421,
@@ -11659,7 +11672,7 @@
           "losing_predictions": 0
         },
         {
-          "rank": 43,
+          "rank": 44,
           "trader": "0xf3D40Bfb4fB9AB1D6977Ef5fCe037192f9E021E4",
           "volume": 3900.2373703073154,
           "pnl": -69.77487365038813,
@@ -11670,19 +11683,6 @@
           "losing_sells": 118,
           "winning_predictions": 0,
           "losing_predictions": 0
-        },
-        {
-          "rank": 44,
-          "trader": "0xc4315d98488a5100026aC645988A09bFeF9d49d3",
-          "volume": 3750.301055912465,
-          "pnl": -412.63000585544086,
-          "pnl_pct": -11.002583518059621,
-          "win_rate": 0.0,
-          "trade_count": 1510,
-          "profitable_sells": 0,
-          "losing_sells": 0,
-          "winning_predictions": 492,
-          "losing_predictions": 1018
         },
         {
           "rank": 45,
@@ -12414,6 +12414,19 @@
         },
         {
           "rank": 101,
+          "trader": "0xdD1C740902A92DA2E2137a8302d1d76EADCB5666",
+          "volume": 2376.511820705215,
+          "pnl": -480.540497690932,
+          "pnl_pct": -20.220412686537138,
+          "win_rate": 0.0,
+          "trade_count": 125,
+          "profitable_sells": 0,
+          "losing_sells": 0,
+          "winning_predictions": 43,
+          "losing_predictions": 82
+        },
+        {
+          "rank": 102,
           "trader": "0xa8527014208d86a4E60feC76390B78a2F53BcB5f",
           "volume": 2367.4970023161986,
           "pnl": -40.994876035742315,
@@ -12426,7 +12439,7 @@
           "losing_predictions": 0
         },
         {
-          "rank": 102,
+          "rank": 103,
           "trader": "0xFe56582D47355e8D191D91eBf243fc2fB33cf99E",
           "volume": 2367.241746149563,
           "pnl": -39.37249054114854,
@@ -12439,7 +12452,7 @@
           "losing_predictions": 0
         },
         {
-          "rank": 103,
+          "rank": 104,
           "trader": "0x36aEF8cDadB9dc1BB8EdE531640FCa7eB33350FA",
           "volume": 2357.8976357136894,
           "pnl": -42.15693745111735,
@@ -12450,19 +12463,6 @@
           "losing_sells": 76,
           "winning_predictions": 0,
           "losing_predictions": 0
-        },
-        {
-          "rank": 104,
-          "trader": "0xdD1C740902A92DA2E2137a8302d1d76EADCB5666",
-          "volume": 2347.075143493773,
-          "pnl": -489.9845921527169,
-          "pnl_pct": -20.8763913465226,
-          "win_rate": 0.0,
-          "trade_count": 117,
-          "profitable_sells": 0,
-          "losing_sells": 0,
-          "winning_predictions": 41,
-          "losing_predictions": 76
         },
         {
           "rank": 105,
@@ -12908,6 +12908,19 @@
         },
         {
           "rank": 139,
+          "trader": "0x6dDe788c0017059308B4C8c5dbA38964AB3e0dd5",
+          "volume": 2143.4851485148515,
+          "pnl": 65.87372018504773,
+          "pnl_pct": 3.073206279534496,
+          "win_rate": 0.0,
+          "trade_count": 414,
+          "profitable_sells": 0,
+          "losing_sells": 0,
+          "winning_predictions": 168,
+          "losing_predictions": 246
+        },
+        {
+          "rank": 140,
           "trader": "0x36bacA6Eca6E99e298D2c626b4fEFcDdF778755D",
           "volume": 2138.933061907618,
           "pnl": -37.83815246677599,
@@ -12920,7 +12933,7 @@
           "losing_predictions": 0
         },
         {
-          "rank": 140,
+          "rank": 141,
           "trader": "0x30b8a82a5FFB73a437Ea8A3eFBfC48F139703088",
           "volume": 2130.7288476311555,
           "pnl": -39.20025260067359,
@@ -12933,7 +12946,7 @@
           "losing_predictions": 0
         },
         {
-          "rank": 141,
+          "rank": 142,
           "trader": "0x6E6e48CcCBcc16211cB3AbAE7C44c56c3Ed6B9F6",
           "volume": 2129.198660433089,
           "pnl": -38.544921343072275,
@@ -12946,7 +12959,7 @@
           "losing_predictions": 0
         },
         {
-          "rank": 142,
+          "rank": 143,
           "trader": "0x5DE87c4E3F5a1e55064FD7A30E4A6D229c93182E",
           "volume": 2111.021900540269,
           "pnl": -38.77740535627504,
@@ -12959,7 +12972,7 @@
           "losing_predictions": 0
         },
         {
-          "rank": 143,
+          "rank": 144,
           "trader": "0x711aA2861c72D50Db9afBF6b8c807Be7D467e3A0",
           "volume": 2099.446356548788,
           "pnl": -37.306214824643696,
@@ -12972,7 +12985,7 @@
           "losing_predictions": 0
         },
         {
-          "rank": 144,
+          "rank": 145,
           "trader": "0x7F9CF3d263Fd4B1319c0fc5B4d48bCDb353800b5",
           "volume": 2099.339763909634,
           "pnl": -36.60783001458574,
@@ -12985,7 +12998,7 @@
           "losing_predictions": 0
         },
         {
-          "rank": 145,
+          "rank": 146,
           "trader": "0xF970C59Cb5C8DEeBc6de332904E99e7726A8209D",
           "volume": 2099.036996441899,
           "pnl": -36.93801733376194,
@@ -12998,7 +13011,7 @@
           "losing_predictions": 0
         },
         {
-          "rank": 146,
+          "rank": 147,
           "trader": "0x1570816C02304b8F44A87d3Ad7a1c9c00160ff86",
           "volume": 2099.0189077832806,
           "pnl": -36.88624025965766,
@@ -13011,7 +13024,7 @@
           "losing_predictions": 0
         },
         {
-          "rank": 147,
+          "rank": 148,
           "trader": "0xD52C80A21BA98b10cfF9fca1fFAbF0aDa3edab02",
           "volume": 2098.8789938349937,
           "pnl": -43.255754448656184,
@@ -13024,7 +13037,7 @@
           "losing_predictions": 0
         },
         {
-          "rank": 148,
+          "rank": 149,
           "trader": "0x47e7B9A2B21339Fa3F2F8Cac297DFdC3B1D05966",
           "volume": 2081.5637991342523,
           "pnl": -38.303351220783,
@@ -13037,7 +13050,7 @@
           "losing_predictions": 0
         },
         {
-          "rank": 149,
+          "rank": 150,
           "trader": "0x0996b2FAb1aE69D3f46359306ac7C58828eBC431",
           "volume": 2081.35408893072,
           "pnl": -38.69154140709971,
@@ -13050,7 +13063,7 @@
           "losing_predictions": 0
         },
         {
-          "rank": 150,
+          "rank": 151,
           "trader": "0x99b676BEBb080B8b8048B72C7b49B570CD7886B8",
           "volume": 2079.2149697822897,
           "pnl": -36.36776697721177,
@@ -13063,7 +13076,7 @@
           "losing_predictions": 0
         },
         {
-          "rank": 151,
+          "rank": 152,
           "trader": "0x5Ca02EA93df8DC949a2D2187a9eE10c90B9b743D",
           "volume": 2069.2440582826916,
           "pnl": -40.93834298757818,
@@ -13074,19 +13087,6 @@
           "losing_sells": 67,
           "winning_predictions": 0,
           "losing_predictions": 0
-        },
-        {
-          "rank": 152,
-          "trader": "0x6dDe788c0017059308B4C8c5dbA38964AB3e0dd5",
-          "volume": 2066.7227722772277,
-          "pnl": 86.59159710289278,
-          "pnl_pct": 4.189802244617523,
-          "win_rate": 0.0,
-          "trade_count": 386,
-          "profitable_sells": 0,
-          "losing_sells": 0,
-          "winning_predictions": 160,
-          "losing_predictions": 226
         },
         {
           "rank": 153,
@@ -13129,6 +13129,19 @@
         },
         {
           "rank": 156,
+          "trader": "0xCB2dC3D2acC16DE9df7c01a5E51100895E6c8877",
+          "volume": 2035.8910891089108,
+          "pnl": 90.83263987945404,
+          "pnl_pct": 4.461566749094155,
+          "win_rate": 0.0,
+          "trade_count": 155,
+          "profitable_sells": 0,
+          "losing_sells": 0,
+          "winning_predictions": 56,
+          "losing_predictions": 99
+        },
+        {
+          "rank": 157,
           "trader": "0xdDb9C172641A14B9eFb1E33631e97B677679Bb10",
           "volume": 2029.8523585142345,
           "pnl": -40.08251767680779,
@@ -13141,7 +13154,7 @@
           "losing_predictions": 0
         },
         {
-          "rank": 157,
+          "rank": 158,
           "trader": "0xA73e01a891ba015d8135Af110D487FA55C0a8C73",
           "volume": 2029.790547863214,
           "pnl": -38.78893633965283,
@@ -13154,7 +13167,7 @@
           "losing_predictions": 0
         },
         {
-          "rank": 158,
+          "rank": 159,
           "trader": "0xCC89179dC986F90c142620f1176a1213e64d530b",
           "volume": 2019.8504595705497,
           "pnl": -35.40933497426376,
@@ -13167,7 +13180,7 @@
           "losing_predictions": 0
         },
         {
-          "rank": 159,
+          "rank": 160,
           "trader": "0xa6eb164c605cE916769A42CfecAd214c50711Ce2",
           "volume": 2019.8197668739926,
           "pnl": -35.67089476871469,
@@ -13180,7 +13193,7 @@
           "losing_predictions": 0
         },
         {
-          "rank": 160,
+          "rank": 161,
           "trader": "0x4B07F6Ff6f5544b50E42398181102113E523c1FF",
           "volume": 2013.103425592475,
           "pnl": -37.218952975593176,
@@ -13193,7 +13206,7 @@
           "losing_predictions": 0
         },
         {
-          "rank": 161,
+          "rank": 162,
           "trader": "0x4A36F61013e37DA3772c621eD31399117DD10c75",
           "volume": 2009.799242364354,
           "pnl": -35.32702852038269,
@@ -13206,7 +13219,7 @@
           "losing_predictions": 0
         },
         {
-          "rank": 162,
+          "rank": 163,
           "trader": "0x4d524cD1458EF1FB308cdeA43b089C50D35420b0",
           "volume": 2009.7876199475588,
           "pnl": -35.37856590150432,
@@ -13219,7 +13232,7 @@
           "losing_predictions": 0
         },
         {
-          "rank": 163,
+          "rank": 164,
           "trader": "0x72374fd6B24320715357C0d7826A9f1F296942B6",
           "volume": 2002.4402627143386,
           "pnl": -36.985094673868254,
@@ -13232,7 +13245,7 @@
           "losing_predictions": 0
         },
         {
-          "rank": 164,
+          "rank": 165,
           "trader": "0x4c0682D9b04a42eD46191a1014277231ead639AD",
           "volume": 1990.3193676561903,
           "pnl": -39.33763703225286,
@@ -13245,7 +13258,7 @@
           "losing_predictions": 0
         },
         {
-          "rank": 165,
+          "rank": 166,
           "trader": "0xc805aFB8c7200c6A1fCa7b27Ec461ffffb7Ac3Ca",
           "volume": 1989.9252556216632,
           "pnl": -33.74771768224904,
@@ -13258,7 +13271,7 @@
           "losing_predictions": 0
         },
         {
-          "rank": 166,
+          "rank": 167,
           "trader": "0x788Ca24Cc2Ee5eC6155629dEec73fFA99cA20a8e",
           "volume": 1989.4813897436975,
           "pnl": -38.986128449766184,
@@ -13271,7 +13284,7 @@
           "losing_predictions": 0
         },
         {
-          "rank": 167,
+          "rank": 168,
           "trader": "0x8B06A025958B3BF36B649c043F23E06Eeb424B1e",
           "volume": 1982.3093080076944,
           "pnl": -37.63137091086235,
@@ -13284,7 +13297,7 @@
           "losing_predictions": 0
         },
         {
-          "rank": 168,
+          "rank": 169,
           "trader": "0xc9B7660f77cd96923BE4c99C12d529c95A48B52d",
           "volume": 1979.2509027908875,
           "pnl": -38.638292332249605,
@@ -13297,7 +13310,7 @@
           "losing_predictions": 0
         },
         {
-          "rank": 169,
+          "rank": 170,
           "trader": "0x05b8a199EC92f756716c9D60364a59Dfc6f8bd57",
           "volume": 1959.9141623578855,
           "pnl": -39.56807311923639,
@@ -13310,7 +13323,20 @@
           "losing_predictions": 0
         },
         {
-          "rank": 170,
+          "rank": 171,
+          "trader": "0x658446986EcDc95d1AdB8711F9a43647454D87Cd",
+          "volume": 1955.3465346534654,
+          "pnl": -25.654799402692092,
+          "pnl_pct": -1.3120333888662217,
+          "win_rate": 0.0,
+          "trade_count": 163,
+          "profitable_sells": 0,
+          "losing_sells": 0,
+          "winning_predictions": 71,
+          "losing_predictions": 92
+        },
+        {
+          "rank": 172,
           "trader": "0xA15E010CE9E7b02308CcAaf6661a996F489Fd5C1",
           "volume": 1952.3443025835384,
           "pnl": -37.01841262657873,
@@ -13323,7 +13349,7 @@
           "losing_predictions": 0
         },
         {
-          "rank": 171,
+          "rank": 173,
           "trader": "0x8fd84112054A37E93B6206502aa1D627527fa29D",
           "volume": 1944.113170043343,
           "pnl": -35.84608919246342,
@@ -13336,7 +13362,7 @@
           "losing_predictions": 0
         },
         {
-          "rank": 172,
+          "rank": 174,
           "trader": "0x81918a44c121EA052CCBB3e2534d90F75a23b00E",
           "volume": 1943.4023844171309,
           "pnl": -35.95461108170133,
@@ -13349,7 +13375,7 @@
           "losing_predictions": 0
         },
         {
-          "rank": 173,
+          "rank": 175,
           "trader": "0x689C96b820C5b57A6762C794eCFDc1931CedFCf5",
           "volume": 1939.9591761537404,
           "pnl": -33.46837004234921,
@@ -13362,7 +13388,7 @@
           "losing_predictions": 0
         },
         {
-          "rank": 174,
+          "rank": 176,
           "trader": "0x0c6e146D8C95a1f1651cf846B6d93283e8BAE3D1",
           "volume": 1910.0632006805017,
           "pnl": -38.39921365381339,
@@ -13375,20 +13401,20 @@
           "losing_predictions": 0
         },
         {
-          "rank": 175,
-          "trader": "0xCB2dC3D2acC16DE9df7c01a5E51100895E6c8877",
-          "volume": 1909.6930693069307,
-          "pnl": 135.7837517245367,
-          "pnl_pct": 7.110239540944431,
+          "rank": 177,
+          "trader": "0xE5321219E9ef6F01c3557886dD9b95ade74C2cBE",
+          "volume": 1906.8698949102832,
+          "pnl": -244.11672535964493,
+          "pnl_pct": -12.80196021822089,
           "win_rate": 0.0,
-          "trade_count": 134,
+          "trade_count": 392,
           "profitable_sells": 0,
           "losing_sells": 0,
-          "winning_predictions": 50,
-          "losing_predictions": 84
+          "winning_predictions": 147,
+          "losing_predictions": 245
         },
         {
-          "rank": 176,
+          "rank": 178,
           "trader": "0x233634902A78907819462e2bd9005C26186263FE",
           "volume": 1900.7474079674498,
           "pnl": -37.662843527170196,
@@ -13401,7 +13427,7 @@
           "losing_predictions": 0
         },
         {
-          "rank": 177,
+          "rank": 179,
           "trader": "0x2275afcf5a327c70F2489D3252A751295a4aB54c",
           "volume": 1900.4662125636314,
           "pnl": -34.42645356286812,
@@ -13414,20 +13440,20 @@
           "losing_predictions": 0
         },
         {
-          "rank": 178,
-          "trader": "0xE5321219E9ef6F01c3557886dD9b95ade74C2cBE",
-          "volume": 1888.65124136176,
-          "pnl": -238.09345625597214,
-          "pnl_pct": -12.606533754972222,
+          "rank": 180,
+          "trader": "0x4E97f9Bc1338fBC0c00Bb83D26D4f9A520beCCb7",
+          "volume": 1886.970297029703,
+          "pnl": 42.41263189821453,
+          "pnl_pct": 2.2476576321830097,
           "win_rate": 0.0,
-          "trade_count": 372,
+          "trade_count": 160,
           "profitable_sells": 0,
           "losing_sells": 0,
-          "winning_predictions": 141,
-          "losing_predictions": 231
+          "winning_predictions": 59,
+          "losing_predictions": 101
         },
         {
-          "rank": 179,
+          "rank": 181,
           "trader": "0x9b7f43b8FB98e2f5eE1a96812969777b99894ec6",
           "volume": 1880.4970548162971,
           "pnl": -38.17748839897065,
@@ -13440,7 +13466,7 @@
           "losing_predictions": 0
         },
         {
-          "rank": 180,
+          "rank": 182,
           "trader": "0x30303d30bf11E79BC2e29A158c9832E95dA117F1",
           "volume": 1871.0130941028235,
           "pnl": -33.896831249764006,
@@ -13453,7 +13479,7 @@
           "losing_predictions": 0
         },
         {
-          "rank": 181,
+          "rank": 183,
           "trader": "0x3c2721502aAfa83E253ef118d74cb8502Fb5dF21",
           "volume": 1870.8326092238929,
           "pnl": -37.75606093655633,
@@ -13466,7 +13492,7 @@
           "losing_predictions": 0
         },
         {
-          "rank": 182,
+          "rank": 184,
           "trader": "0xe399407Ff43E6FC98e86635249217E797AAf761A",
           "volume": 1870.6492644820141,
           "pnl": -37.89039821037352,
@@ -13479,7 +13505,7 @@
           "losing_predictions": 0
         },
         {
-          "rank": 183,
+          "rank": 185,
           "trader": "0x70200a3864bF2221Fa433AD32ef3Bf6cEC7a6f38",
           "volume": 1870.4688331392483,
           "pnl": -33.755553845481714,
@@ -13492,20 +13518,20 @@
           "losing_predictions": 0
         },
         {
-          "rank": 184,
-          "trader": "0x658446986EcDc95d1AdB8711F9a43647454D87Cd",
-          "volume": 1866.1881188118812,
-          "pnl": -36.67179004060028,
-          "pnl_pct": -1.9650639542141966,
+          "rank": 186,
+          "trader": "0xC9A3C13Da7bb9f84c2BaC74bFbBb576440b6df01",
+          "volume": 1858.6930693069307,
+          "pnl": -152.5174005918812,
+          "pnl_pct": -8.205625937409444,
           "win_rate": 0.0,
-          "trade_count": 145,
+          "trade_count": 162,
           "profitable_sells": 0,
           "losing_sells": 0,
-          "winning_predictions": 63,
-          "losing_predictions": 82
+          "winning_predictions": 56,
+          "losing_predictions": 106
         },
         {
-          "rank": 185,
+          "rank": 187,
           "trader": "0x84f810176fCDa95ECb739e4A8321596563219603",
           "volume": 1840.772616572311,
           "pnl": -37.57607628229689,
@@ -13518,7 +13544,7 @@
           "losing_predictions": 0
         },
         {
-          "rank": 186,
+          "rank": 188,
           "trader": "0x5392c238BE997848D34FccF7d3554724616aeAA0",
           "volume": 1830.8186320509146,
           "pnl": -32.87889175258578,
@@ -13531,7 +13557,7 @@
           "losing_predictions": 0
         },
         {
-          "rank": 187,
+          "rank": 189,
           "trader": "0xC7536383AF50A1f4c5a6F263A6276e62aafE1CbB",
           "volume": 1830.6701425230303,
           "pnl": -36.68941762992338,
@@ -13544,7 +13570,7 @@
           "losing_predictions": 0
         },
         {
-          "rank": 188,
+          "rank": 190,
           "trader": "0x36701062242065957d9d393c1e9A3E092Cb6802d",
           "volume": 1830.6135159738467,
           "pnl": -31.232472270554045,
@@ -13557,7 +13583,7 @@
           "losing_predictions": 0
         },
         {
-          "rank": 189,
+          "rank": 191,
           "trader": "0xa505d11E577de016f56588e1c7F93bC8dfE8C19A",
           "volume": 1826.8112821790342,
           "pnl": -33.31073988647611,
@@ -13570,7 +13596,7 @@
           "losing_predictions": 0
         },
         {
-          "rank": 190,
+          "rank": 192,
           "trader": "0x6496e8C3B23176A53fF54fbca865Cba749778592",
           "volume": 1815.4421168331223,
           "pnl": -34.72081506244427,
@@ -13583,7 +13609,7 @@
           "losing_predictions": 0
         },
         {
-          "rank": 191,
+          "rank": 193,
           "trader": "0xd596f87DaF1953E63BF8D51ab6b0F121a8a351f7",
           "volume": 1810.745097758973,
           "pnl": -37.25561407867541,
@@ -13596,20 +13622,7 @@
           "losing_predictions": 0
         },
         {
-          "rank": 192,
-          "trader": "0x4E97f9Bc1338fBC0c00Bb83D26D4f9A520beCCb7",
-          "volume": 1800.7029702970297,
-          "pnl": 62.74215727460854,
-          "pnl_pct": 3.4843146432006544,
-          "win_rate": 0.0,
-          "trade_count": 139,
-          "profitable_sells": 0,
-          "losing_sells": 0,
-          "winning_predictions": 52,
-          "losing_predictions": 87
-        },
-        {
-          "rank": 193,
+          "rank": 194,
           "trader": "0x0BfCCb70fc789fB282F3f5207AFD7B27f33CA86E",
           "volume": 1791.090698948226,
           "pnl": -36.465869168499424,
@@ -13622,7 +13635,7 @@
           "losing_predictions": 0
         },
         {
-          "rank": 194,
+          "rank": 195,
           "trader": "0x47cbdCa73cb68537d45f32EF317fd558327E502B",
           "volume": 1790.449637294306,
           "pnl": -32.202344779805266,
@@ -13635,7 +13648,7 @@
           "losing_predictions": 0
         },
         {
-          "rank": 195,
+          "rank": 196,
           "trader": "0xBD50A3151070c39a081D362D2794EF3E8Ad77Dde",
           "volume": 1777.0006679202872,
           "pnl": -33.15224327549616,
@@ -13648,7 +13661,7 @@
           "losing_predictions": 0
         },
         {
-          "rank": 196,
+          "rank": 197,
           "trader": "0xF282735Be51555FE03F6d7564522973bb5804DfC",
           "volume": 1776.7485267044294,
           "pnl": -33.19047268345541,
@@ -13661,7 +13674,7 @@
           "losing_predictions": 0
         },
         {
-          "rank": 197,
+          "rank": 198,
           "trader": "0x199Eb972DBe4F5060b505cDb46932488206caEBD",
           "volume": 1776.2619074317065,
           "pnl": -33.81085120074404,
@@ -13672,19 +13685,6 @@
           "losing_sells": 60,
           "winning_predictions": 0,
           "losing_predictions": 0
-        },
-        {
-          "rank": 198,
-          "trader": "0xC9A3C13Da7bb9f84c2BaC74bFbBb576440b6df01",
-          "volume": 1761.4059405940593,
-          "pnl": -123.32180602818492,
-          "pnl_pct": -7.001327927087203,
-          "win_rate": 0.0,
-          "trade_count": 141,
-          "profitable_sells": 0,
-          "losing_sells": 0,
-          "winning_predictions": 50,
-          "losing_predictions": 91
         },
         {
           "rank": 199,
@@ -13715,9 +13715,9 @@
       ],
       "aggregate": {
         "complete": true,
-        "scanned_traders": 1122,
-        "total_traders": 1122,
-        "total_volume": 3686458.41802445,
+        "scanned_traders": 1157,
+        "total_traders": 1157,
+        "total_volume": 3885748.160861081,
         "mm": {
           "count": 0,
           "volume": 0.0,
@@ -13742,9 +13742,9 @@
           }
         },
         "retail": {
-          "count": 1113,
-          "volume": 803889.2946162103,
-          "share_pct": 21.8065471913558,
+          "count": 1148,
+          "volume": 807029.0825605565,
+          "share_pct": 20.76894974021474,
           "top": {
             "trader": "0xeF3a66E85750fa1E90BeD474976A610F6b17b4C4",
             "volume": 18092.35099812677,
@@ -13753,70 +13753,70 @@
         },
         "agent": {
           "count": 3,
-          "volume": 621257.3412300216,
-          "share_pct": 16.852416894015843,
+          "volume": 671115.1179044858,
+          "share_pct": 17.271194378067126,
           "addresses": [
+            {
+              "address": "0x66544aCf5d062e57f84d3dCb032880F9ACb27718",
+              "id": "codex",
+              "label": "codex",
+              "volume": 225639.634227,
+              "rank": 6
+            },
             {
               "address": "0x583AF2BD8A25B2E5886176B7D5bfA4D209e5b8d4",
               "id": "grok",
               "label": "grok",
-              "volume": 212812.580839,
-              "rank": 6
+              "volume": 224755.74789,
+              "rank": 7
             },
             {
               "address": "0x7597540e4AdFa8362cDa673B175f8BdBEA3936de",
               "id": "claude",
               "label": "claude",
-              "volume": 206341.405699,
-              "rank": 7
-            },
-            {
-              "address": "0x66544aCf5d062e57f84d3dCb032880F9ACb27718",
-              "id": "codex",
-              "label": "codex",
-              "volume": 202103.354692,
+              "volume": 220719.735787,
               "rank": 8
             }
           ]
         },
         "seed": {
           "count": 6,
-          "volume": 2261311.782178218,
-          "share_pct": 61.34103591462835,
+          "volume": 2407603.9603960398,
+          "share_pct": 61.95985588171816,
           "addresses": [
             {
               "address": "0x28AeDAF59D20903C51989DcC94BE57b99b0784b3",
-              "volume": 530272.0,
+              "volume": 569316.0,
               "rank": 1,
               "listed_tier": "B"
             },
             {
               "address": "0xD620a91E47a31CEfAe93dD761a271Cecbe6eCcD0",
-              "volume": 507118.0,
+              "volume": 536628.0,
               "rank": 2,
               "listed_tier": "B"
             },
             {
               "address": "0xD1D6872BD75cFB0C221D69055D67035A627d341C",
-              "volume": 429938.0,
+              "volume": 456270.0,
               "rank": 3,
               "listed_tier": "B"
             },
             {
               "address": "0xEaFaF83FA2fBe239bb01962471cBD05789714e09",
-              "volume": 426760.0,
+              "volume": 451730.0,
               "rank": 4,
               "listed_tier": "B"
             },
             {
               "address": "0xcfc3e5bA5F8432912A369Dc1e04733e5485Fc7e6",
-              "volume": 346402.0,
+              "volume": 369556.0,
               "rank": 5,
               "listed_tier": "B"
             },
             {
               "address": "0x76dF1872D1658B439a044269C20F635D5dDF7296",
-              "volume": 20821.782178,
+              "volume": 24103.960396,
               "rank": 9,
               "listed_tier": "A"
             }
