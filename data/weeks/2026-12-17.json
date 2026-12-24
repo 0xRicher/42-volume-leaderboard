@@ -8,23 +8,23 @@
   "finalized": false,
   "hasPoints": false,
   "points": {
-    "status": "pending",
-    "note": "这一周已经结束，积分可能还在发放，下次更新会再试。",
+    "status": "mismatch",
+    "note": "积分接口返回的窗口和这一周对不上，积分数字没有写入。",
     "source": "https://www.42.space/api/points/leaderboard",
     "query": {
       "from": "2026-12-17T00:00:00.000Z",
       "to": "2026-12-24T00:00:00.000Z"
     },
-    "fetched_at": "2026-12-24T02:46:21Z",
-    "snapshot_id": "19",
-    "updated_at": "2026-12-17T16:52:33.364911+00:00",
+    "fetched_at": "2026-12-24T09:31:05Z",
+    "snapshot_id": "20",
+    "updated_at": "2026-12-24T05:08:20.045101+00:00",
     "period": {
       "from": "2026-12-17T00:00:00.000Z",
-      "to": "2026-12-17T00:00:00.000Z"
+      "to": "2026-12-23T16:00:00.000Z"
     },
     "latest_week": {
-      "from": "2026-12-10T00:00:00.000Z",
-      "to": "2026-12-17T00:00:00.000Z"
+      "from": "2026-12-17T00:00:00.000Z",
+      "to": "2026-12-23T16:00:00.000Z"
     },
     "total_traders": null,
     "total_distributed_points": null,
@@ -52,7 +52,7 @@
         "points": null,
         "name": null,
         "blitz_volume": 1026040.0,
-        "regular_volume": -454.0,
+        "regular_volume": 2556244.0,
         "pool_role": "seed"
       },
       {
@@ -71,7 +71,7 @@
         "points": null,
         "name": null,
         "blitz_volume": 1059636.0,
-        "regular_volume": 0.0,
+        "regular_volume": 2431247.0,
         "pool_role": "seed"
       },
       {
@@ -90,7 +90,7 @@
         "points": null,
         "name": null,
         "blitz_volume": 875766.0,
-        "regular_volume": 0.0,
+        "regular_volume": 2411800.0,
         "pool_role": "seed"
       },
       {
@@ -109,7 +109,7 @@
         "points": null,
         "name": null,
         "blitz_volume": 1119110.0,
-        "regular_volume": -454.0,
+        "regular_volume": 1918971.0,
         "pool_role": "seed"
       },
       {
@@ -128,7 +128,7 @@
         "points": null,
         "name": null,
         "blitz_volume": 707332.0,
-        "regular_volume": -454.0,
+        "regular_volume": 2089729.0,
         "pool_role": "seed"
       },
       {
@@ -147,7 +147,7 @@
         "points": null,
         "name": null,
         "blitz_volume": 0.0,
-        "regular_volume": 4871.103360906767,
+        "regular_volume": 1146046.5553354558,
         "pool_role": "agent"
       },
       {
@@ -166,7 +166,7 @@
         "points": null,
         "name": null,
         "blitz_volume": 0.0,
-        "regular_volume": 4871.103360907175,
+        "regular_volume": 1053793.6844796445,
         "pool_role": "agent"
       },
       {
@@ -185,7 +185,7 @@
         "points": null,
         "name": null,
         "blitz_volume": 0.0,
-        "regular_volume": 5845.7424682498095,
+        "regular_volume": 579353.301399966,
         "pool_role": "agent"
       },
       {
@@ -660,7 +660,7 @@
         "points": null,
         "name": null,
         "blitz_volume": 49707.92079207921,
-        "regular_volume": -14.851485148516076,
+        "regular_volume": 4410.891089108911,
         "pool_role": "seed"
       },
       {
@@ -3529,7 +3529,7 @@
         "points": null,
         "name": null,
         "blitz_volume": 28259.37623762376,
-        "regular_volume": 0.0,
+        "regular_volume": 4200.792079207924,
         "pool_role": "blitz_real"
       },
       {
@@ -4012,7 +4012,7 @@
       "0x28aedaf59d20903c51989dcc94be57b99b0784b3"
     ],
     "gaps_closed": true,
-    "note": "codex 的挖矿成交量与排行榜成交量不一致（挖矿 451939.344921479，排行榜 457785.0873897288）。拆分使用挖矿差额。 claude 的挖矿成交量与排行榜成交量不一致（挖矿 440506.5348971132，排行榜 445377.6382580204）。拆分使用挖矿差额。 grok 的挖矿成交量与排行榜成交量不一致（挖矿 450301.6505168034，排行榜 455172.75387771014）。拆分使用挖矿差额。 全平台拆分已更新。 成交量或轮次有变化的钱包已重查 Blitz 成交量。 全平台拆分已更新；每钱包数字沿用已查到的结果。",
+    "note": "codex 的挖矿成交量与排行榜成交量不一致（挖矿 451939.344921479，排行榜 457785.0873897288）。拆分使用挖矿差额。 claude 的挖矿成交量与排行榜成交量不一致（挖矿 440506.5348971132，排行榜 445377.6382580204）。拆分使用挖矿差额。 grok 的挖矿成交量与排行榜成交量不一致（挖矿 450301.6505168034，排行榜 455172.75387771014）。拆分使用挖矿差额。 全平台拆分已更新。 成交量或轮次有变化的钱包已重查 Blitz 成交量。 全平台拆分已更新；每钱包数字沿用已查到的结果。 Blitz 与 Agent 沿用一小时内的结果；普通交易按最新总成交量重算。",
     "wallet_check": {
       "real_sum": 125855.58233591737,
       "real_gap": 11.424808176947408,
@@ -4209,8 +4209,8 @@
       {
         "address": "0xb5D12e8939B6daAA98B338e5Ad7Ad5250E25f772",
         "blitz": 28259.37623762376,
-        "regular": 0.0,
-        "leaderboard": 28259.37623762376,
+        "regular": 4200.792079207924,
+        "leaderboard": 32460.168316831685,
         "agent": null,
         "role": "blitz_real",
         "races": 2049
@@ -8052,8 +8052,8 @@
       {
         "address": "0x76df1872d1658b439a044269c20f635d5ddf7296",
         "blitz": 49707.92079207921,
-        "regular": -14.851485148516076,
-        "leaderboard": 49693.069306930694,
+        "regular": 4410.891089108911,
+        "leaderboard": 54118.81188118812,
         "agent": null,
         "role": "seed",
         "races": null
@@ -8061,8 +8061,8 @@
       {
         "address": "0xd620a91e47a31cefae93dd761a271cecbe6eccd0",
         "blitz": 1026040.0,
-        "regular": -454.0,
-        "leaderboard": 1025586.0,
+        "regular": 2556244.0,
+        "leaderboard": 3582284.0,
         "agent": null,
         "role": "seed",
         "races": 1080
@@ -8070,8 +8070,8 @@
       {
         "address": "0xeafaf83fa2fbe239bb01962471cbd05789714e09",
         "blitz": 1119110.0,
-        "regular": -454.0,
-        "leaderboard": 1118656.0,
+        "regular": 1918971.0,
+        "leaderboard": 3038081.0,
         "agent": null,
         "role": "seed",
         "races": 1133
@@ -8079,8 +8079,8 @@
       {
         "address": "0xd1d6872bd75cfb0c221d69055d67035a627d341c",
         "blitz": 875766.0,
-        "regular": 0.0,
-        "leaderboard": 875766.0,
+        "regular": 2411800.0,
+        "leaderboard": 3287566.0,
         "agent": null,
         "role": "seed",
         "races": 789
@@ -8088,8 +8088,8 @@
       {
         "address": "0xcfc3e5ba5f8432912a369dc1e04733e5485fc7e6",
         "blitz": 707332.0,
-        "regular": -454.0,
-        "leaderboard": 706878.0,
+        "regular": 2089729.0,
+        "leaderboard": 2797061.0,
         "agent": null,
         "role": "seed",
         "races": 567
@@ -8097,8 +8097,8 @@
       {
         "address": "0x28aedaf59d20903c51989dcc94be57b99b0784b3",
         "blitz": 1059636.0,
-        "regular": 0.0,
-        "leaderboard": 1059636.0,
+        "regular": 2431247.0,
+        "leaderboard": 3490883.0,
         "agent": null,
         "role": "seed",
         "races": 1136
@@ -8106,8 +8106,8 @@
       {
         "address": "0x66544aCf5d062e57f84d3dCb032880F9ACb27718",
         "blitz": 0.0,
-        "regular": 5845.7424682498095,
-        "leaderboard": 457785.0873897288,
+        "regular": 579353.301399966,
+        "leaderboard": 1031292.646321445,
         "agent": 451939.344921479,
         "role": "agent",
         "races": null
@@ -8115,8 +8115,8 @@
       {
         "address": "0x583AF2BD8A25B2E5886176B7D5bfA4D209e5b8d4",
         "blitz": 0.0,
-        "regular": 4871.103360906767,
-        "leaderboard": 455172.75387771014,
+        "regular": 1146046.5553354558,
+        "leaderboard": 1596348.2058522592,
         "agent": 450301.6505168034,
         "role": "agent",
         "races": null
@@ -8124,8 +8124,8 @@
       {
         "address": "0x7597540e4AdFa8362cDa673B175f8BdBEA3936de",
         "blitz": 0.0,
-        "regular": 4871.103360907175,
-        "leaderboard": 445377.6382580204,
+        "regular": 1053793.6844796445,
+        "leaderboard": 1494300.2193767577,
         "agent": 440506.5348971132,
         "role": "agent",
         "races": null
