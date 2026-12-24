@@ -4,18 +4,18 @@
   "start_at": "2026-12-17T00:00:00Z",
   "end_exclusive": "2026-12-24T00:00:00Z",
   "kind": "thursday",
-  "current": true,
+  "current": false,
   "finalized": false,
   "hasPoints": false,
   "points": {
-    "status": "not_distributed",
-    "note": "这一周的积分还没发放。页面不会用其他周的积分充数。",
+    "status": "pending",
+    "note": "这一周已经结束，积分可能还在发放，下次更新会再试。",
     "source": "https://www.42.space/api/points/leaderboard",
     "query": {
       "from": "2026-12-17T00:00:00.000Z",
       "to": "2026-12-24T00:00:00.000Z"
     },
-    "fetched_at": "2026-12-23T22:11:44Z",
+    "fetched_at": "2026-12-24T02:46:21Z",
     "snapshot_id": "19",
     "updated_at": "2026-12-17T16:52:33.364911+00:00",
     "period": {
@@ -33,21 +33,21 @@
   },
   "volume": {
     "period": "week",
-    "total_traders": 6092,
+    "total_traders": 6095,
     "returned": 200,
     "rows": [
       {
         "rank": 1,
         "trader": "0xD620a91E47a31CEfAe93dD761a271Cecbe6eCcD0",
-        "volume": 3567084.0,
-        "pnl": -31239.305833412545,
-        "pnl_pct": -0.8757659150558984,
+        "volume": 3582284.0,
+        "pnl": -31372.875194688357,
+        "pnl_pct": -0.8757785590056052,
         "win_rate": 0.0,
-        "trade_count": 11259,
+        "trade_count": 11355,
         "profitable_sells": 0,
         "losing_sells": 0,
-        "winning_predictions": 3753,
-        "losing_predictions": 7506,
+        "winning_predictions": 3785,
+        "losing_predictions": 7570,
         "points_rank": null,
         "points": null,
         "name": null,
@@ -58,15 +58,15 @@
       {
         "rank": 2,
         "trader": "0x28AeDAF59D20903C51989DcC94BE57b99b0784b3",
-        "volume": 3476633.0,
-        "pnl": -28164.87960159829,
-        "pnl_pct": -0.8101194345678215,
+        "volume": 3490883.0,
+        "pnl": -28357.22203096542,
+        "pnl_pct": -0.8123223273585914,
         "win_rate": 0.0,
-        "trade_count": 10446,
+        "trade_count": 10533,
         "profitable_sells": 0,
         "losing_sells": 0,
-        "winning_predictions": 3482,
-        "losing_predictions": 6964,
+        "winning_predictions": 3511,
+        "losing_predictions": 7022,
         "points_rank": null,
         "points": null,
         "name": null,
@@ -77,15 +77,15 @@
       {
         "rank": 3,
         "trader": "0xD1D6872BD75cFB0C221D69055D67035A627d341C",
-        "volume": 3275691.0,
-        "pnl": -31011.144491672534,
-        "pnl_pct": -0.9467054276997596,
+        "volume": 3287566.0,
+        "pnl": -31196.165657584013,
+        "pnl_pct": -0.9489137452323091,
         "win_rate": 0.0,
-        "trade_count": 9132,
+        "trade_count": 9210,
         "profitable_sells": 0,
         "losing_sells": 0,
-        "winning_predictions": 3044,
-        "losing_predictions": 6088,
+        "winning_predictions": 3070,
+        "losing_predictions": 6140,
         "points_rank": null,
         "points": null,
         "name": null,
@@ -96,15 +96,15 @@
       {
         "rank": 4,
         "trader": "0xEaFaF83FA2fBe239bb01962471cBD05789714e09",
-        "volume": 3027631.0,
-        "pnl": -26166.390940309524,
-        "pnl_pct": -0.8642529733745468,
+        "volume": 3038081.0,
+        "pnl": -26245.943168449154,
+        "pnl_pct": -0.863898729772154,
         "win_rate": 0.0,
-        "trade_count": 8325,
+        "trade_count": 8391,
         "profitable_sells": 0,
         "losing_sells": 0,
-        "winning_predictions": 2775,
-        "losing_predictions": 5550,
+        "winning_predictions": 2797,
+        "losing_predictions": 5594,
         "points_rank": null,
         "points": null,
         "name": null,
@@ -115,15 +115,15 @@
       {
         "rank": 5,
         "trader": "0xcfc3e5bA5F8432912A369Dc1e04733e5485Fc7e6",
-        "volume": 2780911.0,
-        "pnl": -26296.397110265563,
-        "pnl_pct": -0.9456036928281978,
+        "volume": 2797061.0,
+        "pnl": -26405.70439367118,
+        "pnl_pct": -0.9440517884190291,
         "win_rate": 0.0,
-        "trade_count": 7344,
+        "trade_count": 7446,
         "profitable_sells": 0,
         "losing_sells": 0,
-        "winning_predictions": 2448,
-        "losing_predictions": 4896,
+        "winning_predictions": 2482,
+        "losing_predictions": 4964,
         "points_rank": null,
         "points": null,
         "name": null,
@@ -134,13 +134,13 @@
       {
         "rank": 6,
         "trader": "0x583AF2BD8A25B2E5886176B7D5bfA4D209e5b8d4",
-        "volume": 1595791.7407212202,
-        "pnl": -25480.98581207757,
-        "pnl_pct": -1.596761354370803,
+        "volume": 1596348.2058522592,
+        "pnl": -25489.69378200451,
+        "pnl_pct": -1.5967502383601866,
         "win_rate": 0.0,
-        "trade_count": 768,
+        "trade_count": 769,
         "profitable_sells": 0,
-        "losing_sells": 768,
+        "losing_sells": 769,
         "winning_predictions": 0,
         "losing_predictions": 0,
         "points_rank": null,
@@ -153,13 +153,13 @@
       {
         "rank": 7,
         "trader": "0x7597540e4AdFa8362cDa673B175f8BdBEA3936de",
-        "volume": 1491191.915872852,
-        "pnl": -24885.626802727365,
-        "pnl_pct": -1.6688413166564713,
+        "volume": 1494300.2193767577,
+        "pnl": -24936.571220240847,
+        "pnl_pct": -1.6687791982417954,
         "win_rate": 0.0,
-        "trade_count": 819,
+        "trade_count": 826,
         "profitable_sells": 0,
-        "losing_sells": 819,
+        "losing_sells": 826,
         "winning_predictions": 0,
         "losing_predictions": 0,
         "points_rank": null,
@@ -3840,8 +3840,8 @@
     "aggregate": {
       "complete": true,
       "scanned_traders": 5000,
-      "total_traders": 6092,
-      "total_volume": 46448225.50696709,
+      "total_traders": 6095,
+      "total_volume": 46521815.114989296,
       "mm": {
         "count": 0,
         "volume": 0.0,
@@ -3867,8 +3867,8 @@
       },
       "retail": {
         "count": 4991,
-        "volume": 26147880.39217031,
-        "share_pct": 56.29468102769224,
+        "volume": 26149880.231557574,
+        "share_pct": 56.209931119244104,
         "top": {
           "trader": "0x47633B5738bA5a7194BB8108D5fD9A0db18507C4",
           "volume": 75861.9847325536,
@@ -3877,21 +3877,21 @@
       },
       "agent": {
         "count": 3,
-        "volume": 4118276.3029155172,
-        "share_pct": 8.866380271723811,
+        "volume": 4121941.0715504615,
+        "share_pct": 8.860232691613906,
         "addresses": [
           {
             "address": "0x583AF2BD8A25B2E5886176B7D5bfA4D209e5b8d4",
             "id": "grok",
             "label": "grok",
-            "volume": 1595791.740721,
+            "volume": 1596348.205852,
             "rank": 6
           },
           {
             "address": "0x7597540e4AdFa8362cDa673B175f8BdBEA3936de",
             "id": "claude",
             "label": "claude",
-            "volume": 1491191.915873,
+            "volume": 1494300.219377,
             "rank": 7
           },
           {
@@ -3905,36 +3905,36 @@
       },
       "seed": {
         "count": 6,
-        "volume": 16182068.811881188,
-        "share_pct": 34.83893870058379,
+        "volume": 16249993.811881188,
+        "share_pct": 34.92983618914184,
         "addresses": [
           {
             "address": "0xD620a91E47a31CEfAe93dD761a271Cecbe6eCcD0",
-            "volume": 3567084.0,
+            "volume": 3582284.0,
             "rank": 1,
             "listed_tier": "B"
           },
           {
             "address": "0x28AeDAF59D20903C51989DcC94BE57b99b0784b3",
-            "volume": 3476633.0,
+            "volume": 3490883.0,
             "rank": 2,
             "listed_tier": "B"
           },
           {
             "address": "0xD1D6872BD75cFB0C221D69055D67035A627d341C",
-            "volume": 3275691.0,
+            "volume": 3287566.0,
             "rank": 3,
             "listed_tier": "B"
           },
           {
             "address": "0xEaFaF83FA2fBe239bb01962471cBD05789714e09",
-            "volume": 3027631.0,
+            "volume": 3038081.0,
             "rank": 4,
             "listed_tier": "B"
           },
           {
             "address": "0xcfc3e5bA5F8432912A369Dc1e04733e5485Fc7e6",
-            "volume": 2780911.0,
+            "volume": 2797061.0,
             "rank": 5,
             "listed_tier": "B"
           },
@@ -3957,14 +3957,14 @@
   },
   "breakdown": {
     "status": "ok",
-    "fetched_at": "2026-12-23T22:11:47Z",
+    "fetched_at": "2026-12-24T02:46:23Z",
     "formula": "regular = total - blitz_total - agents; blitz_seed = blitz_total - blitz_real",
-    "total": 46448225.50696709,
-    "blitz_total": 16664115.614887455,
-    "blitz_real": 481592.80300626764,
-    "blitz_seed": 16182522.811881188,
+    "total": 46521815.114989296,
+    "blitz_total": 16732061.390369965,
+    "blitz_real": 482563.5784887761,
+    "blitz_seed": 16249497.811881188,
     "agents": {
-      "sum": 4117222.6877384186,
+      "sum": 4121941.0715504624,
       "codex": {
         "address": "0x66544aCf5d062e57f84d3dCb032880F9ACb27718",
         "label": "codex",
@@ -3979,7 +3979,7 @@
       "claude": {
         "address": "0x7597540e4AdFa8362cDa673B175f8BdBEA3936de",
         "label": "claude",
-        "volume": 1490706.5377572328,
+        "volume": 1494300.2193767577,
         "leaderboard_volume": 445377.6382580204,
         "baseline_volume": 7705617.791941768,
         "end_volume": 8146124.326838881,
@@ -3990,7 +3990,7 @@
       "grok": {
         "address": "0x583AF2BD8A25B2E5886176B7D5bfA4D209e5b8d4",
         "label": "grok",
-        "volume": 1595223.503659741,
+        "volume": 1596348.2058522599,
         "leaderboard_volume": 455172.75387771014,
         "baseline_volume": 7672233.592906675,
         "end_volume": 8122535.243423479,
@@ -3999,10 +3999,10 @@
         "match": false
       }
     },
-    "regular": 25666887.204341218,
+    "regular": 25667812.653068867,
     "reconciled": true,
-    "residual": 7.450580596923828e-09,
-    "race_count": 15581,
+    "residual": 0.0,
+    "race_count": 15659,
     "seed_addresses": [
       "0x76df1872d1658b439a044269c20f635d5ddf7296",
       "0xd620a91e47a31cefae93dd761a271cecbe6eccd0",
@@ -60945,7 +60945,7 @@
       }
     ],
     "note": "盈亏是已结算、含手续费的 racePnl。交易量是该周 /token-races/volume 的 userVolume（excludeSeed=true，周四 00:00 UTC 到下周四 00:00 UTC，不含结束时刻）；没查到的留空，页面显示「—」。轮次是 racesPlayed（参与轮数），不是成交笔数。种子钱包和 3 个 Agent 即使出现在榜上也会标出；种子的 userVolume 为 0。卡片上的真实成交量是同一接口不带 user 的 totalVolume（excludeSeed=true），不是各行相加。积分是这一周积分榜上的 points，按钱包地址对齐，包含不在成交量前 200 的玩家。还没发放时为 null，页面显示「未发放」；进行中的一周，或这个钱包没有积分，页面显示「—」。 本次竞速榜没有取到，沿用上次玩家表。",
-    "real_volume": 481592.80300626764,
-    "real_volume_at": "2026-12-23T22:11:47Z"
+    "real_volume": 482563.5784887761,
+    "real_volume_at": "2026-12-24T02:46:23Z"
   }
 }
