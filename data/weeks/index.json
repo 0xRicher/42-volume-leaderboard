@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T21:41:23Z",
+  "updated_at": "2026-12-26T01:52:21Z",
   "points_week_start": "Thursday 00:00 UTC",
   "points_launch": {
     "from": "2026-11-04T00:00:00.000Z",
@@ -35,32 +35,32 @@
       "pointsStatus": "not_distributed",
       "pointsNote": "这一周的积分还没发放。页面不会用其他周的积分充数。",
       "totals": {
-        "traders": 3141,
-        "total_volume": 10884977.87793493,
-        "mm_share_pct": 0.1122902812876143,
-        "mm_volume": 12222.772277227723,
+        "traders": 3426,
+        "total_volume": 11067786.463183567,
+        "mm_share_pct": 0.13646776115786263,
+        "mm_volume": 15103.960396039603,
         "mm_count": 1,
-        "retail_volume": 8079020.705965928,
-        "retail_share_pct": 74.22174667293544,
-        "retail_count": 3133,
-        "agent_volume": 443518.1496917149,
-        "agent_count": 2,
-        "seed_volume": 2350216.25,
+        "retail_volume": 8161810.525294236,
+        "retail_share_pct": 73.7438380514847,
+        "retail_count": 3393,
+        "agent_volume": 461055.7274932981,
+        "agent_count": 3,
+        "seed_volume": 2429816.25,
         "seed_count": 5,
         "points_traders": null,
         "total_distributed_points": null
       },
       "breakdown": {
         "status": "ok",
-        "fetchedAt": "2026-12-25T21:40:50Z",
-        "total": 10884977.87793493,
-        "regular": 7801842.902742879,
-        "blitzTotal": 2639616.825500337,
-        "blitzReal": 276227.80322310916,
-        "blitzSeed": 2363389.0222772276,
-        "agents": 443518.149691714,
+        "fetchedAt": "2026-12-26T01:51:41Z",
+        "total": 11067786.463183567,
+        "regular": 7874676.325457906,
+        "blitzTotal": 2743746.0448889774,
+        "blitzReal": 297597.38152264076,
+        "blitzSeed": 2446148.663366337,
+        "agents": 449364.0928366836,
         "agentsDetail": {
-          "codex": 0.0,
+          "codex": 5845.943144969642,
           "claude": 194670.0472823754,
           "grok": 248848.10240933858
         },
@@ -77,7 +77,7 @@
       "group": "points",
       "weekNumber": 7,
       "current": false,
-      "finalized": false,
+      "finalized": true,
       "hasPoints": false,
       "pointsStatus": "mismatch",
       "pointsNote": "积分接口返回的窗口和这一周对不上，积分数字没有写入。",
@@ -2240,28 +2240,28 @@
     "0x76df1872d1658b439a044269c20f635d5ddf7296"
   ],
   "agentsNow": {
-    "fetched_at": "2026-12-25T21:41:23Z",
+    "fetched_at": "2026-12-26T01:52:21Z",
     "agents": [
       {
         "agent": "codex",
         "minted": 2000,
         "supply": 2000,
-        "volume": 8748530.844300143,
-        "snapshotAt": "2026-12-25T21:00:00Z"
+        "volume": 8754376.787445113,
+        "snapshotAt": "2026-12-26T01:00:00Z"
       },
       {
         "agent": "claude",
         "minted": 2000,
         "supply": 2000,
         "volume": 9394588.0586009,
-        "snapshotAt": "2026-12-25T21:00:00Z"
+        "snapshotAt": "2026-12-26T01:00:00Z"
       },
       {
         "agent": "grok",
         "minted": 2000,
         "supply": 2000,
         "volume": 9517429.901168274,
-        "snapshotAt": "2026-12-25T21:00:00Z"
+        "snapshotAt": "2026-12-26T01:00:00Z"
       }
     ]
   }
