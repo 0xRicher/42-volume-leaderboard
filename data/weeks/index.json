@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T19:26:52Z",
+  "updated_at": "2026-12-26T22:58:24Z",
   "points_week_start": "Thursday 00:00 UTC",
   "points_launch": {
     "from": "2026-11-04T00:00:00.000Z",
@@ -35,29 +35,29 @@
       "pointsStatus": "not_distributed",
       "pointsNote": "这一周的积分还没发放。页面不会用其他周的积分充数。",
       "totals": {
-        "traders": 5250,
-        "total_volume": 15765488.36198043,
-        "mm_share_pct": 0.2584397890069649,
-        "mm_volume": 40744.29485861983,
-        "mm_count": 2,
-        "retail_volume": 11927427.089628503,
-        "retail_share_pct": 75.65529729096322,
-        "retail_count": 4990,
+        "traders": 5313,
+        "total_volume": 15922693.933962466,
+        "mm_share_pct": 0.1866381524723734,
+        "mm_volume": 29717.821782178216,
+        "mm_count": 1,
+        "retail_volume": 12028496.634686979,
+        "retail_share_pct": 75.54310021013893,
+        "retail_count": 4991,
         "agent_volume": 461055.7274932981,
         "agent_count": 3,
-        "seed_volume": 3336261.25,
+        "seed_volume": 3403423.75,
         "seed_count": 5,
         "points_traders": null,
         "total_distributed_points": null
       },
       "breakdown": {
         "status": "ok",
-        "fetchedAt": "2026-12-26T19:25:54Z",
-        "total": 15765488.36198043,
-        "regular": 11461762.5542566,
-        "blitzTotal": 3842670.0802305345,
-        "blitzReal": 478562.79062657425,
-        "blitzSeed": 3364107.2896039602,
+        "fetchedAt": "2026-12-26T22:57:53Z",
+        "total": 15922693.933962466,
+        "regular": 11499370.126356795,
+        "blitzTotal": 3962268.080112373,
+        "blitzReal": 527927.758330195,
+        "blitzSeed": 3434340.3217821782,
         "agents": 461055.7274932973,
         "agentsDetail": {
           "codex": 17537.577801583335,
@@ -2240,28 +2240,28 @@
     "0x76df1872d1658b439a044269c20f635d5ddf7296"
   ],
   "agentsNow": {
-    "fetched_at": "2026-12-26T19:26:52Z",
+    "fetched_at": "2026-12-26T22:58:25Z",
     "agents": [
       {
         "agent": "codex",
         "minted": 2000,
         "supply": 2000,
         "volume": 8766068.422101727,
-        "snapshotAt": "2026-12-26T19:00:00Z"
+        "snapshotAt": "2026-12-26T22:00:00Z"
       },
       {
         "agent": "claude",
         "minted": 2000,
         "supply": 2000,
         "volume": 9394588.0586009,
-        "snapshotAt": "2026-12-26T19:00:00Z"
+        "snapshotAt": "2026-12-26T22:00:00Z"
       },
       {
         "agent": "grok",
         "minted": 2000,
         "supply": 2000,
         "volume": 9517429.901168274,
-        "snapshotAt": "2026-12-26T19:00:00Z"
+        "snapshotAt": "2026-12-26T22:00:00Z"
       }
     ]
   }
