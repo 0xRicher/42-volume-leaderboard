@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T22:58:24Z",
+  "updated_at": "2026-12-27T02:26:58Z",
   "points_week_start": "Thursday 00:00 UTC",
   "points_launch": {
     "from": "2026-11-04T00:00:00.000Z",
@@ -35,32 +35,32 @@
       "pointsStatus": "not_distributed",
       "pointsNote": "这一周的积分还没发放。页面不会用其他周的积分充数。",
       "totals": {
-        "traders": 5313,
-        "total_volume": 15922693.933962466,
-        "mm_share_pct": 0.1866381524723734,
-        "mm_volume": 29717.821782178216,
+        "traders": 5342,
+        "total_volume": 16106939.766836531,
+        "mm_share_pct": 0.19944050726742654,
+        "mm_volume": 32123.762376237624,
         "mm_count": 1,
-        "retail_volume": 12028496.634686979,
-        "retail_share_pct": 75.54310021013893,
+        "retail_volume": 12093140.07980753,
+        "retail_share_pct": 75.08030858044657,
         "retail_count": 4991,
-        "agent_volume": 461055.7274932981,
+        "agent_volume": 506363.4246527594,
         "agent_count": 3,
-        "seed_volume": 3403423.75,
+        "seed_volume": 3475312.5,
         "seed_count": 5,
         "points_traders": null,
         "total_distributed_points": null
       },
       "breakdown": {
         "status": "ok",
-        "fetchedAt": "2026-12-26T22:57:53Z",
-        "total": 15922693.933962466,
-        "regular": 11499370.126356795,
-        "blitzTotal": 3962268.080112373,
-        "blitzReal": 527927.758330195,
-        "blitzSeed": 3434340.3217821782,
-        "agents": 461055.7274932973,
+        "fetchedAt": "2026-12-27T02:26:10Z",
+        "total": 16106939.766836531,
+        "regular": 11514072.609631635,
+        "blitzTotal": 4090888.5405966574,
+        "blitzReal": 582502.2782204197,
+        "blitzSeed": 3508386.2623762377,
+        "agents": 501978.6166082397,
         "agentsDetail": {
-          "codex": 17537.577801583335,
+          "codex": 58460.46691652574,
           "claude": 194670.0472823754,
           "grok": 248848.10240933858
         },
@@ -2240,28 +2240,28 @@
     "0x76df1872d1658b439a044269c20f635d5ddf7296"
   ],
   "agentsNow": {
-    "fetched_at": "2026-12-26T22:58:25Z",
+    "fetched_at": "2026-12-27T02:26:58Z",
     "agents": [
       {
         "agent": "codex",
         "minted": 2000,
         "supply": 2000,
-        "volume": 8766068.422101727,
-        "snapshotAt": "2026-12-26T22:00:00Z"
+        "volume": 8806991.31121667,
+        "snapshotAt": "2026-12-27T02:00:00Z"
       },
       {
         "agent": "claude",
         "minted": 2000,
         "supply": 2000,
         "volume": 9394588.0586009,
-        "snapshotAt": "2026-12-26T22:00:00Z"
+        "snapshotAt": "2026-12-27T02:00:00Z"
       },
       {
         "agent": "grok",
         "minted": 2000,
         "supply": 2000,
         "volume": 9517429.901168274,
-        "snapshotAt": "2026-12-26T22:00:00Z"
+        "snapshotAt": "2026-12-27T02:00:00Z"
       }
     ]
   }
