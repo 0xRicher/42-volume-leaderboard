@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T03:55:29Z",
+  "updated_at": "2026-12-31T12:03:05Z",
   "points_week_start": "Thursday 00:00 UTC",
   "points_launch": {
     "from": "2026-11-04T00:00:00.000Z",
@@ -35,37 +35,37 @@
       "pointsStatus": "not_distributed",
       "pointsNote": "这一周的积分还没发放。页面不会用其他周的积分充数。",
       "totals": {
-        "traders": 1054,
-        "total_volume": 316397.98045510426,
+        "traders": 2439,
+        "total_volume": 941172.1151445479,
         "mm_share_pct": 0.0,
         "mm_volume": 0.0,
         "mm_count": 0,
-        "retail_volume": 214581.95759721874,
-        "retail_share_pct": 67.82026778064949,
-        "retail_count": 1046,
-        "agent_volume": 291.6935262027009,
+        "retail_volume": 526430.6513939699,
+        "retail_share_pct": 55.93351555184135,
+        "retail_count": 2430,
+        "agent_volume": 832.7128842404245,
         "agent_count": 2,
-        "seed_volume": 101524.32933168318,
+        "seed_volume": 413908.7508663365,
         "seed_count": 6,
         "points_traders": null,
         "total_distributed_points": null
       },
       "breakdown": {
         "status": "partial",
-        "fetchedAt": "2026-12-31T03:55:09Z",
-        "total": 316397.98045510426,
-        "regular": 183959.78570621912,
-        "blitzTotal": 132179.64111594218,
-        "blitzReal": 29628.308813961987,
-        "blitzSeed": 102551.3323019802,
-        "agents": 258.55363294295967,
+        "fetchedAt": "2026-12-31T12:02:39Z",
+        "total": 941172.1151445479,
+        "regular": 410436.0587405816,
+        "blitzTotal": 529903.3435197264,
+        "blitzReal": 114937.88671279569,
+        "blitzSeed": 414965.4568069307,
+        "agents": 832.7128842398524,
         "agentsDetail": {
           "codex": 0.0,
-          "claude": 107.18820734880865,
-          "grok": 151.36542559415102
+          "claude": 387.90216112323105,
+          "grok": 444.8107231166214
         },
         "reconciled": true,
-        "note": "claude 的挖矿成交量与排行榜成交量不一致（挖矿 107.18820734880865，排行榜 140.32810060987703）。拆分使用挖矿差额。 种子 Blitz 还有 -124.66 没有落到具体钱包。"
+        "note": "真实玩家 Blitz 还有 -76.74 没有落到具体钱包。 种子 Blitz 还有 -1027.00 没有落到具体钱包。"
       }
     },
     {
@@ -79,8 +79,8 @@
       "current": false,
       "finalized": false,
       "hasPoints": false,
-      "pointsStatus": "pending",
-      "pointsNote": "这一周已经结束，积分可能还在发放，下次更新会再试。",
+      "pointsStatus": "mismatch",
+      "pointsNote": "积分接口返回的窗口和这一周对不上，积分数字没有写入。",
       "totals": {
         "traders": 12633,
         "total_volume": 43805656.2584007,
@@ -112,7 +112,7 @@
           "grok": 250933.13733942062
         },
         "reconciled": true,
-        "note": "claude 的挖矿成交量与排行榜成交量不一致（挖矿 18819.579807175323，排行榜 23233.2561403293）。拆分使用挖矿差额。 grok 的挖矿成交量与排行榜成交量不一致（挖矿 34009.379203591496，排行榜 43279.32515914647）。拆分使用挖矿差额。 全平台拆分已更新。 成交量或轮次有变化的钱包已重查 Blitz 成交量。 全平台拆分已更新；每钱包数字沿用已查到的结果。"
+        "note": "claude 的挖矿成交量与排行榜成交量不一致（挖矿 18819.579807175323，排行榜 23233.2561403293）。拆分使用挖矿差额。 grok 的挖矿成交量与排行榜成交量不一致（挖矿 34009.379203591496，排行榜 43279.32515914647）。拆分使用挖矿差额。 全平台拆分已更新。 成交量或轮次有变化的钱包已重查 Blitz 成交量。 全平台拆分已更新；每钱包数字沿用已查到的结果。 Blitz 与 Agent 沿用一小时内的结果；普通交易按最新总成交量重算。"
       }
     },
     {
@@ -2287,28 +2287,28 @@
     "0x28aedaf59d20903c51989dcc94be57b99b0784b3"
   ],
   "agentsNow": {
-    "fetched_at": "2026-12-31T03:55:29Z",
+    "fetched_at": "2026-12-31T12:03:05Z",
     "agents": [
       {
         "agent": "codex",
         "minted": 2000,
         "supply": 2000,
         "volume": 9174603.403262941,
-        "snapshotAt": "2026-12-31T03:00:00Z"
+        "snapshotAt": "2026-12-31T12:00:00Z"
       },
       {
         "agent": "claude",
         "minted": 2000,
         "supply": 2000,
-        "volume": 9407030.814121814,
-        "snapshotAt": "2026-12-31T03:00:00Z"
+        "volume": 9407311.528075589,
+        "snapshotAt": "2026-12-31T12:00:00Z"
       },
       {
         "agent": "grok",
         "minted": 2000,
         "supply": 2000,
-        "volume": 9519666.30152395,
-        "snapshotAt": "2026-12-31T03:00:00Z"
+        "volume": 9519959.746821472,
+        "snapshotAt": "2026-12-31T12:00:00Z"
       }
     ]
   }
